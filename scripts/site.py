@@ -60,6 +60,11 @@ border:1px solid color-mix(in srgb,var(--tier) 60%,transparent)}
 .changes .value{font-variant-numeric:tabular-nums;white-space:nowrap;display:flex;gap:6px;align-items:baseline;margin-left:auto}
 .changes .after{font-weight:700}
 .tag{font-size:11px;line-height:1.4;padding:0 6px;border-radius:5px;border:1px solid currentColor;white-space:nowrap}
+.changes .lt{white-space:nowrap}
+.tier.sm{font-size:11px;padding:2px 5px;margin-left:5px;vertical-align:1px}
+.changes .label .tier.sm+.tier.sm{margin-left:3px}
+.delta{font-size:12px;opacity:.85}
+.changes .note{flex-basis:100%;font-size:12px;color:var(--muted);opacity:.8}
 .buff{color:var(--buff)}.nerf{color:var(--nerf)}.up{color:var(--up)}.down{color:var(--down)}
 .foot{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 .foot p{margin:6px 0}
@@ -131,8 +136,26 @@ def _tier_var(rarity: str | None) -> str:
     return f"var(--r-{rarity.lower()})" if rarity in RARITY_KO else "var(--line)"
 
 
+def _sorted_rarities(rarities: list[str]) -> list[str]:
+    return sorted(rarities, key=lambda r: RARITY_ORDER.index(r) if r in RARITY_ORDER else 99)
+
+
+def _percent_change(before: Any, after: Any) -> str:
+    """'-8%' for plain numbers (units like 초/% allowed); '' for ranges or text."""
+    def number(value: Any) -> float | None:
+        text = str(value).strip().rstrip("%").removesuffix("초").strip()
+        try:
+            return float(text)
+        except ValueError:
+            return None
+    old, new = number(before), number(after)
+    if old is None or new is None or old == 0 or old == new:
+        return ""
+    return f"{(new - old) / abs(old) * 100:+.0f}%".replace("-", "−")
+
+
 def _card(card: dict[str, Any]) -> str:
-    rarities = sorted(card.get("rarities") or [], key=lambda r: RARITY_ORDER.index(r) if r in RARITY_ORDER else 99)
+    rarities = _sorted_rarities(card.get("rarities") or [])
     top = rarities[-1] if rarities else None
     icon = (f'<img src="{e(card["icon"])}" alt="" loading="lazy" referrerpolicy="no-referrer">'
             if card.get("icon") else "<span>?</span>")
@@ -141,14 +164,21 @@ def _card(card: dict[str, Any]) -> str:
     for change in card.get("changes") or []:
         effect = change.get("effect")
         tag = f'<span class="tag {e(effect)}">{e(EFFECT_LABELS[effect])}</span>' if effect in EFFECT_LABELS else ""
+        row_tiers = "".join(
+            f'<span class="tier sm" style="--tier:{_tier_var(r)}">{e(RARITY_KO.get(r, r))}</span>'
+            for r in _sorted_rarities(change.get("rarities") or []))
+        note = f'<span class="note">{e(change["note"])}</span>' if change.get("note") else ""
         if change.get("label") and change.get("before") is not None:
+            delta = _percent_change(change["before"], change["after"])
+            delta_html = f'<span class="delta {e(effect or "")}">{delta}</span>' if delta else ""
             changes.append(
-                f'<li><span class="label">{e(change["label"])}</span>'
+                f'<li><span class="label"><span class="lt">{e(change["label"])}</span>{row_tiers}</span>'
                 f'<span class="value"><span>{e(str(change["before"]))} → '
-                f'<span class="after {e(effect or "")}">{e(str(change["after"]))}</span></span>{tag}</span></li>')
+                f'<span class="after {e(effect or "")}">{e(str(change["after"]))}</span></span>{delta_html}{tag}</span>{note}</li>')
         else:
             text = change.get("text") or change.get("label") or ""
-            changes.append(f'<li><span class="label {e(effect or "")}">{e(text)}</span><span class="value">{tag}</span></li>')
+            changes.append(f'<li><span class="label {e(effect or "")}">{e(text)}{row_tiers}</span>'
+                           f'<span class="value">{tag}</span>{note}</li>')
     return (f'<article class="card"><div class="icon" style="--tier:{_tier_var(top)}">{icon}</div>'
             f'<div><h3>{e(card.get("name") or "")}</h3>'
             f'{f"<div class=tiers>{tiers}</div>" if tiers else ""}'

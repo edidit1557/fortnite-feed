@@ -16724,7 +16724,7 @@
  "hotfix_ops": 442,
  "items": [
   {
-   "description": "배틀로얄 전리품 변경 (2026년 11월 22일)\n\n■ 전리품에서 제외된 무기\n- 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\n■ 전리품에 추가된 무기\n- 프렌지 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\nFortnite.GG는 이 변경을 v43.10 핫픽스로 기록하고 있습니다.\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "description": "배틀로얄 전리품 변경 (2026년 11월 22일)\n\n■ 전리품에서 제외된 무기\n- 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\n■ 전리품에 추가된 무기\n- 프렌지 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
    "detail": {
     "groups": [
      {
@@ -16733,7 +16733,14 @@
         "changes": [
          {
           "effect": "down",
-          "text": "배틀로얄 전리품에서 제외"
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png",
@@ -16756,7 +16763,14 @@
         "changes": [
          {
           "effect": "up",
-          "text": "배틀로얄 전리품에 추가"
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_c/icon.png",
@@ -16787,7 +16801,7 @@
    "version": "43.10"
   },
   {
-   "description": "무기 밸런스 및 전리품 조정 (2026년 11월 17일)\nFortnite.GG 기록상 무기 4종에 버프 5건, 너프 25건이 적용됐습니다.\n\n■ 주요 변경\n- 우솝의 갤럭시 새총 [신화]: 피해량 90 → 83, 헤드샷 배율 2.11 → 2.27, 충전 시간 0.7초 → 1.0초\n- 우솝의 새총: 여러 등급의 피해량 감소\n- 슈퍼 화승 권총, 에이셉 라키의 충격 로켓: 이색 등급 상자 등장 확률 0.25% → 0.6%\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "description": "무기 밸런스 및 전리품 조정 (2026년 11월 17일)\nFortnite.GG 기록상 무기 4종에 버프 5건, 너프 25건이 적용됐습니다.\n\n■ 주요 변경\n- 우솝의 갤럭시 새총 [신화]: 피해량 90 → 83, 헤드샷 배율 2.11 → 2.27, 충전 시간 0.7초 → 1.0초\n- 우솝의 새총: 등급별 피해량 감소 (고급 75 → 68, 희귀 78 → 72, 영웅 82 → 76, 전설 86 → 79), 헤드샷 배율 1.75 → 1.9, 충전 시간 0.7초 → 1.0초\n- 슈퍼 화승 권총, 에이셉 라키의 충격 로켓: 희귀 상자 등장 확률 [이색] 0.25% → 0.6%\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
    "detail": {
     "groups": [
      {
@@ -16798,19 +16812,55 @@
           "after": "83",
           "before": "90",
           "effect": "nerf",
-          "label": "피해량"
+          "label": "피해량",
+          "rarities": [
+           "Mythic"
+          ]
+         },
+         {
+          "after": "83",
+          "before": "90",
+          "effect": "nerf",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Mythic"
+          ]
+         },
+         {
+          "after": "78.5",
+          "before": "86",
+          "effect": "nerf",
+          "label": "원거리 피해량",
+          "rarities": [
+           "Mythic"
+          ]
+         },
+         {
+          "after": "74.5",
+          "before": "82",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량",
+          "rarities": [
+           "Mythic"
+          ]
          },
          {
           "after": "2.27",
           "before": "2.11",
           "effect": "buff",
-          "label": "헤드샷 배율"
+          "label": "헤드샷 배율",
+          "rarities": [
+           "Mythic"
+          ]
          },
          {
-          "after": "1.0초",
+          "after": "1초",
           "before": "0.7초",
           "effect": "nerf",
-          "label": "충전 시간"
+          "label": "충전 시간",
+          "rarities": [
+           "Mythic"
+          ]
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png",
@@ -16822,13 +16872,95 @@
        {
         "changes": [
          {
+          "after": "68",
+          "before": "75",
           "effect": "nerf",
-          "text": "여러 등급의 피해량 감소"
+          "label": "피해량",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "72",
+          "before": "78",
+          "effect": "nerf",
+          "label": "피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "76",
+          "before": "82",
+          "effect": "nerf",
+          "label": "피해량",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "79",
+          "before": "86",
+          "effect": "nerf",
+          "label": "피해량",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "72",
+          "before": "78",
+          "effect": "nerf",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "79",
+          "before": "86",
+          "effect": "nerf",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "1.9",
+          "before": "1.75",
+          "effect": "buff",
+          "label": "헤드샷 배율",
+          "rarities": [
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ]
+         },
+         {
+          "after": "1초",
+          "before": "0.7초",
+          "effect": "nerf",
+          "label": "충전 시간",
+          "rarities": [
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ]
+         },
+         {
+          "text": "Fortnite.GG에서 접혀 있는 변경 10건은 옮기지 못했습니다."
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png",
         "name": "우솝의 새총",
-        "rarities": []
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
        }
       ],
       "kind": "stats",
@@ -16842,7 +16974,11 @@
           "after": "0.6%",
           "before": "0.25%",
           "effect": "up",
-          "label": "이색 등급 상자 등장 확률"
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Exotic"
+          ]
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_x/icon.png",
@@ -16857,7 +16993,11 @@
           "after": "0.6%",
           "before": "0.25%",
           "effect": "up",
-          "label": "이색 등급 상자 등장 확률"
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Exotic"
+          ]
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_wharfshaft_launcher_athena_x/icon.png",
@@ -16872,7 +17012,8 @@
      }
     ],
     "notes": [
-     "Fortnite.GG 기록상 무기 4종에 버프 5건, 너프 25건이 적용됐습니다. 아래는 그중 주요 변경입니다."
+     "Fortnite.GG 기록상 무기 4종에 버프 5건, 너프 25건이 적용됐습니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
     ],
     "source": "fortnitegg"
    },
@@ -16884,7 +17025,7 @@
    "version": "43.10"
   },
   {
-   "description": "배틀로얄 무기 및 전리품 변경 (2026년 11월 15일)\n\n■ 전리품에 추가된 무기\n- 플랩잭 소총 (일반·고급·희귀·영웅·전설)\n- 리크캡퍼 (영웅)\n\n■ 드롭 확률 조정\n- 번들버스 리피터 소총, 해머 돌격소총, 우솝의 새총, 폭발성 대포알\n\nFortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있습니다. 크리에이티브 전용 변경은 빼고 배틀로얄 관련 내용만 옮겼습니다.\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "description": "배틀로얄 무기 및 전리품 변경 (2026년 11월 15일)\n\n■ 전리품에 추가된 무기\n- 플랩잭 소총 (일반·고급·희귀·영웅·전설)\n- 리크캡퍼 (영웅)\n\n■ 등장 확률 감소\n- 번들버스 리피터 소총, 해머 돌격소총, 우솝의 새총, 폭발성 대포알, 조로의 삼도류\n\nFortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있습니다.\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
    "detail": {
     "groups": [
      {
@@ -16893,7 +17034,14 @@
         "changes": [
          {
           "effect": "up",
-          "text": "배틀로얄 전리품에 추가"
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_c/icon.png",
@@ -16910,7 +17058,10 @@
         "changes": [
          {
           "effect": "up",
-          "text": "배틀로얄 전리품에 추가"
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에 추가"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_athena_grandmavibes/icon.png",
@@ -16928,50 +17079,304 @@
        {
         "changes": [
          {
-          "text": "드롭 확률 조정"
+          "after": "6.6%",
+          "before": "8.6%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "1.8%",
+          "before": "2.3%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "5.9–6%",
+          "before": "7.7%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "6–10.3%",
+          "before": "7.7–13.4%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "2%",
+          "before": "2.6%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "2–3.5%",
+          "before": "2.6–4.5%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_vr/icon.png",
         "name": "번들버스 리피터 소총",
-        "rarities": []
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
        },
        {
         "changes": [
          {
-          "text": "드롭 확률 조정"
+          "after": "4.4%",
+          "before": "8.7%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "5.3%",
+          "before": "6.9%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "1.4%",
+          "before": "1.8%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "4.9–5%",
+          "before": "6.4%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "5–8.6%",
+          "before": "6.4–11.2%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "1.6–1.7%",
+          "before": "2.1%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "1.7–2.9%",
+          "before": "2.1–3.7%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_c/icon.png",
         "name": "해머 돌격소총",
-        "rarities": []
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
        },
        {
         "changes": [
          {
-          "text": "드롭 확률 조정"
+          "after": "6.1%",
+          "before": "7.9%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "1.6%",
+          "before": "2.1%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "5.7%",
+          "before": "7.4%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "5.7–9.9%",
+          "before": "7.4–12.9%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "1.9%",
+          "before": "2.5%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "1.9–3.3%",
+          "before": "2.5–4.3%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png",
         "name": "우솝의 새총",
-        "rarities": []
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
        },
        {
         "changes": [
          {
-          "text": "드롭 확률 조정"
+          "after": "6.2%",
+          "before": "9.1%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "15.6%",
+          "before": "22.5%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "15.6%",
+          "before": "22.5%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_r/icon.png",
         "name": "폭발성 대포알",
-        "rarities": []
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.34–0.59%",
+          "before": "0.69–1.2%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "5.6–8.7%",
+          "before": "8.2–17.3%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "14.1–21.5%",
+          "before": "20.4–40.4%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "14.1–21.5%",
+          "before": "20.4–40.4%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_graftedcrunchy_alt/icon.png",
+        "name": "조로의 삼도류",
+        "rarities": [
+         "Epic"
+        ]
        }
       ],
       "kind": "weight",
-      "title": "드롭 확률 조정"
+      "title": "등장 확률 변경"
      }
     ],
     "notes": [
-     "Fortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있습니다. 크리에이티브 전용 변경은 빼고 배틀로얄 관련 내용만 옮겼습니다."
+     "Fortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있으며, 여기서는 한 페이지로 합쳐 보여 줍니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
     ],
     "source": "fortnitegg"
    },
@@ -16983,11 +17388,8 @@
    "version": "43.10"
   },
   {
-   "description": "배틀로얄 및 랭크 변경 (2026년 11월 13일)\n\n■ 신화 등급이 추가된 무기\n- 증폭 번들버스 리피터 소총, 헤드헌터 도금 드라군 산탄총, 스로틀 전술 기관단총, 우솝의 갤럭시 새총, 특제 버기탄\n\n■ 랭크 배틀로얄\n- 일부 이색·희귀 등급 무기가 랭크 전리품에서 제외\n- 황금 폭죽 (전설) 추가\n- 조로의 삼도류 드롭 확률 증가\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "description": "배틀로얄 및 랭크 변경 (2026년 11월 13일)\n\n■ 신화 등급이 추가된 무기\n- 증폭 번들버스 리피터 소총, 헤드헌터 도금 드라군 산탄총, 스로틀 전술 기관단총, 우솝의 갤럭시 새총, 특제 버기탄\n\n■ 랭크 배틀로얄\n- 릴 우지 버트의 릴 기관단총, 슈퍼 화승 권총, 에이셉 라키의 충격 로켓 [이색], 폭발성 대포알 [희귀] 제외\n- 황금 폭죽 [전설] 추가\n- 조로의 삼도류 등장 확률 증가\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
    "detail": {
-    "footnotes": [
-     "랭크 배틀로얄: 일부 이색·희귀 등급 무기가 랭크 전리품에서 제외됐습니다."
-    ],
     "groups": [
      {
       "cards": [
@@ -16995,7 +17397,11 @@
         "changes": [
          {
           "effect": "up",
-          "text": "신화 등급 추가"
+          "note": "배틀로얄, 배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에 추가"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_ur/icon.png",
@@ -17008,7 +17414,11 @@
         "changes": [
          {
           "effect": "up",
-          "text": "신화 등급 추가"
+          "note": "배틀로얄, 배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에 추가"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_ur/icon.png",
@@ -17021,7 +17431,11 @@
         "changes": [
          {
           "effect": "up",
-          "text": "신화 등급 추가"
+          "note": "배틀로얄, 배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에 추가"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_ur_ore_t03/icon.png",
@@ -17034,7 +17448,11 @@
         "changes": [
          {
           "effect": "up",
-          "text": "신화 등급 추가"
+          "note": "배틀로얄, 배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에 추가"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png",
@@ -17047,7 +17465,10 @@
         "changes": [
          {
           "effect": "up",
-          "text": "신화 등급 추가"
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에 추가"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_m_bossversion/icon.png",
@@ -17065,7 +17486,79 @@
        {
         "changes": [
          {
+          "effect": "down",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "랭크 전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_smg_snoringdweller_athena_x/icon.png",
+        "name": "릴 우지 버트의 릴 기관단총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "랭크 전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_x/icon.png",
+        "name": "슈퍼 화승 권총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "랭크 전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_wharfshaft_launcher_athena_x/icon.png",
+        "name": "에이셉 라키의 충격 로켓",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "랭크 전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_r/icon.png",
+        "name": "폭발성 대포알",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
           "effect": "up",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Legendary"
+          ],
           "text": "랭크 전리품에 추가"
          }
         ],
@@ -17074,24 +17567,71 @@
         "rarities": [
          "Legendary"
         ]
-       },
+       }
+      ],
+      "kind": "loot",
+      "title": "랭크 전리품 변경"
+     },
+     {
+      "cards": [
        {
         "changes": [
          {
+          "after": "1.2%",
+          "before": "0.56%",
           "effect": "up",
-          "text": "랭크 드롭 확률 증가"
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "17.3%",
+          "before": "8.2%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "40.4%",
+          "before": "20.4%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "40.4%",
+          "before": "20.4%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_graftedcrunchy_alt/icon.png",
         "name": "조로의 삼도류",
-        "rarities": []
+        "rarities": [
+         "Epic"
+        ]
        }
       ],
-      "kind": "loot",
-      "title": "랭크 배틀로얄"
+      "kind": "weight",
+      "title": "등장 확률 변경"
      }
     ],
-    "notes": [],
+    "notes": [
+     "Fortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있으며, 여기서는 한 페이지로 합쳐 보여 줍니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
+    ],
     "source": "fortnitegg"
    },
    "guid": "fortnitegg-2026-11-13-v4310-hotfixes",
@@ -17102,16 +17642,235 @@
    "version": "43.10"
   },
   {
-   "description": "v43.10 업데이트 (2026년 11월 12일)\nFortnite.GG 기록상 무기 31종에 버프 11건, 너프 11건, 추가 21건, 제외 4건이 있었습니다. 이 수치에는 여러 게임 모드가 함께 집계돼 있습니다.\n\n■ 배틀로얄 주요 변경\n- 레버 액션 산탄총 (일반·고급·희귀·영웅·전설) 전리품 추가\n- 자동 산탄총, 도금 드라군 산탄총: 드롭 확률 감소\n- 모듈식 스트라이커 돌격소총, 스트라이커 돌격소총: 재장전 시간 약 9% 감소, 일부 건축물 피해량 감소\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "description": "v43.10 업데이트 (2026년 11월 12일)\nFortnite.GG 기록상 무기 31종에 버프 11건, 너프 11건, 추가 21건, 제외 4건이 있었습니다. 이 수치에는 여러 게임 모드가 함께 집계돼 있습니다.\n\n■ 배틀로얄 주요 변경\n- 레버 액션 산탄총 (일반·고급·희귀·영웅·전설), 릴 우지 버트의 릴 기관단총·슈퍼 화승 권총·에이셉 라키의 충격 로켓 [이색] 전리품 추가\n- 자동 산탄총, 센티널 펌프 액션 산탄총, 도금 드라군 산탄총: 등장 확률 감소\n- 모듈식 스트라이커 돌격소총, 스트라이커 돌격소총: 재장전 시간 약 9% 감소, 일부 건축물 피해량 감소\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
    "detail": {
+    "footnotes": [
+     "리로드·크리에이티브에만 해당하는 변경(강화된 무법자 산탄총, 보너래틀러 기관단총, 붕대, 실드 포션 등)은 제외했습니다."
+    ],
     "groups": [
      {
       "cards": [
        {
         "changes": [
          {
+          "after": "3.19",
+          "before": "3.52",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "3.05",
+          "before": "3.36",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "2.9",
+          "before": "3.2",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "2.76",
+          "before": "3.04",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "2.61",
+          "before": "2.88",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "22",
+          "before": "23",
+          "effect": "nerf",
+          "label": "건축물 피해량",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "24",
+          "before": "25",
+          "effect": "nerf",
+          "label": "건축물 피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "26",
+          "before": "28",
+          "effect": "nerf",
+          "label": "건축물 피해량",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "text": "Fortnite.GG에서 접혀 있는 변경 2건은 옮기지 못했습니다."
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_paprika_dps_athena_c/icon.png",
+        "name": "모듈식 스트라이커 돌격소총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2.47",
+          "before": "2.72",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Mythic"
+          ]
+         },
+         {
+          "after": "28",
+          "before": "29",
+          "effect": "nerf",
+          "label": "건축물 피해량",
+          "rarities": [
+           "Mythic"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_paprika_dps_athena_ur_boss/icon.png",
+        "name": "니샤의 모듈식 스트라이커 돌격소총",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "3.19",
+          "before": "3.52",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "3.05",
+          "before": "3.36",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "2.9",
+          "before": "3.2",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "2.76",
+          "before": "3.04",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "2.61",
+          "before": "2.88",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "22",
+          "before": "23",
+          "effect": "nerf",
+          "label": "건축물 피해량",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "24",
+          "before": "25",
+          "effect": "nerf",
+          "label": "건축물 피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "26",
+          "before": "28",
+          "effect": "nerf",
+          "label": "건축물 피해량",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "text": "Fortnite.GG에서 접혀 있는 변경 2건은 옮기지 못했습니다."
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_feralcorgipap_dps_athena_r/icon.png",
+        "name": "스트라이커 돌격소총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "stats",
+      "title": "무기 스탯 변경"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
           "effect": "up",
-          "text": "배틀로얄 전리품에 추가"
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
          }
         ],
         "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_c/icon.png",
@@ -17122,6 +17881,72 @@
          "Rare",
          "Epic",
          "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄, 블리츠 로얄",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_smg_snoringdweller_athena_x/icon.png",
+        "name": "릴 우지 버트의 릴 기관단총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_x/icon.png",
+        "name": "슈퍼 화승 권총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_wharfshaft_launcher_athena_x/icon.png",
+        "name": "에이셉 라키의 충격 로켓",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_r/icon.png",
+        "name": "폭발성 대포알",
+        "rarities": [
+         "Rare"
         ]
        }
       ],
@@ -17134,67 +17959,429 @@
         "changes": [
          {
           "effect": "down",
-          "text": "드롭 확률 감소"
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
          }
         ],
-        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png",
-        "name": "자동 산탄총",
-        "rarities": []
-       },
-       {
-        "changes": [
-         {
-          "effect": "down",
-          "text": "드롭 확률 감소"
-         }
-        ],
-        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_vr/icon.png",
-        "name": "도금 드라군 산탄총",
-        "rarities": []
+        "icon": "https://cdn.fn-api.cc/weapons/wid_flameceleb_consumable/icon.png",
+        "name": "황금 폭죽",
+        "rarities": [
+         "Legendary"
+        ]
        }
       ],
-      "kind": "weight",
-      "title": "드롭 확률 변경"
+      "kind": "loot",
+      "title": "전리품에서 제외된 아이템"
      },
      {
       "cards": [
        {
         "changes": [
          {
-          "effect": "buff",
-          "text": "재장전 시간 약 9% 감소"
+          "after": "3.1%",
+          "before": "4.7%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "rarities": [
+           "Common"
+          ]
          },
          {
-          "effect": "nerf",
-          "text": "일부 건축물 피해량 감소"
+          "after": "5.3%",
+          "before": "7%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "1.4%",
+          "before": "1.9%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "5.1%",
+          "before": "6.7%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "5.1–8.9%",
+          "before": "6.7–11.7%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "1.7%",
+          "before": "2.2%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "1.7–3%",
+          "before": "2.2–3.9%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
          }
         ],
-        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_paprika_dps_athena_c/icon.png",
-        "name": "모듈식 스트라이커 돌격소총",
-        "rarities": []
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png",
+        "name": "자동 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
        },
        {
         "changes": [
          {
-          "effect": "buff",
-          "text": "재장전 시간 약 9% 감소"
+          "after": "3.1%",
+          "before": "4.7%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "rarities": [
+           "Common"
+          ]
          },
          {
-          "effect": "nerf",
-          "text": "일부 건축물 피해량 감소"
+          "after": "5.3%",
+          "before": "7%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "1.4%",
+          "before": "1.9%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "5.1%",
+          "before": "6.7%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "5.1–8.9%",
+          "before": "6.7–11.7%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "1.7%",
+          "before": "2.2%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "1.7–3%",
+          "before": "2.2–3.9%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
          }
         ],
-        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_feralcorgipap_dps_athena_r/icon.png",
-        "name": "스트라이커 돌격소총",
-        "rarities": []
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_c/icon.png",
+        "name": "센티널 펌프 액션 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.1%",
+          "before": "1.4%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "6.4%",
+          "before": "8.4%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "1.7%",
+          "before": "2.2%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "6.1%",
+          "before": "8.1%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "6.2–10.7%",
+          "before": "8.1–14.1%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "2%",
+          "before": "2.7%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "2.1–3.6%",
+          "before": "2.7–4.7%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_vr/icon.png",
+        "name": "도금 드라군 산탄총",
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "8.6–11.1%",
+          "before": "7.1–9.2%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "8.6–11.1%",
+          "before": "7.1–9.2%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_agilechug/icon.png",
+        "name": "처그 저그",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2.1–7%",
+          "before": "1.7–5.9%",
+          "effect": "up",
+          "label": "바닥 아이템 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "7%",
+          "before": "5.5%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "16.4%",
+          "before": "13%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "16.4%",
+          "before": "13%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FImpulseGrenade%2FGameplay%2FStimpulseGrenade%2FIcons%2FT_Icon_BR_Gadget_StimpulseGrenade&format=png",
+        "name": "오버드라이브 수류탄",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.85–1.5%",
+          "before": "1.3–2.6%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "2.6%",
+          "before": "4.1–4.6%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "6.5–9.1%",
+          "before": "10.1–14.8%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "6.5–9.1%",
+          "before": "10.1–14.8%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_ziplinedeployer_vr/icon.png",
+        "name": "집라인 배치기",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.56%",
+          "before": "1.2%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "8.2%",
+          "before": "17.3%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "20.4%",
+          "before": "40.4%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "20.4%",
+          "before": "40.4%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_graftedcrunchy_alt/icon.png",
+        "name": "조로의 삼도류",
+        "rarities": [
+         "Epic"
+        ]
        }
       ],
-      "kind": "stats",
-      "title": "무기 스탯 변경"
+      "kind": "weight",
+      "title": "등장 확률 변경"
      }
     ],
     "notes": [
-     "Fortnite.GG 기록상 무기 31종에 버프 11건, 너프 11건, 추가 21건, 제외 4건이 있었습니다. 이 수치에는 여러 게임 모드가 함께 집계돼 있으며, 아래는 배틀로얄 주요 변경입니다."
+     "Fortnite.GG 기록상 무기 31종에 버프 11건, 너프 11건, 추가 21건, 제외 4건이 있었습니다. 이 수치에는 여러 게임 모드가 함께 집계돼 있으며, 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
     ],
     "source": "fortnitegg"
    },

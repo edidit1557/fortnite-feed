@@ -293,7 +293,8 @@ class SiteTests(unittest.TestCase):
             self.assertIn("새총 &lt;script&gt;", page)
             self.assertIn("&lt;b&gt;메모&lt;/b&gt;", page)
             self.assertIn('data-kind="stats"', page)
-            self.assertIn("90 → <span class=\"after nerf\">83</span></span><span class=\"tag nerf\">너프</span>", page)
+            self.assertIn('90 → <span class="after nerf">83</span></span><span class="delta nerf">−8%</span>'
+                          '<span class="tag nerf">너프</span>', page)
             self.assertIn('href="../1/"', page)
             self.assertIn('href="../../assets/site.css"', page)
             self.assertTrue((root / "v43.10" / "index.html").exists())
@@ -307,6 +308,28 @@ class SiteTests(unittest.TestCase):
             stamp = (root / "v43.10" / "2" / "index.html").stat().st_mtime_ns
             write_site(root, items)
             self.assertEqual((root / "v43.10" / "2" / "index.html").stat().st_mtime_ns, stamp, "unchanged pages are not rewritten")
+
+
+class CardRowTests(unittest.TestCase):
+    def test_row_rarities_notes_and_percent(self):
+        from scripts.site import _card, _percent_change
+        html = _card({"name": "새총", "icon": None, "rarities": ["Rare", "Uncommon"], "changes": [
+            {"label": "상자 등장 확률", "rarities": ["Epic", "Uncommon"], "before": "7.7–13.4%", "after": "6–10.3%",
+             "effect": "down", "note": "배틀로얄 · 랭크"}]})
+        self.assertLess(html.index(">고급<"), html.index(">영웅<"), "row rarities in tier order")
+        self.assertIn('<span class="note">배틀로얄 · 랭크</span>', html)
+        self.assertNotIn('class="delta', html, "no percentage for ranges")
+        self.assertEqual(_percent_change("0.7초", "1초"), "+43%")
+        self.assertEqual(_percent_change("0.25%", "0.6%"), "+140%")
+        self.assertEqual(_percent_change("3.52", "3.19"), "−9%")
+
+    def test_backfill_has_every_listed_rarity(self):
+        backfill = json.loads((Path(__file__).resolve().parents[1] / "data" / "backfill.json").read_text(encoding="utf-8"))
+        page4 = next(e for e in backfill if e["page"] == 4)
+        sling = next(c for g in page4["detail"]["groups"] for c in g["cards"] if c["name"] == "우솝의 새총")
+        damage = {tuple(c["rarities"]): (c["before"], c["after"]) for c in sling["changes"] if c.get("label") == "피해량"}
+        self.assertEqual(damage, {("Uncommon",): ("75", "68"), ("Rare",): ("78", "72"),
+                                  ("Epic",): ("82", "76"), ("Legendary",): ("86", "79")})
 
 
 class StateMigrationTests(unittest.TestCase):
