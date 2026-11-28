@@ -284,7 +284,7 @@ class KoreanTextTests(unittest.TestCase):
     def test_items_with_a_page_link_to_it(self):
         with mock.patch.object(bf, "SITE_URL", "https://example.github.io/feed"):
             item = bf.make_item("t", "d", "2026-11-29T00:00:00Z", "k", "43.20", 2, {"groups": []})
-        self.assertEqual(item["link"], "https://example.github.io/feed/v43.20/2/")
+        self.assertEqual(item["link"], "https://example.github.io/feed/updates/v43.20/2/")
 
     def test_page_numbers_continue_and_are_never_reused(self):
         counters = {}
@@ -335,25 +335,25 @@ class SiteTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             self.assertEqual(write_site(root, items), 2)
-            page = (root / "v43.10" / "2" / "index.html").read_text(encoding="utf-8")
+            page = (root / "updates" / "v43.10" / "2" / "index.html").read_text(encoding="utf-8")
             self.assertIn("새총 &lt;script&gt;", page)
             self.assertIn("&lt;b&gt;메모&lt;/b&gt;", page)
             self.assertIn('data-kind="stats"', page)
             self.assertIn('90 → <span class="after nerf">83</span></span><span class="delta nerf">−8%</span>'
                           '<span class="tag nerf">너프</span>', page)
             self.assertIn('href="../1/"', page)
-            self.assertIn('href="../../assets/site.css"', page)
-            self.assertTrue((root / "v43.10" / "index.html").exists())
+            self.assertIn('href="../../../assets/site.css"', page)
+            self.assertTrue((root / "updates" / "v43.10" / "index.html").exists())
             home = (root / "index.html").read_text(encoding="utf-8")
             latest, rail = home.split('class="rail-wrap"')
-            self.assertIn('<a href="v43.10/2/">둘째 &amp; 셋째</a>', latest, "newest item shown in full at the top")
+            self.assertIn('<a href="updates/v43.10/2/">둘째 &amp; 셋째</a>', latest, "newest item shown in full at the top")
             self.assertIn('data-kind="stats"', latest)
-            self.assertIn('href="v43.10/1/"', rail)
-            self.assertNotIn('href="v43.10/2/"', rail, "the newest item is not repeated in the rail")
+            self.assertIn('href="updates/v43.10/1/"', rail)
+            self.assertNotIn('href="updates/v43.10/2/"', rail, "the newest item is not repeated in the rail")
             self.assertIn('href="assets/site.css"', home)
-            stamp = (root / "v43.10" / "2" / "index.html").stat().st_mtime_ns
+            stamp = (root / "updates" / "v43.10" / "2" / "index.html").stat().st_mtime_ns
             write_site(root, items)
-            self.assertEqual((root / "v43.10" / "2" / "index.html").stat().st_mtime_ns, stamp, "unchanged pages are not rewritten")
+            self.assertEqual((root / "updates" / "v43.10" / "2" / "index.html").stat().st_mtime_ns, stamp, "unchanged pages are not rewritten")
 
 
 class CardRowTests(unittest.TestCase):

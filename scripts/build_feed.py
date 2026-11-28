@@ -38,7 +38,7 @@ from scripts.fnapi import API_DOCS, FnApi, FnApiError
 from scripts.hotfix import apply_datatable_hotfixes, datatable_rows, item_definition, parse_hotfixes, table_ops
 from scripts.ko_names import KoNameResolver
 from scripts.loot_source import detect_loot_tables
-from scripts.site import write_site
+from scripts.site import UPDATES_DIR, write_site
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_ROOT = Path(os.getenv("FEED_OUTPUT_ROOT", REPO_ROOT))
@@ -578,9 +578,9 @@ def site_base() -> str:
 def item_link(item: dict[str, Any]) -> str:
     """A distinct link per item: feed readers such as Millennium's External Data Sources
     drop items whose <link> repeats, so a shared link would show only one item.
-    Items with a page link to it (/v43.10/2/); others to an anchor on the index page."""
+    Items with a page link to it (/updates/v43.10/2/); others to an anchor on the index page."""
     if item.get("version") and item.get("page"):
-        return f"{site_base()}v{item['version']}/{item['page']}/"
+        return f"{site_base()}{UPDATES_DIR}/v{item['version']}/{item['page']}/"
     return f"{site_base()}#{item['guid']}"
 
 

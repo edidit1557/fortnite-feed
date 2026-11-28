@@ -1,5 +1,5 @@
 """Static Korean pages: the front page (newest item in full, older ones in a scroll rail),
-one page per feed item at /v<version>/<n>/, and a per-version list at /v<version>/.
+one page per feed item at /updates/v<version>/<n>/, and a per-version list at /updates/v<version>/.
 
 Pages are written next to feed.xml so GitHub Pages serves them. Output is deterministic
 (no build timestamps), so unchanged items do not produce commits.
@@ -247,7 +247,7 @@ def _source_footer(detail: dict[str, Any]) -> str:
 
 def render_item(item: dict[str, Any], siblings: list[dict[str, Any]]) -> str:
     version, page = item["version"], int(item["page"])
-    parts = [f'<nav class="crumbs"><a href="../../">← 전체 업데이트</a> · <a href="../">v{e(version)} 목록</a></nav>']
+    parts = [f'<nav class="crumbs"><a href="../../../">← 전체 업데이트</a> · <a href="../">v{e(version)} 목록</a></nav>']
     parts += _item_content(item, f"<h1>{e(item['title'])}</h1>")
 
     ordered = sorted(siblings, key=lambda i: int(i["page"]))
@@ -261,11 +261,14 @@ def render_item(item: dict[str, Any], siblings: list[dict[str, Any]]) -> str:
         next_link = f'<a href="../{int(n["page"])}/">다음: {e(n["title"])} →</a>'
     parts.append(f'<nav class="pager">{prev_link}{next_link}</nav>')
     parts.append(_source_footer(item.get("detail") or {}))
-    return _page(item["title"], "\n".join(parts), depth=2)
+    return _page(item["title"], "\n".join(parts), depth=3)
+
+
+UPDATES_DIR = "updates"  # item pages live at /updates/v<version>/<n>/
 
 
 def _item_href(item: dict[str, Any]) -> str:
-    return f'v{item["version"]}/{int(item["page"])}/'
+    return f'{UPDATES_DIR}/v{item["version"]}/{int(item["page"])}/'
 
 
 def _rail_card(item: dict[str, Any]) -> str:
@@ -320,9 +323,9 @@ def render_version(version: str, items: list[dict[str, Any]]) -> str:
         f'<li><a href="{int(i["page"])}/">{int(i["page"])}. {e(i["title"])}</a>'
         f'<div class="date">{_date_ko(i["published"])}</div></li>'
         for i in sorted(items, key=lambda i: int(i["page"])))
-    body = (f'<nav class="crumbs"><a href="../">← 전체 업데이트</a></nav>'
+    body = (f'<nav class="crumbs"><a href="../../">← 전체 업데이트</a></nav>'
             f"<h1>포트나이트 v{e(version)} 변경 사항</h1><ul class=\"list\">{rows}</ul>")
-    return _page(f"포트나이트 v{version} 변경 사항", body, depth=1)
+    return _page(f"포트나이트 v{version} 변경 사항", body, depth=2)
 
 
 def _write_if_changed(path: Path, text: str) -> None:
@@ -344,7 +347,8 @@ def write_site(root: Path, items: list[dict[str, Any]], base_url: str = "") -> i
         by_version.setdefault(str(item["version"]), []).append(item)
     for version, version_items in by_version.items():
         for item in version_items:
-            _write_if_changed(root / f"v{version}" / str(int(item["page"])) / "index.html", render_item(item, version_items))
-        _write_if_changed(root / f"v{version}" / "index.html", render_version(version, version_items))
+            _write_if_changed(root / UPDATES_DIR / f"v{version}" / str(int(item["page"])) / "index.html",
+                              render_item(item, version_items))
+        _write_if_changed(root / UPDATES_DIR / f"v{version}" / "index.html", render_version(version, version_items))
     _write_if_changed(root / "index.html", render_home(items))
     return len(paged)
