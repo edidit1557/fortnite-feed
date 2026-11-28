@@ -281,6 +281,21 @@ class KoreanTextTests(unittest.TestCase):
         with mock.patch.object(bf, "fetch_seasons", return_value=[]):  # FN Api not updated yet
             self.assertEqual(bf.refresh_seasons_if_needed(None, [s43], [new]), [s43])
 
+    def test_update_and_hotfix_categories(self):
+        items = [
+            {"guid": "fortnitegg-2026-11-12-v4310-update", "title": "u", "published": "2026-11-12T00:00:00Z", "description": ""},
+            {"guid": "fortnitegg-2026-11-13-v4310-hotfixes", "title": "h", "published": "2026-11-13T00:00:00Z", "description": ""},
+            bf.make_item("auto", "", "2026-11-30T00:00:00Z", "k", "44.00", 1, None, "update"),
+        ]
+        root = ET.fromstring(bf.make_feed(items))
+        cats = {i.findtext("title"): [c.text for c in i.findall("category")] for i in root.iter("item")}
+        self.assertEqual(cats["u"], ["배틀로얄 게임플레이", "업데이트"])
+        self.assertEqual(cats["h"], ["배틀로얄 게임플레이", "핫픽스"])
+        self.assertEqual(cats["auto"][-1], "업데이트")
+        title, _ = bf.build_item_text("44.00", {"added": [], "removed": [], "weight": []},
+                                      [("W", "DmgPB", 1.0, 2.0)], {"W": {"name": "Gun"}}, {}, None, "hotfix")
+        self.assertTrue(title.startswith("포트나이트 v44.00 핫픽스 — "))
+
     def test_items_with_a_page_link_to_it(self):
         with mock.patch.object(bf, "SITE_URL", "https://example.github.io/feed"):
             item = bf.make_item("t", "d", "2026-11-29T00:00:00Z", "k", "43.20", 2, {"groups": []})

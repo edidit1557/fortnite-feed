@@ -449,7 +449,8 @@ def source_change(old: list[dict[str, str]], new: list[dict[str, str]]) -> dict[
 
 
 def build_item_text(
-    version: str, loot: dict[str, Any], stats: list, infos, names_ko, sources: dict[str, list[str]] | None = None
+    version: str, loot: dict[str, Any], stats: list, infos, names_ko, sources: dict[str, list[str]] | None = None,
+    kind: str | None = None,
 ) -> tuple[str, str]:
     added = grouped_lines(loot["added"], infos, names_ko)
     removed = grouped_lines(loot["removed"], infos, names_ko)
@@ -470,7 +471,8 @@ def build_item_text(
         parts.append(f"드롭 가중치 조정 {count(c[0] for c in loot['weight'])}종")
     if stat_text:
         parts.append(f"스탯 변경 {count(c[0] for c in stats)}종")
-    title = f"포트나이트 v{version} 배틀로얄 — " + ", ".join(parts)
+    label = {"update": "업데이트", "hotfix": "핫픽스"}.get(kind or "", "배틀로얄")
+    title = f"포트나이트 v{version} {label} — " + ", ".join(parts)
 
     body = [f"포트나이트 v{version} 배틀로얄 게임플레이 변경 사항", ""]
     if source_lines:
@@ -559,15 +561,28 @@ def build_item_detail(loot: dict[str, Any], stats: list, infos, names_ko, source
 # RSS
 # --------------------------------------------------------------------------- #
 def make_item(title: str, description: str, published: str, key: str,
-              version: str | None = None, page: int | None = None, detail: dict | None = None) -> dict[str, Any]:
+              version: str | None = None, page: int | None = None, detail: dict | None = None,
+              kind: str | None = None) -> dict[str, Any]:
     guid = "fnkr-" + hashlib.sha256(key.encode("utf-8")).hexdigest()[:20]
     item: dict[str, Any] = {"guid": guid, "title": title, "published": published, "description": description}
     if version and page:
         item.update(version=version, page=page)
     if detail:
         item["detail"] = detail
+    if kind:
+        item["kind"] = kind
     item["link"] = item_link(item)
     return item
+
+
+KIND_KO = {"update": "업데이트", "hotfix": "핫픽스"}
+
+
+def item_kind(item: dict[str, Any]) -> str:
+    """'update' or 'hotfix'. History entries carry it in their guid (…-v4310-update)."""
+    if item.get("kind") in KIND_KO:
+        return item["kind"]
+    return "update" if str(item.get("guid", "")).endswith("-update") else "hotfix"
 
 
 def site_base() -> str:
@@ -689,6 +704,9 @@ def make_feed(items: list[dict[str, str]], seasons: list[dict[str, Any]] | None 
         ET.SubElement(node, "pubDate").text = format_datetime(parse_time(item["published"]))
         ET.SubElement(node, "description").text = item["description"]
         ET.SubElement(node, "category").text = "배틀로얄 게임플레이"
+        # "업데이트" lets the modified External Data Sources plugin show the entry as a
+        # Steam update event (patch-notes icon); "핫픽스" stays a plain news entry.
+        ET.SubElement(node, "category").text = KIND_KO[item_kind(item)]
         # Steam (Millennium External Data Sources) uses an image enclosure as the news
         # card picture, shown at 16:9; without one it falls back to the game's banner.
         image = season_image(item["published"], seasons or [], item.get("version"))
@@ -782,11 +800,13 @@ def main() -> int:
                 {item: {"name": infos[item]["name"], "path": infos[item].get("path")} for item in changed}
             )
             resolver.save()
-            title, description = build_item_text(build["version"], loot_diff, stat_diff, infos, names_ko, sources_diff)
+            # A change found right after a new game build is an update; on the same build, a hotfix.
+            kind = "hotfix" if same_build else "update"
+            title, description = build_item_text(build["version"], loot_diff, stat_diff, infos, names_ko, sources_diff, kind)
             detail = build_item_detail(loot_diff, stat_diff, infos, names_ko, sources_diff)
             digest = json.dumps([build["build"], loot_diff, stat_diff], sort_keys=True)
             page = next_page(items, state["page_counters"], build["version"])
-            items.append(make_item(title, description, now, digest, build["version"], page, detail))
+            items.append(make_item(title, description, now, digest, build["version"], page, detail, kind))
             entry_title = title
             log.info("New feed entry: %s", title)
         else:
