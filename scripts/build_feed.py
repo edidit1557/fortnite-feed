@@ -577,7 +577,7 @@ def make_item(title: str, description: str, published: str, key: str,
 
 KIND_KO = {"update": "업데이트", "hotfix": "핫픽스"}
 
-# Steam EProtoClanEventType values for the card of a major-version (vXX.00) entry.
+# Steam EProtoClanEventType values for entry cards (see card_type).
 STEAM_SEASON_UPDATE = 33  # "시즌 업데이트"
 STEAM_SMALL_UPDATE = 12   # "소규모 업데이트 및 패치 노트"
 
@@ -589,11 +589,11 @@ def is_major_version(version: Any) -> bool:
 
 
 def card_type(item: dict[str, Any]) -> int | None:
-    """Card type for major-version entries: season update for the update, small update
-    for its hotfixes. Other entries keep the plugin's default card (news)."""
-    if not is_major_version(item.get("version")):
-        return None
-    return STEAM_SEASON_UPDATE if item_kind(item) == "update" else STEAM_SMALL_UPDATE
+    """Card type: every hotfix is a small update; a major-version (vXX.00) update is a season
+    update. Minor-version updates keep the plugin's default card (news)."""
+    if item_kind(item) == "hotfix":
+        return STEAM_SMALL_UPDATE
+    return STEAM_SEASON_UPDATE if is_major_version(item.get("version")) else None
 
 
 def item_kind(item: dict[str, Any]) -> str:

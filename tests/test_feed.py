@@ -290,7 +290,7 @@ class KoreanTextTests(unittest.TestCase):
         root = ET.fromstring(bf.make_feed(items))
         cats = {i.findtext("title"): [c.text for c in i.findall("category")] for i in root.iter("item")}
         self.assertEqual(cats["u"], ["배틀로얄 게임플레이", "업데이트"])
-        self.assertEqual(cats["h"], ["배틀로얄 게임플레이", "핫픽스"])
+        self.assertEqual(cats["h"], ["배틀로얄 게임플레이", "핫픽스", "steam-card-type:12"])
         self.assertEqual(cats["auto"][1:], ["업데이트", "steam-card-type:33"], "v44.00 update: season update card")
         title, _ = bf.build_item_text("44.00", {"added": [], "removed": [], "weight": []},
                                       [("W", "DmgPB", 1.0, 2.0)], {"W": {"name": "Gun"}}, {}, None, "hotfix")
@@ -306,7 +306,7 @@ class KoreanTextTests(unittest.TestCase):
         self.assertEqual(cats["fortnitegg-2026-11-01-v4300-update"], ["업데이트", "steam-card-type:33"])
         self.assertEqual(cats["fortnitegg-2026-11-02-v4300-hotfix"], ["핫픽스", "steam-card-type:12"])
         self.assertEqual(cats["fortnitegg-2026-11-12-v4310-update"], ["업데이트"])
-        self.assertEqual(cats["fortnitegg-2026-11-13-v4310-hotfixes"], ["핫픽스"])
+        self.assertEqual(cats["fortnitegg-2026-11-13-v4310-hotfixes"], ["핫픽스", "steam-card-type:12"], "minor hotfix too")
         self.assertTrue(bf.is_major_version("44.00"))
         self.assertFalse(bf.is_major_version("44.10"))
         self.assertFalse(bf.is_major_version(None))
