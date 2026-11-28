@@ -337,7 +337,7 @@ def render_home(items: list[dict[str, Any]]) -> str:
             '<div class="rail" tabindex="0" aria-label="이전 업데이트 목록">'
             + "".join(_rail_card(i) for i in older) + "</div></div>")
     parts.append('<footer class="foot"><p>데이터 출처: <a href="https://fn-api.cc/docs">FN Api</a>가 공개하는 포트나이트 게임 파일과 '
-                 'Epic 핫픽스 설정을 6시간마다 비교합니다. 무기 이름은 게임의 공식 한국어 번역입니다. 자동 추적 이전 기록은 '
+                 'Epic 핫픽스 설정을 1시간마다 비교합니다. 무기 이름은 게임의 공식 한국어 번역입니다. 자동 추적 이전 기록은 '
                  '<a href="https://fortnite.gg/weapons/changes">Fortnite.GG 무기 변경 기록</a>에서 옮겨 왔습니다.</p>'
                  "<p>Epic Games와 관련이 없는 비공식 커뮤니티 프로젝트이며, 공식 패치 노트가 아닙니다.</p></footer>")
     return _page("포트나이트 게임플레이 업데이트", "\n".join(parts), depth=0)

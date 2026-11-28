@@ -14,6 +14,31 @@ from scripts.loot_source import eval_tag_query, plugin_loot_table, version_in_ra
 LOOT = "/DelilahLoot/DataTables/DelilahLootPackageData_Client"
 
 
+def turbo(value):
+    """Encode like React Router's single fetch (turbo-stream), enough for the news tests."""
+    flat, keys = [], {}
+
+    def ref(v):
+        if v is None:
+            return -5
+        if isinstance(v, (str, int, float, bool)) and not isinstance(v, dict):
+            key = (type(v).__name__, v)
+            if key not in keys:
+                keys[key] = len(flat)
+                flat.append(v)
+            return keys[key]
+        index = len(flat)
+        flat.append(None)
+        if isinstance(v, dict):
+            flat[index] = {f"_{ref(k)}": ref(x) for k, x in v.items()}
+        else:
+            flat[index] = [ref(x) for x in v]
+        return index
+
+    ref(value)
+    return json.dumps(flat, ensure_ascii=False) + "\n"
+
+
 class HotfixTests(unittest.TestCase):
     INI = "\n".join([
         "[AssetHotfix]",
@@ -311,37 +336,66 @@ class KoreanTextTests(unittest.TestCase):
         self.assertFalse(bf.is_major_version("44.10"))
         self.assertFalse(bf.is_major_version(None))
 
-    def test_ingame_news_is_feed_only_with_its_own_image(self):
-        fetched = ("2026-11-26T03:00:08Z", [
-            {"id": "b2", "title": "새 소식", "image": "https://cdn/b.jpeg", "sortingPriority": 90},
-            {"id": "a1", "title": "골든 위크 ", "image": "https://cdn/a.jpeg?width=1920", "sortingPriority": 100},
-        ])
-        news = bf.update_ingame_news({}, fetched, "2026-11-29T00:00:00Z")
-        self.assertEqual(news["a1"], {"title": "골든 위크", "image": "https://cdn/a.jpeg?width=1920",
-                                      "published": "2026-11-26T03:00:08Z"})
-        self.assertEqual(news["b2"]["published"], "2026-11-26T03:00:07Z", "news-tab order kept one second apart")
-        # A later run keeps the first date; a vanished message stays; a failed fetch changes nothing.
-        later = bf.update_ingame_news(news, ("2026-12-01T00:00:00Z", [{"id": "c3", "title": "C", "image": None}]),
-                                      "2026-12-01T06:00:00Z")
-        self.assertEqual(later["a1"]["published"], "2026-11-26T03:00:08Z")
-        self.assertEqual(later["c3"]["published"], "2026-12-01T00:00:00Z")
-        self.assertIs(bf.update_ingame_news(news, None, "2026-12-01T00:00:00Z"), news)
-        future = bf.update_ingame_news({}, ("2030-01-01T00:00:00Z", [{"id": "d", "title": "D"}]), "2026-12-01T00:00:00Z")
-        self.assertEqual(future["d"]["published"], "2026-12-01T00:00:00Z", "a batch date in the future is not trusted")
+    def test_fortnite_news_is_feed_only_with_excerpt(self):
+        from scripts import fortnite_news as fn
+        page = turbo({"routes/news._index": {"data": {
+            "heroNewsItem": None,
+            "featuredNewsItems": [{"slug": "/news/teto", "heading": "테토  뮤직 패스 ", "imgSrc": "https://cms/teto",
+                                   "external": False}],
+            "recentNewsItems": {"newsItems": [
+                {"slug": "/news/crew", "heading": "크루 변경", "imgSrc": "https://cms/crew", "external": False},
+                {"slug": "/news/teto", "heading": "dup", "imgSrc": None, "external": False},
+                {"slug": "https://elsewhere", "heading": "외부", "external": True},
+            ]},
+        }}})
+        listed = fn.parse_news_list(fn.decode_turbo_stream(page))
+        self.assertEqual([(e["slug"], e["title"]) for e in listed], [("/news/teto", "테토 뮤직 패스"), ("/news/crew", "크루 변경")])
+
+        def para(*texts):
+            return {"type": "paragraph", "children": [{"text": t} for t in texts]}
+        sections = [
+            {"__typename": "ElementRichText", "text": {"raw": {"children": [
+                para("첫 줄 ", "이어짐"), para(""),
+                {"type": "paragraph", "children": [{"text": "링크 "}, {"type": "link", "children": [{"text": "여기"}]}]}]}}},
+            {"__typename": "ElementArticleImage", "image": {"url": "https://cms/img"}},
+            {"__typename": "ElementRichText", "text": {"raw": {"children": [
+                {"type": "heading-two", "children": [{"text": "제목"}]},
+                {"type": "bulleted-list", "children": [{"type": "list-item", "children": [
+                    {"type": "list-item-child", "children": [para("항목")]}]}]},
+                para("다섯째 줄은 빠짐")]}}},
+        ]
+        article = turbo({"routes/news.$": {"data": {"newsArticle": {
+            "publishedDate": "2026-11-11", "title": "테토", "asset": {"url": "https://cms/1920/teto"}, "sections": sections}}}})
+        parsed = fn.parse_article(fn.decode_turbo_stream(article))
+        self.assertEqual(parsed["lines"], ["첫 줄 이어짐", "링크 여기", "제목", "- 항목"], "first 4 non-empty lines")
+        self.assertEqual(parsed["date"], "2026-11-11")
+
+        fetched = []
+        def fetch(slug):
+            fetched.append(slug)
+            return None if slug == "/news/crew" else parsed
+        news = fn.update_site_news({}, listed, "2026-11-29T00:00:00Z", fetch)
+        self.assertEqual(list(news), ["/news/teto"], "a failed article read is retried next run")
+        self.assertEqual(news["/news/teto"], {"title": "테토 뮤직 패스", "image": "https://cms/1920/teto",
+                                              "published": "2026-11-11T03:00:00Z", "excerpt": parsed["lines"]})
+        fetched.clear()
+        again = fn.update_site_news(news, listed, "2026-11-29T01:00:00Z", lambda slug: dict(parsed, date="2026-11-29"))
+        self.assertEqual(again["/news/teto"], news["/news/teto"], "known articles are not refetched")
+        self.assertEqual(again["/news/crew"]["published"], "2026-11-29T00:59:59Z", "today, before noon KST: now, page order")
+        self.assertIs(fn.update_site_news(news, None, "2026-11-29T01:00:00Z", fetch), news)
 
         seasons = [{"season": 43, "start": "2026-11-01T00:00:00Z", "end": "2026-12-05T00:00:00Z", "image": "https://cdn/43.jpg"}]
-        root = ET.fromstring(bf.make_feed(bf.ingame_news_items(news), seasons))
-        items = {i.findtext("guid"): i for i in root.iter("item")}
-        a1 = items["ingame-a1"]
-        self.assertEqual(a1.findtext("link"), "https://www.fortnite.com/news#a1")
-        self.assertEqual(a1.find("enclosure").get("url"), "https://cdn/a.jpeg?width=1920", "news image, not key art")
-        self.assertEqual([c.text for c in a1.findall("category")], ["배틀로얄 게임플레이", "뉴스"], "no card-type: plain news")
-        self.assertEqual(a1.findtext("description") or "", "")
+        root = ET.fromstring(bf.make_feed(fn.site_news_items(news), seasons))
+        node = {i.findtext("guid"): i for i in root.iter("item")}["fortnite-news-teto"]
+        self.assertEqual(node.findtext("link"), "https://www.fortnite.com/news/teto?lang=ko")
+        self.assertEqual(node.find("enclosure").get("url"), "https://cms/1920/teto", "article image, not key art")
+        self.assertEqual([c.text for c in node.findall("category")], ["배틀로얄 게임플레이", "뉴스"], "no card-type: plain news")
+        self.assertEqual(node.findtext("description"), "첫 줄 이어짐\n링크 여기\n제목\n- 항목")
 
         with tempfile.TemporaryDirectory() as tmp:
             from scripts.site import write_site
             self.assertEqual(write_site(Path(tmp), []), 0)
-            self.assertNotIn("골든 위크", (Path(tmp) / "index.html").read_text(encoding="utf-8"))
+            self.assertNotIn("테토", (Path(tmp) / "index.html").read_text(encoding="utf-8"))
 
     def test_items_with_a_page_link_to_it(self):
         with mock.patch.object(bf, "SITE_URL", "https://example.github.io/feed"):

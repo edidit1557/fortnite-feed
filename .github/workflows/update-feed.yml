@@ -13,7 +13,7 @@ on:
       - "data/config.json"
       - "requirements.txt"
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
 
 permissions:
   contents: write

@@ -35,6 +35,7 @@ from urllib.parse import quote
 import xml.etree.ElementTree as ET
 
 from scripts.fnapi import API_DOCS, FnApi, FnApiError
+from scripts.fortnite_news import fetch_article, fetch_news_list, site_news_items, update_site_news
 from scripts.hotfix import apply_datatable_hotfixes, datatable_rows, item_definition, parse_hotfixes, table_ops
 from scripts.ko_names import KoNameResolver
 from scripts.loot_source import detect_loot_tables
@@ -143,8 +144,9 @@ def load_state() -> dict[str, Any]:
         items = [i for i in items if not str(i.get("guid", "")).startswith("fnapi-")]
         state = {"schema_version": SCHEMA_VERSION}
     state["items"] = items
-    for key in ("loot", "stats", "weapons", "cache", "page_counters", "ingame_news"):
+    for key in ("loot", "stats", "weapons", "cache", "page_counters", "site_news"):
         state.setdefault(key, {})
+    state.pop("ingame_news", None)  # replaced by fortnite.com news
     state.setdefault("loot_source", [])
     return state
 
@@ -592,7 +594,7 @@ def is_major_version(version: Any) -> bool:
 
 def card_type(item: dict[str, Any]) -> int | None:
     """Card type: every hotfix is a small update; a major-version (vXX.00) update is a season
-    update; any other update is a regular update. In-game news keeps the default (news)."""
+    update; any other update is a regular update. News keeps the default (news)."""
     kind = item_kind(item)
     if kind == "news":
         return None
@@ -617,72 +619,11 @@ def item_link(item: dict[str, Any]) -> str:
     """A distinct link per item: feed readers such as Millennium's External Data Sources
     drop items whose <link> repeats, so a shared link would show only one item.
     Items with a page link to it (/updates/v43.10/2/); others to an anchor on the index page."""
-    if item.get("link") and item_kind(item) == "news":  # in-game news: its own unique link
+    if item.get("link") and item_kind(item) == "news":  # fortnite.com news: the article
         return item["link"]
     if item.get("version") and item.get("page"):
         return f"{site_base()}{UPDATES_DIR}/v{item['version']}/{item['page']}/"
     return f"{site_base()}#{item['guid']}"
-
-
-INGAME_NEWS_URL = "https://fortnite-api.com/v2/news/br"
-INGAME_NEWS_LINK = "https://www.fortnite.com/news"
-MAX_INGAME_NEWS = 20
-
-
-def fetch_ingame_news(session: Any = None) -> tuple[str | None, list[dict[str, Any]]] | None:
-    """Epic's in-game Battle Royale news (lobby news tab) in Korean, via fortnite-api.com.
-
-    fortnite.com/news itself sits behind a bot check, so it is not fetched. Returns
-    (batch date, visible messages) or None when the service cannot be read."""
-    import requests
-
-    try:
-        resp = (session or requests).get(INGAME_NEWS_URL, params={"language": "ko"}, timeout=30,
-                                         headers={"User-Agent": "FortniteGameplayFeed/3.0"})
-        resp.raise_for_status()
-        data = resp.json().get("data") or {}
-    except Exception as exc:
-        log.warning("Could not read in-game news; keeping the previous list: %s", exc)
-        return None
-    messages = [m for m in data.get("motds") or [] if not m.get("hidden") and m.get("id") and m.get("title")]
-    return data.get("date"), messages
-
-
-def update_ingame_news(known: dict[str, dict[str, Any]], fetched, now: str) -> dict[str, dict[str, Any]]:
-    """Remember each news message once, dated when Epic's news batch changed (or first seen).
-
-    Messages are kept after they leave the game's news tab, newest MAX_INGAME_NEWS only."""
-    if fetched is None:
-        return known
-    batch_date, messages = fetched
-    when = parse_time(batch_date if batch_date and parse_time(batch_date) <= parse_time(now) else now)
-    news = dict(known)
-    # The news tab's order (sortingPriority, highest first) becomes one second per step,
-    # so newest-first readers show the batch in the game's order.
-    ordered = sorted(messages, key=lambda m: -(m.get("sortingPriority") or 0))
-    for index, message in enumerate(ordered):
-        if message["id"] not in news:
-            moment = when - timedelta(seconds=index)
-            news[message["id"]] = {
-                "title": message["title"].strip(),
-                "image": message.get("image") or message.get("tileImage"),
-                "published": moment.isoformat().replace("+00:00", "Z"),
-            }
-    newest = sorted(news.items(), key=lambda kv: (kv[1]["published"], kv[0]), reverse=True)[:MAX_INGAME_NEWS]
-    return dict(sorted(newest))
-
-
-def ingame_news_items(news: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
-    """Feed-only items for in-game news: title, image and date, no body; not used for site pages."""
-    return [{
-        "guid": f"ingame-{news_id}",
-        "kind": "news",
-        "title": entry["title"],
-        "published": entry["published"],
-        "description": "",
-        "image": entry.get("image"),
-        "link": f"{INGAME_NEWS_LINK}#{news_id}",  # unique per item; the plugin drops repeated links
-    } for news_id, entry in news.items()]
 
 
 def fetch_seasons(api: FnApi) -> list[dict[str, Any]]:
@@ -903,12 +844,12 @@ def main() -> int:
         if any(sources_diff.values()):
             log.info("Loot sources changed: %s", sources_diff)
 
-    # In-game news goes to the Steam feed only (not the site pages).
-    known_news = state["ingame_news"]
-    ingame_news = update_ingame_news(known_news, fetch_ingame_news(), now)
-    new_news = sorted(set(ingame_news) - set(known_news))
+    # fortnite.com news goes to the Steam feed only (not the site pages).
+    known_news = state["site_news"]
+    site_news = update_site_news(known_news, fetch_news_list(), now, fetch_article)
+    new_news = sorted(set(site_news) - set(known_news))
     if new_news:
-        log.info("New in-game news: %s", ", ".join(ingame_news[n]["title"] for n in new_news))
+        log.info("New fortnite.com news: %s", ", ".join(site_news[n]["title"] for n in new_news))
 
     plugin_list = ", ".join("`" + s["plugin"] + "`" for s in sources)
     write_job_summary([
@@ -916,7 +857,7 @@ def main() -> int:
         f"- 전리품 테이블: {plugin_list}",
         f"- 추적 무기: {len(loot)}종, 스탯: {len(stats)}종, 핫픽스 줄: {len(ops)}",
         f"- 결과: {entry_title or ('기준 데이터 저장' if not state['loot'] else '변경 없음')}",
-        f"- 게임 내 뉴스: {len(ingame_news)}개 (새 소식 {len(new_news)}개)",
+        f"- 포트나이트 소식: {len(site_news)}개 (새 소식 {len(new_news)}개)",
     ])
 
     cache["seasons"] = refresh_seasons_if_needed(api, cache.get("seasons") or [], items)
@@ -934,10 +875,10 @@ def main() -> int:
             # Non-weapon items are kept too, so their records are not refetched every run.
             "weapons": {k: v for k, v in sorted(infos.items()) if k in loot_all or k in removed},
             "items": sorted(items, key=lambda item: item["published"], reverse=True)[:MAX_ITEMS],
-            "ingame_news": ingame_news,
+            "site_news": site_news,
         }
     )
-    feed_bytes = make_feed(state["items"] + ingame_news_items(ingame_news), cache.get("seasons"))
+    feed_bytes = make_feed(state["items"] + site_news_items(site_news), cache.get("seasons"))
     ET.fromstring(feed_bytes)
     FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
