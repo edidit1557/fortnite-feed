@@ -323,6 +323,17 @@ class CardRowTests(unittest.TestCase):
         self.assertEqual(_percent_change("0.25%", "0.6%"), "+140%")
         self.assertEqual(_percent_change("3.52", "3.19"), "−9%")
 
+    def test_text_rows_skip_tiers_already_on_the_card(self):
+        from scripts.site import _card
+        all5 = ["Common", "Uncommon", "Rare", "Epic", "Legendary"]
+        html = _card({"name": "자동 산탄총", "icon": None, "rarities": all5,
+                      "changes": [{"text": "전리품에서 제외", "rarities": all5, "effect": "down"}]})
+        self.assertNotIn("tier sm", html)
+        self.assertIn('<span class="label down">전리품에서 제외</span>', html)
+        partial = _card({"name": "총", "icon": None, "rarities": ["Rare", "Epic"],
+                         "changes": [{"text": "랭크에서 제외", "rarities": ["Epic"]}, {"text": "추가", "rarities": ["Rare"]}]})
+        self.assertEqual(partial.count("tier sm"), 2, "rows naming only some tiers keep their chips")
+
     def test_backfill_has_every_listed_rarity(self):
         backfill = json.loads((Path(__file__).resolve().parents[1] / "data" / "backfill.json").read_text(encoding="utf-8"))
         page4 = next(e for e in backfill if e["page"] == 4)

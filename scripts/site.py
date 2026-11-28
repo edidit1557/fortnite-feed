@@ -50,6 +50,7 @@ background:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--tier) 55%,t
 border:1px solid color-mix(in srgb,var(--tier) 60%,transparent)}
 .icon img{width:64px;height:64px;object-fit:contain}
 .icon span{font-size:26px;color:var(--muted)}
+.card>div:last-child{flex:1;min-width:0}
 .card h3{margin:0;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
 .tiers{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 8px}
 .tier{font-size:12px;line-height:1;padding:4px 7px;border-radius:6px;color:#0b0e13;font-weight:600;background:var(--tier)}
@@ -177,6 +178,8 @@ def _card(card: dict[str, Any]) -> str:
                 f'<span class="after {e(effect or "")}">{e(str(change["after"]))}</span></span>{delta_html}{tag}</span>{note}</li>')
         else:
             text = change.get("text") or change.get("label") or ""
+            if set(change.get("rarities") or []) == set(rarities):
+                row_tiers = ""  # same tiers as the card header; repeating them only crowds the row
             changes.append(f'<li><span class="label {e(effect or "")}">{e(text)}{row_tiers}</span>'
                            f'<span class="value">{tag}</span>{note}</li>')
     return (f'<article class="card"><div class="icon" style="--tier:{_tier_var(top)}">{icon}</div>'
