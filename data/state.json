@@ -16725,38 +16725,485 @@
  "items": [
   {
    "description": "배틀로얄 전리품 변경 (2026년 11월 22일)\n\n■ 전리품에서 제외된 무기\n- 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\n■ 전리품에 추가된 무기\n- 프렌지 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\nFortnite.GG는 이 변경을 v43.10 핫픽스로 기록하고 있습니다.\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "text": "배틀로얄 전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png",
+        "name": "자동 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에서 제외된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "배틀로얄 전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_c/icon.png",
+        "name": "프렌지 자동 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에 추가된 무기"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG는 이 변경을 v43.10 핫픽스로 기록하고 있습니다."
+    ],
+    "source": "fortnitegg"
+   },
    "guid": "fortnitegg-2026-11-22-v4310-hotfix",
    "link": "https://fortnite.gg/weapons/changes",
+   "page": 5,
    "published": "2026-11-22T00:00:00Z",
-   "title": "포트나이트 v43.10 핫픽스 — 자동 산탄총 제외, 프렌지 자동 산탄총 추가"
+   "title": "포트나이트 v43.10 핫픽스 — 자동 산탄총 제외, 프렌지 자동 산탄총 추가",
+   "version": "43.10"
   },
   {
    "description": "무기 밸런스 및 전리품 조정 (2026년 11월 17일)\nFortnite.GG 기록상 무기 4종에 버프 5건, 너프 25건이 적용됐습니다.\n\n■ 주요 변경\n- 우솝의 갤럭시 새총 [신화]: 피해량 90 → 83, 헤드샷 배율 2.11 → 2.27, 충전 시간 0.7초 → 1.0초\n- 우솝의 새총: 여러 등급의 피해량 감소\n- 슈퍼 화승 권총, 에이셉 라키의 충격 로켓: 이색 등급 상자 등장 확률 0.25% → 0.6%\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "83",
+          "before": "90",
+          "effect": "nerf",
+          "label": "피해량"
+         },
+         {
+          "after": "2.27",
+          "before": "2.11",
+          "effect": "buff",
+          "label": "헤드샷 배율"
+         },
+         {
+          "after": "1.0초",
+          "before": "0.7초",
+          "effect": "nerf",
+          "label": "충전 시간"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png",
+        "name": "우솝의 갤럭시 새총",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "nerf",
+          "text": "여러 등급의 피해량 감소"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png",
+        "name": "우솝의 새총",
+        "rarities": []
+       }
+      ],
+      "kind": "stats",
+      "title": "무기 스탯 변경"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "0.6%",
+          "before": "0.25%",
+          "effect": "up",
+          "label": "이색 등급 상자 등장 확률"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_x/icon.png",
+        "name": "슈퍼 화승 권총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.6%",
+          "before": "0.25%",
+          "effect": "up",
+          "label": "이색 등급 상자 등장 확률"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_wharfshaft_launcher_athena_x/icon.png",
+        "name": "에이셉 라키의 충격 로켓",
+        "rarities": [
+         "Exotic"
+        ]
+       }
+      ],
+      "kind": "weight",
+      "title": "등장 확률 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록상 무기 4종에 버프 5건, 너프 25건이 적용됐습니다. 아래는 그중 주요 변경입니다."
+    ],
+    "source": "fortnitegg"
+   },
    "guid": "fortnitegg-2026-11-17-v4310-hotfix",
    "link": "https://fortnite.gg/weapons/changes",
+   "page": 4,
    "published": "2026-11-17T00:00:00Z",
-   "title": "포트나이트 v43.10 핫픽스 — 무기 4종 버프 5건, 너프 25건"
+   "title": "포트나이트 v43.10 핫픽스 — 무기 4종 버프 5건, 너프 25건",
+   "version": "43.10"
   },
   {
    "description": "배틀로얄 무기 및 전리품 변경 (2026년 11월 15일)\n\n■ 전리품에 추가된 무기\n- 플랩잭 소총 (일반·고급·희귀·영웅·전설)\n- 리크캡퍼 (영웅)\n\n■ 드롭 확률 조정\n- 번들버스 리피터 소총, 해머 돌격소총, 우솝의 새총, 폭발성 대포알\n\nFortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있습니다. 크리에이티브 전용 변경은 빼고 배틀로얄 관련 내용만 옮겼습니다.\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "배틀로얄 전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_c/icon.png",
+        "name": "플랩잭 소총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "배틀로얄 전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_grandmavibes/icon.png",
+        "name": "리크캡퍼",
+        "rarities": [
+         "Epic"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에 추가된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "text": "드롭 확률 조정"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_vr/icon.png",
+        "name": "번들버스 리피터 소총",
+        "rarities": []
+       },
+       {
+        "changes": [
+         {
+          "text": "드롭 확률 조정"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_c/icon.png",
+        "name": "해머 돌격소총",
+        "rarities": []
+       },
+       {
+        "changes": [
+         {
+          "text": "드롭 확률 조정"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png",
+        "name": "우솝의 새총",
+        "rarities": []
+       },
+       {
+        "changes": [
+         {
+          "text": "드롭 확률 조정"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_r/icon.png",
+        "name": "폭발성 대포알",
+        "rarities": []
+       }
+      ],
+      "kind": "weight",
+      "title": "드롭 확률 조정"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있습니다. 크리에이티브 전용 변경은 빼고 배틀로얄 관련 내용만 옮겼습니다."
+    ],
+    "source": "fortnitegg"
+   },
    "guid": "fortnitegg-2026-11-15-v4310-hotfixes",
    "link": "https://fortnite.gg/weapons/changes",
+   "page": 3,
    "published": "2026-11-15T00:00:00Z",
-   "title": "포트나이트 v43.10 핫픽스 — 플랩잭 소총 추가, 배틀로얄 드롭 확률 조정"
+   "title": "포트나이트 v43.10 핫픽스 — 플랩잭 소총 추가, 배틀로얄 드롭 확률 조정",
+   "version": "43.10"
   },
   {
    "description": "배틀로얄 및 랭크 변경 (2026년 11월 13일)\n\n■ 신화 등급이 추가된 무기\n- 증폭 번들버스 리피터 소총, 헤드헌터 도금 드라군 산탄총, 스로틀 전술 기관단총, 우솝의 갤럭시 새총, 특제 버기탄\n\n■ 랭크 배틀로얄\n- 일부 이색·희귀 등급 무기가 랭크 전리품에서 제외\n- 황금 폭죽 (전설) 추가\n- 조로의 삼도류 드롭 확률 증가\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "footnotes": [
+     "랭크 배틀로얄: 일부 이색·희귀 등급 무기가 랭크 전리품에서 제외됐습니다."
+    ],
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "신화 등급 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_ur/icon.png",
+        "name": "증폭 번들버스 리피터 소총",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "신화 등급 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_ur/icon.png",
+        "name": "헤드헌터 도금 드라군 산탄총",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "신화 등급 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_ur_ore_t03/icon.png",
+        "name": "스로틀 전술 기관단총",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "신화 등급 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png",
+        "name": "우솝의 갤럭시 새총",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "신화 등급 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_m_bossversion/icon.png",
+        "name": "특제 버기탄",
+        "rarities": [
+         "Mythic"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "신화 등급이 추가된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "랭크 전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_flameceleb_consumable/icon.png",
+        "name": "황금 폭죽",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "랭크 드롭 확률 증가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_graftedcrunchy_alt/icon.png",
+        "name": "조로의 삼도류",
+        "rarities": []
+       }
+      ],
+      "kind": "loot",
+      "title": "랭크 배틀로얄"
+     }
+    ],
+    "notes": [],
+    "source": "fortnitegg"
+   },
    "guid": "fortnitegg-2026-11-13-v4310-hotfixes",
    "link": "https://fortnite.gg/weapons/changes",
+   "page": 2,
    "published": "2026-11-13T00:00:00Z",
-   "title": "포트나이트 v43.10 핫픽스 — 신화 등급 추가, 랭크 전리품 조정"
+   "title": "포트나이트 v43.10 핫픽스 — 신화 등급 추가, 랭크 전리품 조정",
+   "version": "43.10"
   },
   {
    "description": "v43.10 업데이트 (2026년 11월 12일)\nFortnite.GG 기록상 무기 31종에 버프 11건, 너프 11건, 추가 21건, 제외 4건이 있었습니다. 이 수치에는 여러 게임 모드가 함께 집계돼 있습니다.\n\n■ 배틀로얄 주요 변경\n- 레버 액션 산탄총 (일반·고급·희귀·영웅·전설) 전리품 추가\n- 자동 산탄총, 도금 드라군 산탄총: 드롭 확률 감소\n- 모듈식 스트라이커 돌격소총, 스트라이커 돌격소총: 재장전 시간 약 9% 감소, 일부 건축물 피해량 감소\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "text": "배틀로얄 전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_c/icon.png",
+        "name": "레버 액션 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에 추가된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "text": "드롭 확률 감소"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png",
+        "name": "자동 산탄총",
+        "rarities": []
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "text": "드롭 확률 감소"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_vr/icon.png",
+        "name": "도금 드라군 산탄총",
+        "rarities": []
+       }
+      ],
+      "kind": "weight",
+      "title": "드롭 확률 변경"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "buff",
+          "text": "재장전 시간 약 9% 감소"
+         },
+         {
+          "effect": "nerf",
+          "text": "일부 건축물 피해량 감소"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_paprika_dps_athena_c/icon.png",
+        "name": "모듈식 스트라이커 돌격소총",
+        "rarities": []
+       },
+       {
+        "changes": [
+         {
+          "effect": "buff",
+          "text": "재장전 시간 약 9% 감소"
+         },
+         {
+          "effect": "nerf",
+          "text": "일부 건축물 피해량 감소"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_feralcorgipap_dps_athena_r/icon.png",
+        "name": "스트라이커 돌격소총",
+        "rarities": []
+       }
+      ],
+      "kind": "stats",
+      "title": "무기 스탯 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록상 무기 31종에 버프 11건, 너프 11건, 추가 21건, 제외 4건이 있었습니다. 이 수치에는 여러 게임 모드가 함께 집계돼 있으며, 아래는 배틀로얄 주요 변경입니다."
+    ],
+    "source": "fortnitegg"
+   },
    "guid": "fortnitegg-2026-11-12-v4310-update",
    "link": "https://fortnite.gg/weapons/changes",
+   "page": 1,
    "published": "2026-11-12T00:00:00Z",
-   "title": "포트나이트 v43.10 업데이트 — 버프 11건, 너프 11건, 추가 21건, 제외 4건"
+   "title": "포트나이트 v43.10 업데이트 — 버프 11건, 너프 11건, 추가 21건, 제외 4건",
+   "version": "43.10"
   }
  ],
  "loot": {
@@ -16852,6 +17299,7 @@
    "plugin": "SpriteLibrary_Ch7MS"
   }
  ],
+ "page_counters": {},
  "schema_version": 4,
  "stats": {
   "WID_Assault_Chrono_Pan_Rifle_Athena_C": {
@@ -18748,6 +19196,7 @@
   "WID_AgileChug": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_agilechug/icon.png",
    "name": "Chug Jug",
    "path": "FortniteGame/Plugins/GameFeatures/AgileChugJugGameplay/Content/Gameplay/WID_AgileChug",
    "rarity": null,
@@ -18758,6 +19207,7 @@
   "WID_Assault_Chrono_Pan_Rifle_Athena_C": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_c/icon.png",
    "name": "Flapjack Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/ChronoWeaponGameplay/Content/Items/PanRifle/WID_Assault_Chrono_Pan_Rifle_Athena_C",
    "rarity": "Common",
@@ -18768,6 +19218,7 @@
   "WID_Assault_Chrono_Pan_Rifle_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_r/icon.png",
    "name": "Flapjack Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/ChronoWeaponGameplay/Content/Items/PanRifle/WID_Assault_Chrono_Pan_Rifle_Athena_R",
    "rarity": "Rare",
@@ -18778,6 +19229,7 @@
   "WID_Assault_Chrono_Pan_Rifle_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_sr/icon.png",
    "name": "Flapjack Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/ChronoWeaponGameplay/Content/Items/PanRifle/WID_Assault_Chrono_Pan_Rifle_Athena_SR",
    "rarity": "Legendary",
@@ -18788,6 +19240,7 @@
   "WID_Assault_Chrono_Pan_Rifle_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_uc/icon.png",
    "name": "Flapjack Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/ChronoWeaponGameplay/Content/Items/PanRifle/WID_Assault_Chrono_Pan_Rifle_Athena_UC",
    "rarity": "Uncommon",
@@ -18798,6 +19251,7 @@
   "WID_Assault_Chrono_Pan_Rifle_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_vr/icon.png",
    "name": "Flapjack Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/ChronoWeaponGameplay/Content/Items/PanRifle/WID_Assault_Chrono_Pan_Rifle_Athena_VR",
    "rarity": "Epic",
@@ -18808,6 +19262,7 @@
   "WID_Assault_Flintlock_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_r/icon.png",
    "name": "Bundlebuss Repeater Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_R",
    "rarity": "Rare",
@@ -18818,6 +19273,7 @@
   "WID_Assault_Flintlock_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_sr/icon.png",
    "name": "Bundlebuss Repeater Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_SR",
    "rarity": "Legendary",
@@ -18828,6 +19284,7 @@
   "WID_Assault_Flintlock_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_uc/icon.png",
    "name": "Bundlebuss Repeater Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_UC",
    "rarity": "Uncommon",
@@ -18838,6 +19295,7 @@
   "WID_Assault_Flintlock_Athena_UR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_ur/icon.png",
    "name": "Amplified Bundlebuss Repeater Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_UR",
    "rarity": "Mythic",
@@ -18848,6 +19306,7 @@
   "WID_Assault_Flintlock_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_vr/icon.png",
    "name": "Bundlebuss Repeater Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_VR",
    "rarity": "Epic",
@@ -18858,6 +19317,7 @@
   "WID_Assault_Heavy_Recoil_Athena_C": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_c/icon.png",
    "name": "Hammer Assault Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_C",
    "rarity": "Common",
@@ -18868,6 +19328,7 @@
   "WID_Assault_Heavy_Recoil_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_r/icon.png",
    "name": "Hammer Assault Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_R",
    "rarity": "Rare",
@@ -18878,6 +19339,7 @@
   "WID_Assault_Heavy_Recoil_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_sr/icon.png",
    "name": "Hammer Assault Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_SR",
    "rarity": "Legendary",
@@ -18888,6 +19350,7 @@
   "WID_Assault_Heavy_Recoil_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_uc/icon.png",
    "name": "Hammer Assault Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_UC",
    "rarity": "Uncommon",
@@ -18898,6 +19361,7 @@
   "WID_Assault_Heavy_Recoil_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Assault",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_vr/icon.png",
    "name": "Hammer Assault Rifle",
    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_VR",
    "rarity": "Epic",
@@ -18908,6 +19372,7 @@
   "WID_Athena_Apple_X": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_apple_x/icon.png",
    "name": "Golden Apple",
    "path": "FortniteGame/Content/Athena/Items/Consumables/ForagedItemVersions/AppleExotic/WID_Athena_Apple_X",
    "rarity": "Exotic",
@@ -18918,6 +19383,7 @@
   "WID_Athena_Cabbage": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_cabbage/icon.png",
    "name": "Cabbage",
    "path": "FortniteGame/Content/Athena/Items/Consumables/ForagedItemVersions/Cabbage/WID_Athena_Cabbage",
    "rarity": null,
@@ -18928,6 +19394,7 @@
   "WID_Athena_Flopper": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper/icon.png",
    "name": "Flopper",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/WID_Athena_Flopper",
    "rarity": null,
@@ -18938,6 +19405,7 @@
   "WID_Athena_FlopperSmall": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_floppersmall/icon.png",
    "name": "Small Fry",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/Small/WID_Athena_FlopperSmall",
    "rarity": null,
@@ -18948,6 +19416,7 @@
   "WID_Athena_Flopper_Effective": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_effective/icon.png",
    "name": "Slurpfish",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/Effective/WID_Athena_Flopper_Effective",
    "rarity": null,
@@ -18958,6 +19427,7 @@
   "WID_Athena_Flopper_FireFlopper": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_fireflopper/icon.png",
    "name": "Spicy Fish",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/FireFlopper/WID_Athena_Flopper_FireFlopper",
    "rarity": null,
@@ -18968,6 +19438,7 @@
   "WID_Athena_Flopper_GasFlopper": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_gasflopper/icon.png",
    "name": "Stink Fish",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/GasFlopper/WID_Athena_Flopper_GasFlopper",
    "rarity": null,
@@ -18978,6 +19449,7 @@
   "WID_Athena_Flopper_HopFlopper": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_hopflopper/icon.png",
    "name": "Hop Flopper",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/HopFlopper/WID_Athena_Flopper_HopFlopper",
    "rarity": null,
@@ -18988,6 +19460,7 @@
   "WID_Athena_Flopper_JellyFish": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_jellyfish/icon.png",
    "name": "Jellyfish",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/JellyFish/WID_Athena_Flopper_JellyFish",
    "rarity": null,
@@ -18998,6 +19471,7 @@
   "WID_Athena_Flopper_Rift": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_rift/icon.png",
    "name": "Rift Fish",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/RiftFlopper/WID_Athena_Flopper_Rift",
    "rarity": null,
@@ -19008,6 +19482,7 @@
   "WID_Athena_Flopper_Shield": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_shield/icon.png",
    "name": "Shield Fish",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/ShieldFlopper/WID_Athena_Flopper_Shield",
    "rarity": null,
@@ -19018,6 +19493,7 @@
   "WID_Athena_Flopper_Thermal": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_thermal/icon.png",
    "name": "Thermal Fish",
    "path": "FortniteGame/Content/Athena/Items/Consumables/Flopper/Thermal/WID_Athena_Flopper_Thermal",
    "rarity": null,
@@ -19028,6 +19504,7 @@
   "WID_Athena_GrandmaVibes": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_athena_grandmavibes/icon.png",
    "name": "Leekcapper",
    "path": "FortniteGame/Plugins/GameFeatures/GrandmaVibes/Content/Gameplay/WID_Athena_GrandmaVibes",
    "rarity": null,
@@ -19038,6 +19515,7 @@
   "WID_Consumable_MeatOnStick_Athena": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_consumable_meatonstick_athena/icon.png",
    "name": "Meat on a Stick",
    "path": "FortniteGame/Plugins/GameFeatures/MeatOnStick/Content/Items/Consumables/Meat/WID_Consumable_MeatOnStick_Athena",
    "rarity": null,
@@ -19048,6 +19526,7 @@
   "WID_Consumable_ShreddingJune_Athena": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_consumable_shreddingjune_athena/icon.png",
    "name": "Nami's Tangerine",
    "path": "FortniteGame/Plugins/GameFeatures/ShreddingJune/Content/Gameplay/ShreddingJune/WID_Consumable_ShreddingJune_Athena",
    "rarity": null,
@@ -19058,6 +19537,7 @@
   "WID_Delilah_Slingshot_HarmlessThrift_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_r/icon.png",
    "name": "Usopp's Slingshot",
    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_R",
    "rarity": "Rare",
@@ -19068,6 +19548,7 @@
   "WID_Delilah_Slingshot_HarmlessThrift_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_sr/icon.png",
    "name": "Usopp's Slingshot",
    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_SR",
    "rarity": "Legendary",
@@ -19078,6 +19559,7 @@
   "WID_Delilah_Slingshot_HarmlessThrift_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_uc/icon.png",
    "name": "Usopp's Slingshot",
    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_UC",
    "rarity": "Uncommon",
@@ -19088,6 +19570,7 @@
   "WID_Delilah_Slingshot_HarmlessThrift_Athena_UR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png",
    "name": "Usopp's Galaxy Slingshot",
    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_UR",
    "rarity": "Mythic",
@@ -19098,6 +19581,7 @@
   "WID_Delilah_Slingshot_HarmlessThrift_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png",
    "name": "Usopp's Slingshot",
    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_VR",
    "rarity": "Epic",
@@ -19108,6 +19592,7 @@
   "WID_FlameCeleb_Consumable_S43": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_flameceleb_consumable_s43/icon.png",
    "name": "Golden Firework",
    "path": "FortniteGame/Plugins/GameFeatures/FlameCeleb/Content/Gameplay/WID_FlameCeleb_Consumable_S43",
    "rarity": null,
@@ -19118,6 +19603,7 @@
   "WID_GraftedCrunchy_Alt": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_graftedcrunchy_alt/icon.png",
    "name": "Zoro's Three Sword Style",
    "path": "FortniteGame/Plugins/GameFeatures/SecretBasement/Content/Yoga/WID_GraftedCrunchy_Alt",
    "rarity": null,
@@ -19128,6 +19614,7 @@
   "WID_LuckyLocator": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_luckylocator/icon.png",
    "name": "Lucky Locator",
    "path": "FortniteGame/Plugins/GameFeatures/ExtractionRelicFinder/Content/Gameplay/WID_LuckyLocator",
    "rarity": null,
@@ -19138,6 +19625,7 @@
   "WID_Paprika_Bandage": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_paprika_bandage/icon.png",
    "name": "Bandage",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaConsumables/Content/Gameplay/BandageRefresh/WID_Paprika_Bandage",
    "rarity": null,
@@ -19148,6 +19636,7 @@
   "WID_Paprika_MedBox": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_paprika_medbox/icon.png",
    "name": "Med Kit",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaConsumables/Content/Gameplay/MedRefresh/WID_Paprika_MedBox",
    "rarity": null,
@@ -19158,6 +19647,7 @@
   "WID_Paprika_ShieldPot": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_paprika_shieldpot/icon.png",
    "name": "Shield Potion",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaConsumables/Content/Gameplay/ShieldRefresh/WID_Paprika_ShieldPot",
    "rarity": null,
@@ -19168,6 +19658,7 @@
   "WID_Paprika_ShieldSmall": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_paprika_shieldsmall/icon.png",
    "name": "Small Shield Potion",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaConsumables/Content/Gameplay/ShieldSmallRefresh/WID_Paprika_ShieldSmall",
    "rarity": null,
@@ -19178,6 +19669,7 @@
   "WID_Pistol_CorePistol_Athena_C": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_c/icon.png",
    "name": "Sidearm Pistol",
    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_C",
    "rarity": "Common",
@@ -19188,6 +19680,7 @@
   "WID_Pistol_CorePistol_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_r/icon.png",
    "name": "Sidearm Pistol",
    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_R",
    "rarity": "Rare",
@@ -19198,6 +19691,7 @@
   "WID_Pistol_CorePistol_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_sr/icon.png",
    "name": "Sidearm Pistol",
    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_SR",
    "rarity": "Legendary",
@@ -19208,6 +19702,7 @@
   "WID_Pistol_CorePistol_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_uc/icon.png",
    "name": "Sidearm Pistol",
    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_UC",
    "rarity": "Uncommon",
@@ -19218,6 +19713,7 @@
   "WID_Pistol_CorePistol_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_vr/icon.png",
    "name": "Sidearm Pistol",
    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_VR",
    "rarity": "Epic",
@@ -19228,6 +19724,7 @@
   "WID_Pistol_Flintlock_Athena_C": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_c/icon.png",
    "name": "Flint-Knock Pistol",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Flintlock_Athena_C",
    "rarity": "Common",
@@ -19238,6 +19735,7 @@
   "WID_Pistol_Flintlock_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_r/icon.png",
    "name": "Flint-Knock Pistol",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Flintlock_Athena_R",
    "rarity": "Rare",
@@ -19248,6 +19746,7 @@
   "WID_Pistol_Flintlock_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_uc/icon.png",
    "name": "Flint-Knock Pistol",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Flintlock_Athena_UC",
    "rarity": "Uncommon",
@@ -19258,6 +19757,7 @@
   "WID_Pistol_Flintlock_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_vr/icon.png",
    "name": "Flint-Knock Pistol",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Flintlock_Athena_VR",
    "rarity": "Epic",
@@ -19268,6 +19768,7 @@
   "WID_Pistol_Flintlock_Athena_X": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Pistol",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_x/icon.png",
    "name": "Super Flint-Knock Pistol",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Flintknock/WID_Pistol_Flintlock_Athena_X",
    "rarity": "Exotic",
@@ -19278,6 +19779,7 @@
   "WID_Pistol_Machine_Athena_C": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_c/icon.png",
    "name": "Machine SMG",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_C",
    "rarity": "Common",
@@ -19288,6 +19790,7 @@
   "WID_Pistol_Machine_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_r/icon.png",
    "name": "Machine SMG",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_R",
    "rarity": "Rare",
@@ -19298,6 +19801,7 @@
   "WID_Pistol_Machine_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_sr/icon.png",
    "name": "Machine SMG",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_SR",
    "rarity": "Legendary",
@@ -19308,6 +19812,7 @@
   "WID_Pistol_Machine_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_uc/icon.png",
    "name": "Machine SMG",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_UC",
    "rarity": "Uncommon",
@@ -19318,6 +19823,7 @@
   "WID_Pistol_Machine_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_vr/icon.png",
    "name": "Machine SMG",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_VR",
    "rarity": "Epic",
@@ -19328,6 +19834,7 @@
   "WID_Pistol_Scavenger_Athena_R_Ore_T03": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_r_ore_t03/icon.png",
    "name": "Tactical Submachine Gun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_R_Ore_T03",
    "rarity": "Rare",
@@ -19338,6 +19845,7 @@
   "WID_Pistol_Scavenger_Athena_SR_Ore_T03": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_sr_ore_t03/icon.png",
    "name": "Tactical Submachine Gun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_SR_Ore_T03",
    "rarity": "Legendary",
@@ -19348,6 +19856,7 @@
   "WID_Pistol_Scavenger_Athena_UC_Ore_T03": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_uc_ore_t03/icon.png",
    "name": "Tactical Submachine Gun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_UC_Ore_T03",
    "rarity": "Uncommon",
@@ -19358,6 +19867,7 @@
   "WID_Pistol_Scavenger_Athena_UR_Ore_T03": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_ur_ore_t03/icon.png",
    "name": "Throttled Tactical Submachine Gun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_UR_Ore_T03",
    "rarity": "Mythic",
@@ -19368,6 +19878,7 @@
   "WID_Pistol_Scavenger_Athena_VR_Ore_T03": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_vr_ore_t03/icon.png",
    "name": "Tactical Submachine Gun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_VR_Ore_T03",
    "rarity": "Epic",
@@ -19378,6 +19889,7 @@
   "WID_PurpleDrool_Athena_M": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Grenade",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_m/icon.png",
    "name": "Special Buggy Ball",
    "path": "FortniteGame/Plugins/GameFeatures/PurpleDrool/Content/Gameplay/PurpleDrool/WID_PurpleDrool_Athena_M",
    "rarity": null,
@@ -19388,6 +19900,7 @@
   "WID_PurpleDrool_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Grenade",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_r/icon.png",
    "name": "Explosive Cannon Ball",
    "path": "FortniteGame/Plugins/GameFeatures/PurpleDrool/Content/Gameplay/PurpleDrool/WID_PurpleDrool_Athena_R",
    "rarity": "Rare",
@@ -19398,6 +19911,7 @@
   "WID_RelicExtractor": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_relicextractor/icon.png",
    "name": "Portable Extractor",
    "path": "FortniteGame/Plugins/GameFeatures/ExtractionRelicExtractor/Content/Gameplay/WID_RelicExtractor",
    "rarity": null,
@@ -19408,6 +19922,7 @@
   "WID_RelicFinder": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_relicfinder/icon.png",
    "name": "Sprite Locator",
    "path": "FortniteGame/Plugins/GameFeatures/ExtractionRelicFinder/Content/Gameplay/WID_RelicFinder",
    "rarity": null,
@@ -19417,12 +19932,14 @@
   },
   "WID_Relic_XP": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
+   "icon": null,
    "name": "WID_Relic_XP",
    "weapon": false
   },
   "WID_SMG_SnoringDweller_Athena_X": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "SMG",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_smg_snoringdweller_athena_x/icon.png",
    "name": "Lil Uzi Vert’s Lil' SMG",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/SnoringDweller_SMG/WID_SMG_SnoringDweller_Athena_X",
    "rarity": "Exotic",
@@ -19433,6 +19950,7 @@
   "WID_Shotgun_Auto_Paprika_HS_Athena_C": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_c/icon.png",
    "name": "Frenzy Auto Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaCoreWeapons/Content/Items/Weapons/PaprikaShotgun_DPS/Hitscan/WID_Shotgun_Auto_Paprika_HS_Athena_C",
    "rarity": "Common",
@@ -19443,6 +19961,7 @@
   "WID_Shotgun_Auto_Paprika_HS_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_r/icon.png",
    "name": "Frenzy Auto Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaCoreWeapons/Content/Items/Weapons/PaprikaShotgun_DPS/Hitscan/WID_Shotgun_Auto_Paprika_HS_Athena_R",
    "rarity": "Rare",
@@ -19453,6 +19972,7 @@
   "WID_Shotgun_Auto_Paprika_HS_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_sr/icon.png",
    "name": "Frenzy Auto Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaCoreWeapons/Content/Items/Weapons/PaprikaShotgun_DPS/Hitscan/WID_Shotgun_Auto_Paprika_HS_Athena_SR",
    "rarity": "Legendary",
@@ -19463,6 +19983,7 @@
   "WID_Shotgun_Auto_Paprika_HS_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_uc/icon.png",
    "name": "Frenzy Auto Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaCoreWeapons/Content/Items/Weapons/PaprikaShotgun_DPS/Hitscan/WID_Shotgun_Auto_Paprika_HS_Athena_UC",
    "rarity": "Uncommon",
@@ -19473,6 +19994,7 @@
   "WID_Shotgun_Auto_Paprika_HS_Athena_UR_Boss": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_ur_boss/icon.png",
    "name": "Oscar's Frenzy Auto Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaCoreWeapons/Content/Items/Weapons/PaprikaShotgun_DPS/Hitscan/WID_Shotgun_Auto_Paprika_HS_Athena_UR_Boss",
    "rarity": "Mythic",
@@ -19483,6 +20005,7 @@
   "WID_Shotgun_Auto_Paprika_HS_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_vr/icon.png",
    "name": "Frenzy Auto Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/PaprikaCoreWeapons/Content/Items/Weapons/PaprikaShotgun_DPS/Hitscan/WID_Shotgun_Auto_Paprika_HS_Athena_VR",
    "rarity": "Epic",
@@ -19493,6 +20016,7 @@
   "WID_Shotgun_Break_Flintlock_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_r/icon.png",
    "name": "Gilded Dragoon Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_R",
    "rarity": "Rare",
@@ -19503,6 +20027,7 @@
   "WID_Shotgun_Break_Flintlock_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_sr/icon.png",
    "name": "Gilded Dragoon Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_SR",
    "rarity": "Legendary",
@@ -19513,6 +20038,7 @@
   "WID_Shotgun_Break_Flintlock_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_uc/icon.png",
    "name": "Gilded Dragoon Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_UC",
    "rarity": "Uncommon",
@@ -19523,6 +20049,7 @@
   "WID_Shotgun_Break_Flintlock_Athena_UR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_ur/icon.png",
    "name": "Headhunter Gilded Dragoon Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_UR",
    "rarity": "Mythic",
@@ -19533,6 +20060,7 @@
   "WID_Shotgun_Break_Flintlock_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_vr/icon.png",
    "name": "Gilded Dragoon Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_VR",
    "rarity": "Epic",
@@ -19543,6 +20071,7 @@
   "WID_Shotgun_Pump_FirePetal_Athena_C": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_c/icon.png",
    "name": "Sentinel Pump Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_C",
    "rarity": "Common",
@@ -19553,6 +20082,7 @@
   "WID_Shotgun_Pump_FirePetal_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_r/icon.png",
    "name": "Sentinel Pump Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_R",
    "rarity": "Rare",
@@ -19563,6 +20093,7 @@
   "WID_Shotgun_Pump_FirePetal_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_sr/icon.png",
    "name": "Sentinel Pump Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_SR",
    "rarity": "Legendary",
@@ -19573,6 +20104,7 @@
   "WID_Shotgun_Pump_FirePetal_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_uc/icon.png",
    "name": "Sentinel Pump Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_UC",
    "rarity": "Uncommon",
@@ -19583,6 +20115,7 @@
   "WID_Shotgun_Pump_FirePetal_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_vr/icon.png",
    "name": "Sentinel Pump Shotgun",
    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_VR",
    "rarity": "Epic",
@@ -19593,6 +20126,7 @@
   "WID_Shotgun_Swing_Athena_C": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_c/icon.png",
    "name": "Lever Action Shotgun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_C",
    "rarity": "Common",
@@ -19603,6 +20137,7 @@
   "WID_Shotgun_Swing_Athena_R": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_r/icon.png",
    "name": "Lever Action Shotgun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_R",
    "rarity": "Rare",
@@ -19613,6 +20148,7 @@
   "WID_Shotgun_Swing_Athena_SR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_sr/icon.png",
    "name": "Lever Action Shotgun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_SR",
    "rarity": "Legendary",
@@ -19623,6 +20159,7 @@
   "WID_Shotgun_Swing_Athena_UC": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_uc/icon.png",
    "name": "Lever Action Shotgun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_UC",
    "rarity": "Uncommon",
@@ -19633,6 +20170,7 @@
   "WID_Shotgun_Swing_Athena_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Shotgun",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_vr/icon.png",
    "name": "Lever Action Shotgun",
    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_VR",
    "rarity": "Epic",
@@ -19643,6 +20181,7 @@
   "WID_SmugglerExtractionKey_Gizmo": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_smugglerextractionkey_gizmo/icon.png",
    "name": "Extraction Accelerator",
    "path": "FortniteGame/Plugins/GameFeatures/SmugglerExtractionKey_Gizmo/Content/Gameplay/WID_SmugglerExtractionKey_Gizmo",
    "rarity": null,
@@ -19653,6 +20192,7 @@
   "WID_WharfShaft_Launcher_Athena_X": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": "Heavy",
+   "icon": "https://cdn.fn-api.cc/weapons/wid_wharfshaft_launcher_athena_x/icon.png",
    "name": "A$AP Rocky's Shock Rocket",
    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/WharfShaft_Launcher/WID_WharfShaft_Launcher_Athena_X",
    "rarity": "Exotic",
@@ -19663,6 +20203,7 @@
   "WID_ZiplineDeployer_VR": {
    "build": "++Fortnite+Release-43.11-CL-60803671",
    "category": null,
+   "icon": "https://cdn.fn-api.cc/weapons/wid_ziplinedeployer_vr/icon.png",
    "name": "Skyline Deployer",
    "path": "FortniteGame/Plugins/GameFeatures/ZiplineDeployer/Content/Gameplay/WID_ZiplineDeployer_VR",
    "rarity": "Epic",

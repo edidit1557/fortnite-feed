@@ -1,37 +1,128 @@
 [
   {
     "guid": "fortnitegg-2026-11-22-v4310-hotfix",
+    "version": "43.10",
+    "page": 5,
     "title": "포트나이트 v43.10 핫픽스 — 자동 산탄총 제외, 프렌지 자동 산탄총 추가",
     "link": "https://fortnite.gg/weapons/changes",
     "published": "2026-11-22T00:00:00Z",
-    "description": "배틀로얄 전리품 변경 (2026년 11월 22일)\n\n■ 전리품에서 제외된 무기\n- 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\n■ 전리품에 추가된 무기\n- 프렌지 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\nFortnite.GG는 이 변경을 v43.10 핫픽스로 기록하고 있습니다.\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다."
+    "description": "배틀로얄 전리품 변경 (2026년 11월 22일)\n\n■ 전리품에서 제외된 무기\n- 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\n■ 전리품에 추가된 무기\n- 프렌지 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\nFortnite.GG는 이 변경을 v43.10 핫픽스로 기록하고 있습니다.\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+    "detail": {
+      "source": "fortnitegg",
+      "notes": ["Fortnite.GG는 이 변경을 v43.10 핫픽스로 기록하고 있습니다."],
+      "groups": [
+        {"kind": "loot", "title": "전리품에서 제외된 무기", "cards": [
+          {"name": "자동 산탄총", "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png", "rarities": ["Common", "Uncommon", "Rare", "Epic", "Legendary"], "changes": [{"text": "배틀로얄 전리품에서 제외", "effect": "down"}]}
+        ]},
+        {"kind": "loot", "title": "전리품에 추가된 무기", "cards": [
+          {"name": "프렌지 자동 산탄총", "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_c/icon.png", "rarities": ["Common", "Uncommon", "Rare", "Epic", "Legendary"], "changes": [{"text": "배틀로얄 전리품에 추가", "effect": "up"}]}
+        ]}
+      ]
+    }
   },
   {
     "guid": "fortnitegg-2026-11-17-v4310-hotfix",
+    "version": "43.10",
+    "page": 4,
     "title": "포트나이트 v43.10 핫픽스 — 무기 4종 버프 5건, 너프 25건",
     "link": "https://fortnite.gg/weapons/changes",
     "published": "2026-11-17T00:00:00Z",
-    "description": "무기 밸런스 및 전리품 조정 (2026년 11월 17일)\nFortnite.GG 기록상 무기 4종에 버프 5건, 너프 25건이 적용됐습니다.\n\n■ 주요 변경\n- 우솝의 갤럭시 새총 [신화]: 피해량 90 → 83, 헤드샷 배율 2.11 → 2.27, 충전 시간 0.7초 → 1.0초\n- 우솝의 새총: 여러 등급의 피해량 감소\n- 슈퍼 화승 권총, 에이셉 라키의 충격 로켓: 이색 등급 상자 등장 확률 0.25% → 0.6%\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다."
+    "description": "무기 밸런스 및 전리품 조정 (2026년 11월 17일)\nFortnite.GG 기록상 무기 4종에 버프 5건, 너프 25건이 적용됐습니다.\n\n■ 주요 변경\n- 우솝의 갤럭시 새총 [신화]: 피해량 90 → 83, 헤드샷 배율 2.11 → 2.27, 충전 시간 0.7초 → 1.0초\n- 우솝의 새총: 여러 등급의 피해량 감소\n- 슈퍼 화승 권총, 에이셉 라키의 충격 로켓: 이색 등급 상자 등장 확률 0.25% → 0.6%\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+    "detail": {
+      "source": "fortnitegg",
+      "notes": ["Fortnite.GG 기록상 무기 4종에 버프 5건, 너프 25건이 적용됐습니다. 아래는 그중 주요 변경입니다."],
+      "groups": [
+        {"kind": "stats", "title": "무기 스탯 변경", "cards": [
+          {"name": "우솝의 갤럭시 새총", "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png", "rarities": ["Mythic"], "changes": [
+            {"label": "피해량", "before": "90", "after": "83", "effect": "nerf"},
+            {"label": "헤드샷 배율", "before": "2.11", "after": "2.27", "effect": "buff"},
+            {"label": "충전 시간", "before": "0.7초", "after": "1.0초", "effect": "nerf"}
+          ]},
+          {"name": "우솝의 새총", "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png", "rarities": [], "changes": [{"text": "여러 등급의 피해량 감소", "effect": "nerf"}]}
+        ]},
+        {"kind": "weight", "title": "등장 확률 변경", "cards": [
+          {"name": "슈퍼 화승 권총", "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_x/icon.png", "rarities": ["Exotic"], "changes": [{"label": "이색 등급 상자 등장 확률", "before": "0.25%", "after": "0.6%", "effect": "up"}]},
+          {"name": "에이셉 라키의 충격 로켓", "icon": "https://cdn.fn-api.cc/weapons/wid_wharfshaft_launcher_athena_x/icon.png", "rarities": ["Exotic"], "changes": [{"label": "이색 등급 상자 등장 확률", "before": "0.25%", "after": "0.6%", "effect": "up"}]}
+        ]}
+      ]
+    }
   },
   {
     "guid": "fortnitegg-2026-11-15-v4310-hotfixes",
+    "version": "43.10",
+    "page": 3,
     "title": "포트나이트 v43.10 핫픽스 — 플랩잭 소총 추가, 배틀로얄 드롭 확률 조정",
     "link": "https://fortnite.gg/weapons/changes",
     "published": "2026-11-15T00:00:00Z",
-    "description": "배틀로얄 무기 및 전리품 변경 (2026년 11월 15일)\n\n■ 전리품에 추가된 무기\n- 플랩잭 소총 (일반·고급·희귀·영웅·전설)\n- 리크캡퍼 (영웅)\n\n■ 드롭 확률 조정\n- 번들버스 리피터 소총, 해머 돌격소총, 우솝의 새총, 폭발성 대포알\n\nFortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있습니다. 크리에이티브 전용 변경은 빼고 배틀로얄 관련 내용만 옮겼습니다.\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다."
+    "description": "배틀로얄 무기 및 전리품 변경 (2026년 11월 15일)\n\n■ 전리품에 추가된 무기\n- 플랩잭 소총 (일반·고급·희귀·영웅·전설)\n- 리크캡퍼 (영웅)\n\n■ 드롭 확률 조정\n- 번들버스 리피터 소총, 해머 돌격소총, 우솝의 새총, 폭발성 대포알\n\nFortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있습니다. 크리에이티브 전용 변경은 빼고 배틀로얄 관련 내용만 옮겼습니다.\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+    "detail": {
+      "source": "fortnitegg",
+      "notes": ["Fortnite.GG는 이날 v43.10 핫픽스 2건을 기록하고 있습니다. 크리에이티브 전용 변경은 빼고 배틀로얄 관련 내용만 옮겼습니다."],
+      "groups": [
+        {"kind": "loot", "title": "전리품에 추가된 무기", "cards": [
+          {"name": "플랩잭 소총", "icon": "https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_c/icon.png", "rarities": ["Common", "Uncommon", "Rare", "Epic", "Legendary"], "changes": [{"text": "배틀로얄 전리품에 추가", "effect": "up"}]},
+          {"name": "리크캡퍼", "icon": "https://cdn.fn-api.cc/weapons/wid_athena_grandmavibes/icon.png", "rarities": ["Epic"], "changes": [{"text": "배틀로얄 전리품에 추가", "effect": "up"}]}
+        ]},
+        {"kind": "weight", "title": "드롭 확률 조정", "cards": [
+          {"name": "번들버스 리피터 소총", "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_vr/icon.png", "rarities": [], "changes": [{"text": "드롭 확률 조정"}]},
+          {"name": "해머 돌격소총", "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_c/icon.png", "rarities": [], "changes": [{"text": "드롭 확률 조정"}]},
+          {"name": "우솝의 새총", "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png", "rarities": [], "changes": [{"text": "드롭 확률 조정"}]},
+          {"name": "폭발성 대포알", "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_r/icon.png", "rarities": [], "changes": [{"text": "드롭 확률 조정"}]}
+        ]}
+      ]
+    }
   },
   {
     "guid": "fortnitegg-2026-11-13-v4310-hotfixes",
+    "version": "43.10",
+    "page": 2,
     "title": "포트나이트 v43.10 핫픽스 — 신화 등급 추가, 랭크 전리품 조정",
     "link": "https://fortnite.gg/weapons/changes",
     "published": "2026-11-13T00:00:00Z",
-    "description": "배틀로얄 및 랭크 변경 (2026년 11월 13일)\n\n■ 신화 등급이 추가된 무기\n- 증폭 번들버스 리피터 소총, 헤드헌터 도금 드라군 산탄총, 스로틀 전술 기관단총, 우솝의 갤럭시 새총, 특제 버기탄\n\n■ 랭크 배틀로얄\n- 일부 이색·희귀 등급 무기가 랭크 전리품에서 제외\n- 황금 폭죽 (전설) 추가\n- 조로의 삼도류 드롭 확률 증가\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다."
+    "description": "배틀로얄 및 랭크 변경 (2026년 11월 13일)\n\n■ 신화 등급이 추가된 무기\n- 증폭 번들버스 리피터 소총, 헤드헌터 도금 드라군 산탄총, 스로틀 전술 기관단총, 우솝의 갤럭시 새총, 특제 버기탄\n\n■ 랭크 배틀로얄\n- 일부 이색·희귀 등급 무기가 랭크 전리품에서 제외\n- 황금 폭죽 (전설) 추가\n- 조로의 삼도류 드롭 확률 증가\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+    "detail": {
+      "source": "fortnitegg",
+      "notes": [],
+      "groups": [
+        {"kind": "loot", "title": "신화 등급이 추가된 무기", "cards": [
+          {"name": "증폭 번들버스 리피터 소총", "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_ur/icon.png", "rarities": ["Mythic"], "changes": [{"text": "신화 등급 추가", "effect": "up"}]},
+          {"name": "헤드헌터 도금 드라군 산탄총", "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_ur/icon.png", "rarities": ["Mythic"], "changes": [{"text": "신화 등급 추가", "effect": "up"}]},
+          {"name": "스로틀 전술 기관단총", "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_ur_ore_t03/icon.png", "rarities": ["Mythic"], "changes": [{"text": "신화 등급 추가", "effect": "up"}]},
+          {"name": "우솝의 갤럭시 새총", "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png", "rarities": ["Mythic"], "changes": [{"text": "신화 등급 추가", "effect": "up"}]},
+          {"name": "특제 버기탄", "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_m_bossversion/icon.png", "rarities": ["Mythic"], "changes": [{"text": "신화 등급 추가", "effect": "up"}]}
+        ]},
+        {"kind": "loot", "title": "랭크 배틀로얄", "cards": [
+          {"name": "황금 폭죽", "icon": "https://cdn.fn-api.cc/weapons/wid_flameceleb_consumable/icon.png", "rarities": ["Legendary"], "changes": [{"text": "랭크 전리품에 추가", "effect": "up"}]},
+          {"name": "조로의 삼도류", "icon": "https://cdn.fn-api.cc/weapons/wid_graftedcrunchy_alt/icon.png", "rarities": [], "changes": [{"text": "랭크 드롭 확률 증가", "effect": "up"}]}
+        ]}
+      ],
+      "footnotes": ["랭크 배틀로얄: 일부 이색·희귀 등급 무기가 랭크 전리품에서 제외됐습니다."]
+    }
   },
   {
     "guid": "fortnitegg-2026-11-12-v4310-update",
+    "version": "43.10",
+    "page": 1,
     "title": "포트나이트 v43.10 업데이트 — 버프 11건, 너프 11건, 추가 21건, 제외 4건",
     "link": "https://fortnite.gg/weapons/changes",
     "published": "2026-11-12T00:00:00Z",
-    "description": "v43.10 업데이트 (2026년 11월 12일)\nFortnite.GG 기록상 무기 31종에 버프 11건, 너프 11건, 추가 21건, 제외 4건이 있었습니다. 이 수치에는 여러 게임 모드가 함께 집계돼 있습니다.\n\n■ 배틀로얄 주요 변경\n- 레버 액션 산탄총 (일반·고급·희귀·영웅·전설) 전리품 추가\n- 자동 산탄총, 도금 드라군 산탄총: 드롭 확률 감소\n- 모듈식 스트라이커 돌격소총, 스트라이커 돌격소총: 재장전 시간 약 9% 감소, 일부 건축물 피해량 감소\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다."
+    "description": "v43.10 업데이트 (2026년 11월 12일)\nFortnite.GG 기록상 무기 31종에 버프 11건, 너프 11건, 추가 21건, 제외 4건이 있었습니다. 이 수치에는 여러 게임 모드가 함께 집계돼 있습니다.\n\n■ 배틀로얄 주요 변경\n- 레버 액션 산탄총 (일반·고급·희귀·영웅·전설) 전리품 추가\n- 자동 산탄총, 도금 드라군 산탄총: 드롭 확률 감소\n- 모듈식 스트라이커 돌격소총, 스트라이커 돌격소총: 재장전 시간 약 9% 감소, 일부 건축물 피해량 감소\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+    "detail": {
+      "source": "fortnitegg",
+      "notes": ["Fortnite.GG 기록상 무기 31종에 버프 11건, 너프 11건, 추가 21건, 제외 4건이 있었습니다. 이 수치에는 여러 게임 모드가 함께 집계돼 있으며, 아래는 배틀로얄 주요 변경입니다."],
+      "groups": [
+        {"kind": "loot", "title": "전리품에 추가된 무기", "cards": [
+          {"name": "레버 액션 산탄총", "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_c/icon.png", "rarities": ["Common", "Uncommon", "Rare", "Epic", "Legendary"], "changes": [{"text": "배틀로얄 전리품에 추가", "effect": "up"}]}
+        ]},
+        {"kind": "weight", "title": "드롭 확률 변경", "cards": [
+          {"name": "자동 산탄총", "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png", "rarities": [], "changes": [{"text": "드롭 확률 감소", "effect": "down"}]},
+          {"name": "도금 드라군 산탄총", "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_vr/icon.png", "rarities": [], "changes": [{"text": "드롭 확률 감소", "effect": "down"}]}
+        ]},
+        {"kind": "stats", "title": "무기 스탯 변경", "cards": [
+          {"name": "모듈식 스트라이커 돌격소총", "icon": "https://cdn.fn-api.cc/weapons/wid_assault_paprika_dps_athena_c/icon.png", "rarities": [], "changes": [{"text": "재장전 시간 약 9% 감소", "effect": "buff"}, {"text": "일부 건축물 피해량 감소", "effect": "nerf"}]},
+          {"name": "스트라이커 돌격소총", "icon": "https://cdn.fn-api.cc/weapons/wid_assault_feralcorgipap_dps_athena_r/icon.png", "rarities": [], "changes": [{"text": "재장전 시간 약 9% 감소", "effect": "buff"}, {"text": "일부 건축물 피해량 감소", "effect": "nerf"}]}
+        ]}
+      ]
+    }
   }
 ]

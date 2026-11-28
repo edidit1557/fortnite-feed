@@ -38,6 +38,7 @@ from scripts.fnapi import API_DOCS, FnApi, FnApiError
 from scripts.hotfix import apply_datatable_hotfixes, datatable_rows, item_definition, parse_hotfixes, table_ops
 from scripts.ko_names import KoNameResolver
 from scripts.loot_source import detect_loot_tables
+from scripts.site import write_site
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_ROOT = Path(os.getenv("FEED_OUTPUT_ROOT", REPO_ROOT))
@@ -142,7 +143,7 @@ def load_state() -> dict[str, Any]:
         items = [i for i in items if not str(i.get("guid", "")).startswith("fnapi-")]
         state = {"schema_version": SCHEMA_VERSION}
     state["items"] = items
-    for key in ("loot", "stats", "weapons", "cache"):
+    for key in ("loot", "stats", "weapons", "cache", "page_counters"):
         state.setdefault(key, {})
     state.setdefault("loot_source", [])
     return state
@@ -158,7 +159,12 @@ def load_backfill() -> list[dict[str, str]]:
         if not isinstance(item, dict) or not set(required).issubset(item):
             raise RuntimeError(f"Backfill entry {index} is missing required fields")
         parse_time(str(item["published"]))
-        entries.append({key: str(item[key]) for key in required})
+        entry: dict[str, Any] = {key: str(item[key]) for key in required}
+        if item.get("version") and item.get("page"):
+            entry["version"], entry["page"] = str(item["version"]), int(item["page"])
+        if isinstance(item.get("detail"), dict):
+            entry["detail"] = item["detail"]
+        entries.append(entry)
     return entries
 
 
@@ -253,18 +259,19 @@ def weapon_infos(api: FnApi, item_ids: set[str], cached: dict[str, dict[str, Any
     infos: dict[str, dict[str, Any]] = {}
     for item_id in sorted(item_ids):
         entry = cached.get(item_id)
-        if entry and entry.get("build") == build:
+        if entry and entry.get("build") == build and "icon" in entry:
             infos[item_id] = entry
             continue
         try:
             record = api.data(f"weapons/{quote(item_id, safe='')}")
         except FnApiError as exc:
             log.warning("No weapon record for %s (%s); not tracked", item_id, exc)
-            infos[item_id] = {"name": item_id, "weapon": False, "build": build}
+            infos[item_id] = {"name": item_id, "weapon": False, "icon": None, "build": build}
             continue
         stats = record.get("stats") or {}
         infos[item_id] = {
             "name": record.get("name") or item_id,
+            "icon": (record.get("images") or {}).get("icon"),
             "rarity": rarity_of(record, item_id),
             "category": record.get("category"),
             "path": record.get("path"),
@@ -481,19 +488,108 @@ def build_item_text(
     return title, "\n".join(body)
 
 
+# Whether a larger value helps the player; fields not listed get no buff/nerf colour.
+LOWER_IS_BETTER = {"ReloadTime", "Spread", "SpreadDownsights", "RecoilVert", "RecoilHoriz",
+                   "MinChargeTime", "MaxChargeTime", "AmmoCostPerFire"}
+HIGHER_IS_BETTER = {"DmgPB", "DmgMid", "DmgLong", "DmgMaxRange", "DamageZone_Critical", "DamageZone_Vulnerability",
+                    "EnvDmgPB", "EnvDmgMid", "EnvDmgLong", "EnvDmgMaxRange", "FiringRate", "BurstFiringRate",
+                    "ClipSize", "BulletsPerCartridge", "RngPB", "RngMid", "RngLong", "RngMax", "EquipAnimRate"}
+
+
+def stat_effect(field: str, before: float, after: float) -> str | None:
+    if field in HIGHER_IS_BETTER:
+        return "buff" if after > before else "nerf"
+    if field in LOWER_IS_BETTER:
+        return "buff" if after < before else "nerf"
+    return None
+
+
+def build_item_detail(loot: dict[str, Any], stats: list, infos, names_ko, sources: dict[str, list[str]] | None = None) -> dict[str, Any]:
+    """Structured weapon cards for the item's web page (same shape as backfill ``detail``)."""
+
+    def rarities(item_ids) -> list[str]:
+        found = {(infos.get(i) or {}).get("rarity") for i in item_ids}
+        return sorted((r for r in found if r), key=rarity_rank)
+
+    def by_name(item_ids) -> dict[str, list[str]]:
+        groups: dict[str, list[str]] = {}
+        for item_id in sorted(item_ids):
+            groups.setdefault(display_name(item_id, infos, names_ko), []).append(item_id)
+        return dict(sorted(groups.items()))
+
+    def card(name: str, item_ids: list[str], changes: list[dict[str, Any]]) -> dict[str, Any]:
+        icon = next((infos[i].get("icon") for i in item_ids if (infos.get(i) or {}).get("icon")), None)
+        return {"name": name, "icon": icon, "rarities": rarities(item_ids), "changes": changes}
+
+    groups: list[dict[str, Any]] = []
+    if loot["added"]:
+        groups.append({"kind": "loot", "title": "전리품에 추가된 무기", "cards": [
+            card(n, ids, [{"text": "배틀로얄 전리품에 추가", "effect": "up"}]) for n, ids in by_name(loot["added"]).items()]})
+    if loot["removed"]:
+        groups.append({"kind": "loot", "title": "전리품에서 제외된 무기", "cards": [
+            card(n, ids, [{"text": "배틀로얄 전리품에서 제외", "effect": "down"}]) for n, ids in by_name(loot["removed"]).items()]})
+    if loot["weight"]:
+        weight_cards: dict[tuple[str, float, float], list[str]] = {}
+        for item_id, before, after in loot["weight"]:
+            weight_cards.setdefault((display_name(item_id, infos, names_ko), before, after), []).append(item_id)
+        groups.append({"kind": "weight", "title": "드롭 가중치 조정", "cards": [
+            card(name, ids, [{"label": "드롭 가중치", "before": fmt(before), "after": fmt(after),
+                              "effect": "up" if after > before else "down"}])
+            for (name, before, after), ids in sorted(weight_cards.items())]})
+    if stats:
+        per_weapon: dict[str, list[tuple[str, float, float]]] = {}
+        for item_id, field, before, after in stats:
+            per_weapon.setdefault(item_id, []).append((field, before, after))
+        ordered = sorted(per_weapon, key=lambda i: (display_name(i, infos, names_ko), rarity_rank((infos.get(i) or {}).get("rarity"))))
+        groups.append({"kind": "stats", "title": "무기 스탯 변경", "cards": [
+            card(display_name(item_id, infos, names_ko), [item_id], [
+                {"label": STAT_LABELS_KO.get(field, field), "before": fmt(before), "after": fmt(after),
+                 "effect": stat_effect(field, before, after)}
+                for field, before, after in sorted(per_weapon[item_id], key=lambda c: stat_sort_key(c[0]))])
+            for item_id in ordered]})
+    notes = []
+    if sources and (sources.get("added") or sources.get("removed")):
+        parts = [f"새로 적용: {', '.join(sources.get('added') or []) or '없음'}",
+                 f"적용 종료: {', '.join(sources.get('removed') or []) or '없음'}"]
+        notes.append("전리품 구성이 바뀌었습니다 (새 시즌 또는 시즌 중 전리품 교체). " + " / ".join(parts))
+    return {"source": "auto", "notes": notes, "groups": groups}
+
+
 # --------------------------------------------------------------------------- #
 # RSS
 # --------------------------------------------------------------------------- #
-def make_item(title: str, description: str, published: str, key: str) -> dict[str, str]:
+def make_item(title: str, description: str, published: str, key: str,
+              version: str | None = None, page: int | None = None, detail: dict | None = None) -> dict[str, Any]:
     guid = "fnkr-" + hashlib.sha256(key.encode("utf-8")).hexdigest()[:20]
-    return {"guid": guid, "title": title, "link": item_link(guid), "published": published, "description": description}
+    item: dict[str, Any] = {"guid": guid, "title": title, "published": published, "description": description}
+    if version and page:
+        item.update(version=version, page=page)
+    if detail:
+        item["detail"] = detail
+    item["link"] = item_link(item)
+    return item
 
 
-def item_link(guid: str) -> str:
+def site_base() -> str:
+    base = SITE_URL or API_DOCS
+    return base if base.endswith("/") or "#" in base else base + "/"
+
+
+def item_link(item: dict[str, Any]) -> str:
     """A distinct link per item: feed readers such as Millennium's External Data Sources
     drop items whose <link> repeats, so a shared link would show only one item.
-    The anchor opens that item on the site's index page."""
-    return f"{SITE_URL or API_DOCS}#{guid}"
+    Items with a page link to it (/v43.10/2/); others to an anchor on the index page."""
+    if item.get("version") and item.get("page"):
+        return f"{site_base()}v{item['version']}/{item['page']}/"
+    return f"{site_base()}#{item['guid']}"
+
+
+def next_page(items: list[dict[str, Any]], counters: dict[str, int], version: str) -> int:
+    """Next page number for a version; never reuses a number, even after old items roll off."""
+    used = [int(i["page"]) for i in items if i.get("version") == version and i.get("page")]
+    page = max([counters.get(version, 0), *used]) + 1
+    counters[version] = page
+    return page
 
 
 def make_feed(items: list[dict[str, str]]) -> bytes:
@@ -513,7 +609,7 @@ def make_feed(items: list[dict[str, str]]) -> bytes:
     for item in ordered:
         node = ET.SubElement(channel, "item")
         ET.SubElement(node, "title").text = item["title"]
-        ET.SubElement(node, "link").text = item_link(item["guid"])
+        ET.SubElement(node, "link").text = item_link(item)
         ET.SubElement(node, "guid", {"isPermaLink": "false"}).text = item["guid"]
         ET.SubElement(node, "pubDate").text = format_datetime(parse_time(item["published"]))
         ET.SubElement(node, "description").text = item["description"]
@@ -540,7 +636,9 @@ def write_job_summary(lines: list[str]) -> None:
 # Main
 # --------------------------------------------------------------------------- #
 def main() -> int:
+    global SITE_URL
     config = load_config()
+    SITE_URL = SITE_URL or str(config.get("site_url") or "")
     state = load_state()
     api = FnApi()
 
@@ -603,8 +701,10 @@ def main() -> int:
             )
             resolver.save()
             title, description = build_item_text(build["version"], loot_diff, stat_diff, infos, names_ko, sources_diff)
+            detail = build_item_detail(loot_diff, stat_diff, infos, names_ko, sources_diff)
             digest = json.dumps([build["build"], loot_diff, stat_diff], sort_keys=True)
-            items.append(make_item(title, description, now, digest))
+            page = next_page(items, state["page_counters"], build["version"])
+            items.append(make_item(title, description, now, digest, build["version"], page, detail))
             entry_title = title
             log.info("New feed entry: %s", title)
         else:
@@ -644,6 +744,8 @@ def main() -> int:
     # sort_keys: identical data must serialize identically, or every run commits noise.
     STATE_PATH.write_text(json.dumps(state, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
     log.info("Wrote %s with %d entries", FEED_PATH, len(state["items"]))
+    pages = write_site(OUTPUT_ROOT, state["items"], site_base())
+    log.info("Wrote %d item pages", pages)
     return 0
 
 

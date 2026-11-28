@@ -74,7 +74,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.xml data/state.json data/ko_names.json
+          # feed, tracking state, name cache, and the item pages (v<version>/<n>/, assets/);
+          # .cache/ is in .gitignore
+          git add -A
           if git diff --cached --quiet; then
             echo "No gameplay changes detected."
           else

@@ -1,5 +1,6 @@
 {
-  "_comment": "Loot tables are detected automatically for each game build from the GameFeature plugins that apply to the playlist below. To pin tables manually instead, list them in loot_tables, e.g. [{\"plugin\": \"DelilahLoot\", \"path\": \"/DelilahLoot/DataTables/DelilahLootPackageData_Client\"}].",
+  "_comment": "Loot tables are detected automatically for each game build from the GameFeature plugins that apply to the playlist below. To pin tables manually instead, list them in loot_tables, e.g. [{\"plugin\": \"DelilahLoot\", \"path\": \"/DelilahLoot/DataTables/DelilahLootPackageData_Client\"}]. site_url is used for item links (the SITE_URL environment variable overrides it).",
+  "site_url": "https://edidit1557.github.io/fortnite-steam-feed/",
   "playlist": "Playlist_DefaultSolo",
   "loot_tables": [],
   "hotfix_file": "DefaultGame.ini"

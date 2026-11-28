@@ -235,12 +235,71 @@ class KoreanTextTests(unittest.TestCase):
         self.assertEqual(len(set(links)), 2)
         self.assertTrue(links[0].endswith("#a"))
 
+    def test_items_with_a_page_link_to_it(self):
+        with mock.patch.object(bf, "SITE_URL", "https://example.github.io/feed"):
+            item = bf.make_item("t", "d", "2026-11-29T00:00:00Z", "k", "43.20", 2, {"groups": []})
+        self.assertEqual(item["link"], "https://example.github.io/feed/v43.20/2/")
+
+    def test_page_numbers_continue_and_are_never_reused(self):
+        counters = {}
+        items = [{"version": "43.10", "page": 5}, {"version": "43.10", "page": 2}]
+        self.assertEqual(bf.next_page(items, counters, "43.10"), 6)
+        self.assertEqual(bf.next_page([], counters, "43.10"), 7, "old items rolled off; the counter remembers")
+        self.assertEqual(bf.next_page(items, counters, "43.20"), 1)
+
+    def test_item_detail_cards(self):
+        infos = {
+            "WID_G_UR": {"name": "Usopp's Galaxy Slingshot", "rarity": "Mythic", "icon": "https://cdn/g.png"},
+            "WID_F_C": {"name": "Flapjack Rifle", "rarity": "Common", "icon": "https://cdn/f.png"},
+            "WID_F_R": {"name": "Flapjack Rifle", "rarity": "Rare", "icon": None},
+        }
+        names = {"WID_G_UR": "우솝의 갤럭시 새총", "WID_F_C": "플랩잭 소총", "WID_F_R": "플랩잭 소총"}
+        loot = {"added": ["WID_F_R", "WID_F_C"], "removed": [], "weight": []}
+        stats = [("WID_G_UR", "DmgPB", 90.0, 83.0), ("WID_G_UR", "ReloadTime", 2.0, 1.8)]
+        detail = bf.build_item_detail(loot, stats, infos, names)
+        added = detail["groups"][0]["cards"][0]
+        self.assertEqual((added["name"], added["rarities"], added["icon"]), ("플랩잭 소총", ["Common", "Rare"], "https://cdn/f.png"))
+        changes = detail["groups"][1]["cards"][0]["changes"]
+        self.assertEqual([(c["label"], c["before"], c["after"], c["effect"]) for c in changes],
+                         [("근거리 피해량", "90", "83", "nerf"), ("재장전 시간", "2", "1.8", "buff")])
+
     def test_backfill_replaces_same_guid(self):
         merged = bf.merge_backfill(
             [{"guid": "g1", "title": "old"}, {"guid": "x", "title": "keep"}],
             [{"guid": "g1", "title": "new"}, {"guid": "g2", "title": "added"}],
         )
         self.assertEqual([m["title"] for m in merged], ["new", "keep", "added"])
+
+
+class SiteTests(unittest.TestCase):
+    def test_pages_are_written_escaped_and_stable(self):
+        from scripts.site import write_site
+        detail = {"source": "auto", "notes": ["<b>메모</b>"], "groups": [
+            {"kind": "stats", "title": "무기 스탯 변경", "cards": [
+                {"name": "새총 <script>", "icon": "https://cdn/x.png", "rarities": ["Mythic"],
+                 "changes": [{"label": "근거리 피해량", "before": "90", "after": "83", "effect": "nerf"}]}]},
+            {"kind": "loot", "title": "전리품에 추가된 무기", "cards": [
+                {"name": "총", "icon": None, "rarities": [], "changes": [{"text": "추가", "effect": "up"}]}]},
+        ]}
+        items = [
+            {"guid": "a", "title": "첫 업데이트", "published": "2026-11-12T00:00:00Z", "description": "", "version": "43.10", "page": 1},
+            {"guid": "b", "title": "둘째 & 셋째", "published": "2026-11-13T00:00:00Z", "description": "", "version": "43.10", "page": 2, "detail": detail},
+            {"guid": "c", "title": "앵커만", "published": "2026-11-14T00:00:00Z", "description": ""},
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.assertEqual(write_site(root, items), 2)
+            page = (root / "v43.10" / "2" / "index.html").read_text(encoding="utf-8")
+            self.assertIn("새총 &lt;script&gt;", page)
+            self.assertIn("&lt;b&gt;메모&lt;/b&gt;", page)
+            self.assertIn('data-kind="stats"', page)
+            self.assertIn("90 → <span class=\"after nerf\">83</span></span><span class=\"tag nerf\">너프</span>", page)
+            self.assertIn('href="../1/"', page)
+            self.assertIn('href="../../assets/site.css"', page)
+            self.assertTrue((root / "v43.10" / "index.html").exists())
+            stamp = (root / "v43.10" / "2" / "index.html").stat().st_mtime_ns
+            write_site(root, items)
+            self.assertEqual((root / "v43.10" / "2" / "index.html").stat().st_mtime_ns, stamp, "unchanged pages are not rewritten")
 
 
 class StateMigrationTests(unittest.TestCase):

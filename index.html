@@ -46,7 +46,15 @@
           const article = document.createElement("article");
           article.id = text("guid");
           const title = document.createElement("h3");
-          title.textContent = text("title");
+          const link = text("link");
+          if (link && !link.includes("#")) {
+            const anchor = document.createElement("a");
+            anchor.href = link;
+            anchor.textContent = text("title");
+            title.append(anchor);
+          } else {
+            title.textContent = text("title");
+          }
           const date = document.createElement("div");
           date.className = "date";
           const published = new Date(text("pubDate"));
