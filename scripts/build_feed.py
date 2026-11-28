@@ -601,6 +601,23 @@ def fetch_seasons(api: FnApi) -> list[dict[str, Any]]:
     return sorted(seasons, key=lambda s: s["start"])
 
 
+def refresh_seasons_if_needed(api: FnApi, seasons: list[dict[str, Any]], items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Fetch the season list again when an item is newer than the end of every known season.
+
+    The list is cached per build, so right after a new season's build FN Api may not have
+    listed that season yet; without this, its items would keep the previous key art until
+    the next build. (Items in a gap between two past seasons do not trigger a refetch.)"""
+    if seasons:
+        last_end = max(parse_time(s["end"]) for s in seasons)
+        if all(parse_time(i["published"]) < last_end for i in items):
+            return seasons
+    fresh = fetch_seasons(api)
+    if fresh and fresh != seasons:
+        log.info("Season list refreshed: %d seasons", len(fresh))
+        return fresh
+    return seasons
+
+
 def season_image(published: str, seasons: list[dict[str, Any]]) -> str | None:
     """Key art of the season the item was published in (latest season if none matches)."""
     if not seasons:
@@ -765,6 +782,7 @@ def main() -> int:
         f"- 결과: {entry_title or ('기준 데이터 저장' if not state['loot'] else '변경 없음')}",
     ])
 
+    cache["seasons"] = refresh_seasons_if_needed(api, cache.get("seasons") or [], items)
     removed = set(state["loot"]) - set(loot)
     state.update(
         {

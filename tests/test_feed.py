@@ -252,6 +252,21 @@ class KoreanTextTests(unittest.TestCase):
         self.assertEqual(art["c"]["url"], "https://cdn/43.jpg")
         self.assertIsNone(ET.fromstring(bf.make_feed(items)).find("./channel/item/enclosure"), "no seasons → no image")
 
+    def test_season_list_is_refetched_only_for_items_after_the_last_season(self):
+        s43 = {"season": 43, "start": "2026-11-01T15:30:00Z", "end": "2026-12-05T04:58:00Z", "image": "https://cdn/43.jpg"}
+        s44 = {"season": 44, "start": "2026-12-05T09:00:00Z", "end": "2027-02-01T00:00:00Z", "image": "https://cdn/44.jpg"}
+        old = {"guid": "a", "published": "2026-11-22T00:00:00Z"}
+        new = {"guid": "b", "published": "2026-12-06T00:00:00Z"}
+        with mock.patch.object(bf, "fetch_seasons", return_value=[s43, s44]) as fetch:
+            self.assertEqual(bf.refresh_seasons_if_needed(None, [s43], [old]), [s43])
+            fetch.assert_not_called()
+            refreshed = bf.refresh_seasons_if_needed(None, [s43], [old, new])
+        fetch.assert_called_once()
+        self.assertEqual(bf.season_image(new["published"], refreshed), "https://cdn/44.jpg")
+        self.assertEqual(bf.season_image(old["published"], refreshed), "https://cdn/43.jpg", "old items keep their art")
+        with mock.patch.object(bf, "fetch_seasons", return_value=[]):  # FN Api not updated yet
+            self.assertEqual(bf.refresh_seasons_if_needed(None, [s43], [new]), [s43])
+
     def test_items_with_a_page_link_to_it(self):
         with mock.patch.object(bf, "SITE_URL", "https://example.github.io/feed"):
             item = bf.make_item("t", "d", "2026-11-29T00:00:00Z", "k", "43.20", 2, {"groups": []})
