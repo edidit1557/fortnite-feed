@@ -577,6 +577,24 @@ def make_item(title: str, description: str, published: str, key: str,
 
 KIND_KO = {"update": "업데이트", "hotfix": "핫픽스"}
 
+# Steam EProtoClanEventType values for the card of a major-version (vXX.00) entry.
+STEAM_SEASON_UPDATE = 33  # "시즌 업데이트"
+STEAM_SMALL_UPDATE = 12   # "소규모 업데이트 및 패치 노트"
+
+
+def is_major_version(version: Any) -> bool:
+    """v43.00, v44.00 … — the season's first release."""
+    parts = str(version or "").split(".")
+    return len(parts) >= 2 and parts[0].isdigit() and parts[1].strip("0") == ""
+
+
+def card_type(item: dict[str, Any]) -> int | None:
+    """Card type for major-version entries: season update for the update, small update
+    for its hotfixes. Other entries keep the plugin's default card (news)."""
+    if not is_major_version(item.get("version")):
+        return None
+    return STEAM_SEASON_UPDATE if item_kind(item) == "update" else STEAM_SMALL_UPDATE
+
 
 def item_kind(item: dict[str, Any]) -> str:
     """'update' or 'hotfix'. History entries carry it in their guid (…-v4310-update)."""
@@ -707,6 +725,9 @@ def make_feed(items: list[dict[str, str]], seasons: list[dict[str, Any]] | None 
         # "업데이트" lets the modified External Data Sources plugin show the entry as a
         # Steam update event (patch-notes icon); "핫픽스" stays a plain news entry.
         ET.SubElement(node, "category").text = KIND_KO[item_kind(item)]
+        card = card_type(item)
+        if card:  # Steam event type of the card itself (plugin default: news, 28)
+            ET.SubElement(node, "category").text = f"steam-card-type:{card}"
         # Steam (Millennium External Data Sources) uses an image enclosure as the news
         # card picture, shown at 16:9; without one it falls back to the game's banner.
         image = season_image(item["published"], seasons or [], item.get("version"))
