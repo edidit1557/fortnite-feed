@@ -1,0 +1,152 @@
+{
+  "WID_Assault_Chrono_Pan_Rifle_Athena_C": {
+    "en": "Flapjack Rifle",
+    "ko": "플랩잭 소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_Chrono_Pan_Rifle_Athena_R": {
+    "en": "Flapjack Rifle",
+    "ko": "플랩잭 소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_Chrono_Pan_Rifle_Athena_SR": {
+    "en": "Flapjack Rifle",
+    "ko": "플랩잭 소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_Chrono_Pan_Rifle_Athena_UC": {
+    "en": "Flapjack Rifle",
+    "ko": "플랩잭 소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_Chrono_Pan_Rifle_Athena_VR": {
+    "en": "Flapjack Rifle",
+    "ko": "플랩잭 소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_FeralCorgiPap_DPS_Athena_R": {
+    "en": "Striker AR",
+    "ko": "스트라이커 돌격소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_Flintlock_Athena_UR": {
+    "en": "Amplified Bundlebuss Repeater Rifle",
+    "ko": "증폭 번들버스 리피터 소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_Flintlock_Athena_VR": {
+    "en": "Bundlebuss Repeater Rifle",
+    "ko": "번들버스 리피터 소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_Heavy_Recoil_Athena_C": {
+    "en": "Hammer Assault Rifle",
+    "ko": "해머 돌격소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_Heavy_Recoil_Athena_R": {
+    "en": "Hammer Assault Rifle",
+    "ko": "해머 돌격소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_Paprika_DPS_Athena_C": {
+    "en": "Modular Striker AR",
+    "ko": "모듈식 스트라이커 돌격소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_GrandmaVibes": {
+    "en": "Leekcapper",
+    "ko": "리크캡퍼",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Delilah_Slingshot_HarmlessThrift_Athena_UR": {
+    "en": "Usopp's Galaxy Slingshot",
+    "ko": "우솝의 갤럭시 새총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Delilah_Slingshot_HarmlessThrift_Athena_VR": {
+    "en": "Usopp's Slingshot",
+    "ko": "우솝의 새총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_FlameCeleb_Consumable": {
+    "en": "Golden Firework",
+    "ko": "황금 폭죽",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_GraftedCrunchy_Alt": {
+    "en": "Zoro's Three Sword Style",
+    "ko": "조로의 삼도류",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Pistol_Flintlock_Athena_X": {
+    "en": "Super Flint-Knock Pistol",
+    "ko": "슈퍼 화승 권총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Pistol_Scavenger_Athena_UR_Ore_T03": {
+    "en": "Throttled Tactical Submachine Gun",
+    "ko": "스로틀 전술 기관단총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_PurpleDrool_Athena_M_BossVersion": {
+    "en": "Special Buggy Ball",
+    "ko": "특제 버기탄",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_PurpleDrool_Athena_R": {
+    "en": "Explosive Cannon Ball",
+    "ko": "폭발성 대포알",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Auto_FeralCorgiPap_Athena_R": {
+    "en": "Frenzy Auto Shotgun",
+    "ko": "프렌지 자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Break_Flintlock_Athena_UR": {
+    "en": "Headhunter Gilded Dragoon Shotgun",
+    "ko": "헤드헌터 도금 드라군 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Break_Flintlock_Athena_VR": {
+    "en": "Gilded Dragoon Shotgun",
+    "ko": "도금 드라군 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_CoreDPS_Athena_C": {
+    "en": "Auto Shotgun",
+    "ko": "자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_CoreDPS_Athena_R": {
+    "en": "Auto Shotgun",
+    "ko": "자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_CoreDPS_Athena_SR": {
+    "en": "Auto Shotgun",
+    "ko": "자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_CoreDPS_Athena_UC": {
+    "en": "Auto Shotgun",
+    "ko": "자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_CoreDPS_Athena_VR": {
+    "en": "Auto Shotgun",
+    "ko": "자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Swing_Athena_C": {
+    "en": "Lever Action Shotgun",
+    "ko": "레버 액션 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_WharfShaft_Launcher_Athena_X": {
+    "en": "A$AP Rocky's Shock Rocket",
+    "ko": "에이셉 라키의 충격 로켓",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  }
+}

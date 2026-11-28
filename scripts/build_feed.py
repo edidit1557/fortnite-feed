@@ -1,0 +1,558 @@
+#!/usr/bin/env python3
+"""Generate a Korean Fortnite Battle Royale gameplay RSS feed.
+
+Each run computes the *live* state of the current season's Battle Royale loot
+and weapon stats, compares it with the previous run, and writes an RSS item
+when something changed:
+
+* season loot   = the season's loot-package DataTable from the game files
+                  (``data/config.json`` → ``loot_tables``) with Epic's live
+                  cloudstorage hotfixes applied (vaulting = weight set to 0),
+* weapon stats  = each tracked weapon's balance row with hotfixes applied.
+
+Game files and hotfix files are read through FN Api (https://fn-api.cc), an
+independent mirror that is not affiliated with Epic Games. Weapon names are
+the official Korean names from the game's own localization files.
+
+Run from the repository root:  python -m scripts.build_feed
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import logging
+import os
+import sys
+from datetime import datetime, timezone
+from email.utils import format_datetime
+from pathlib import Path
+from typing import Any
+from urllib.parse import quote
+import xml.etree.ElementTree as ET
+
+from scripts.fnapi import API_DOCS, FnApi, FnApiError
+from scripts.hotfix import apply_datatable_hotfixes, datatable_rows, item_definition, parse_hotfixes, table_ops
+from scripts.ko_names import KoNameResolver
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+OUTPUT_ROOT = Path(os.getenv("FEED_OUTPUT_ROOT", REPO_ROOT))
+CONFIG_PATH = REPO_ROOT / "data" / "config.json"
+BACKFILL_PATH = REPO_ROOT / "data" / "backfill.json"
+KO_NAMES_PATH = REPO_ROOT / "data" / "ko_names.json"
+STATE_PATH = OUTPUT_ROOT / "data" / "state.json"
+FEED_PATH = OUTPUT_ROOT / "feed.xml"
+LOCRES_CACHE = Path(os.getenv("LOCRES_CACHE", REPO_ROOT / ".cache" / "locres"))
+SITE_URL = os.getenv("SITE_URL", "").strip()
+
+SCHEMA_VERSION = 3
+MAX_ITEMS = 50
+MAX_LINES = 20
+
+log = logging.getLogger("build_feed")
+
+RARITY_ORDER = ["Common", "Uncommon", "Rare", "Epic", "Legendary", "Mythic", "Exotic"]
+# Exotic → 이색 is the game's own RarityData string; the others are the in-game tier names.
+RARITY_KO = {
+    "Common": "일반",
+    "Uncommon": "고급",
+    "Rare": "희귀",
+    "Epic": "영웅",
+    "Legendary": "전설",
+    "Mythic": "신화",
+    "Exotic": "이색",
+}
+ID_RARITY_SUFFIX = {"C": "Common", "UC": "Uncommon", "R": "Rare", "VR": "Epic", "SR": "Legendary", "UR": "Mythic", "X": "Exotic"}
+
+# FortRangedWeaponStats fields that are always tracked, in display order.
+STAT_LABELS_KO = {
+    "DmgPB": "근거리 피해량",
+    "DmgMid": "중거리 피해량",
+    "DmgLong": "원거리 피해량",
+    "DmgMaxRange": "최대 사거리 피해량",
+    "DamageZone_Critical": "헤드샷 배율",
+    "EnvDmgPB": "근거리 건축물 피해량",
+    "EnvDmgMid": "중거리 건축물 피해량",
+    "EnvDmgLong": "원거리 건축물 피해량",
+    "EnvDmgMaxRange": "최대 사거리 건축물 피해량",
+    "FiringRate": "발사 속도",
+    "BurstFiringRate": "점사 속도",
+    "ClipSize": "탄창 크기",
+    "ReloadTime": "재장전 시간",
+    "BulletsPerCartridge": "탄환당 펠릿 수",
+    "AmmoCostPerFire": "발사당 탄약 소모",
+    "Spread": "기본 탄퍼짐",
+    "SpreadDownsights": "조준 시 탄퍼짐",
+    "RecoilVert": "수직 반동",
+    "RecoilHoriz": "수평 반동",
+    "RngPB": "근거리 사거리",
+    "RngMid": "중거리 사거리",
+    "RngLong": "원거리 사거리",
+    "RngMax": "최대 사거리",
+    "EquipAnimRate": "장착 속도 배율",
+    "MinChargeTime": "최소 충전 시간",
+    "MaxChargeTime": "최대 충전 시간",
+    "DamageZone_Vulnerability": "취약 부위 배율",
+}
+
+FOOTER = (
+    "출처: FN Api(https://fn-api.cc)가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 "
+    "이전 상태와 비교해 자동으로 만든 비공식 피드입니다. Epic Games와 관련이 없으며 공식 패치 노트가 아닙니다.\n"
+    "무기 이름은 게임에 들어 있는 공식 한국어 번역을 사용합니다."
+)
+
+
+class SkipRun(Exception):
+    """The upstream data is not trustworthy right now; keep the previous feed and state."""
+
+
+# --------------------------------------------------------------------------- #
+# Files
+# --------------------------------------------------------------------------- #
+def load_json(path: Path, default: Any) -> Any:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return default
+
+
+def load_config() -> dict[str, Any]:
+    config = load_json(CONFIG_PATH, None)
+    if not isinstance(config, dict) or not config.get("loot_tables"):
+        raise RuntimeError(f"{CONFIG_PATH} must define at least one entry in loot_tables")
+    config.setdefault("hotfix_file", "DefaultGame.ini")
+    return config
+
+
+def load_state() -> dict[str, Any]:
+    state = load_json(STATE_PATH, {})
+    if not isinstance(state, dict):
+        raise RuntimeError(f"{STATE_PATH} is not a JSON object")
+    items = state.get("items") if isinstance(state.get("items"), list) else []
+    if state.get("schema_version") != SCHEMA_VERSION:
+        # Older schemas tracked FN Api's loot-pool endpoint, which never contained the
+        # season's weapons; their auto-generated entries are dropped and a new baseline starts.
+        items = [i for i in items if not str(i.get("guid", "")).startswith("fnapi-")]
+        state = {"schema_version": SCHEMA_VERSION}
+    state["items"] = items
+    for key in ("loot", "stats", "weapons"):
+        state.setdefault(key, {})
+    return state
+
+
+def load_backfill() -> list[dict[str, str]]:
+    raw = load_json(BACKFILL_PATH, [])
+    if not isinstance(raw, list):
+        raise RuntimeError("backfill.json must contain a list")
+    required = ("guid", "title", "link", "published", "description")  # fixed order keeps state.json stable
+    entries = []
+    for index, item in enumerate(raw):
+        if not isinstance(item, dict) or not set(required).issubset(item):
+            raise RuntimeError(f"Backfill entry {index} is missing required fields")
+        parse_time(str(item["published"]))
+        entries.append({key: str(item[key]) for key in required})
+    return entries
+
+
+def parse_time(value: str) -> datetime:
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+
+# --------------------------------------------------------------------------- #
+# Upstream data
+# --------------------------------------------------------------------------- #
+def current_build(api: FnApi) -> dict[str, str]:
+    status = api.json("status")
+    dataset = status.get("dataset") or {}
+    if not status.get("ready") or dataset.get("complete") is False:
+        raise SkipRun(f"FN Api is not ready (ready={status.get('ready')}, complete={dataset.get('complete')})")
+    version = api.json("version")
+    return {"build": str(version["gameVersion"]), "version": str(version.get("cleanBuild") or version["gameVersion"])}
+
+
+def fetch_hotfixes(api: FnApi, filename: str, previous_count: int | None):
+    ops = parse_hotfixes(api.get(f"cloudstorage/{quote(filename)}").text)
+    if not ops:
+        raise SkipRun(f"{filename} contains no DataTable/CurveTable hotfixes")
+    if previous_count and len(ops) < previous_count * 0.5:
+        raise SkipRun(f"{filename} shrank from {previous_count} to {len(ops)} hotfix lines; waiting for a stable copy")
+    return ops
+
+
+def season_loot(api: FnApi, ops, tables: list[dict[str, str]]) -> dict[str, float]:
+    """{item id: summed live weight} for every item with weight > 0 in the season loot tables."""
+    weights: dict[str, float] = {}
+    for table in tables:
+        path = table["path"]
+        try:
+            rows = datatable_rows(api.json("assets/json", path=path))
+        except FnApiError as exc:
+            raise RuntimeError(
+                f"Loot table {path} could not be read ({exc}). If a new season started, "
+                f"update loot_tables in {CONFIG_PATH.name}."
+            ) from exc
+        patched, _ = apply_datatable_hotfixes(rows, table_ops(ops, path))
+        for row in patched.values():
+            item = item_definition(row)
+            try:
+                weight = float(row.get("Weight") or 0)
+            except (TypeError, ValueError):
+                weight = 0.0
+            if item.startswith("WID_") and weight > 0:
+                weights[item] = round(weights.get(item, 0.0) + weight, 6)
+    return weights
+
+
+def rarity_of(record: dict[str, Any], item_id: str) -> str | None:
+    rarity = record.get("rarity")
+    if isinstance(rarity, str) and rarity:
+        return rarity
+    parts = item_id.split("_")
+    for part in reversed(parts[-3:]):
+        if part in ID_RARITY_SUFFIX:
+            return ID_RARITY_SUFFIX[part]
+    return None
+
+
+def is_weapon(record: dict[str, Any]) -> bool:
+    tags = set(record.get("tags") or []) | set(record.get("analyticTags") or [])
+    if any(tag.startswith("Item.Consumable") for tag in tags):
+        return False
+    if record.get("category"):
+        return True
+    return record.get("type") == "FortWeaponMeleeItemDefinition"
+
+
+def weapon_infos(api: FnApi, item_ids: set[str], cached: dict[str, dict[str, Any]], build: str) -> dict[str, dict[str, Any]]:
+    infos: dict[str, dict[str, Any]] = {}
+    for item_id in sorted(item_ids):
+        entry = cached.get(item_id)
+        if entry and entry.get("build") == build:
+            infos[item_id] = entry
+            continue
+        try:
+            record = api.data(f"weapons/{quote(item_id, safe='')}")
+        except FnApiError as exc:
+            log.warning("No weapon record for %s (%s); not tracked", item_id, exc)
+            infos[item_id] = {"name": item_id, "weapon": False, "build": build}
+            continue
+        stats = record.get("stats") or {}
+        infos[item_id] = {
+            "name": record.get("name") or item_id,
+            "rarity": rarity_of(record, item_id),
+            "category": record.get("category"),
+            "path": record.get("path"),
+            "stat_table": stats.get("table"),
+            "stat_row": stats.get("row"),
+            "weapon": is_weapon(record),
+            "build": build,
+        }
+    return infos
+
+
+def weapon_stats(api: FnApi, ops, infos: dict[str, dict[str, Any]]) -> dict[str, dict[str, float]]:
+    """Live (hotfixed) balance values for each tracked weapon."""
+    by_table: dict[str, list[str]] = {}
+    for item_id, info in infos.items():
+        if info.get("weapon") and info.get("stat_table") and info.get("stat_row"):
+            by_table.setdefault(info["stat_table"], []).append(item_id)
+    snapshot: dict[str, dict[str, float]] = {}
+    for table, item_ids in sorted(by_table.items()):
+        try:
+            rows = datatable_rows(api.json("assets/json", path=table))
+        except Exception as exc:
+            log.warning("Could not read stat table %s: %s", table, exc)
+            continue
+        patched, touched = apply_datatable_hotfixes(rows, table_ops(ops, table))
+        for item_id in item_ids:
+            row_name = infos[item_id]["stat_row"]
+            row = patched.get(row_name)
+            if not isinstance(row, dict):
+                continue
+            fields = set(STAT_LABELS_KO) | touched.get(row_name, set())
+            values = {
+                field: round(float(row[field]), 6)
+                for field in sorted(fields)
+                if isinstance(row.get(field), (int, float)) and not isinstance(row.get(field), bool)
+            }
+            if values:
+                snapshot[item_id] = values
+    return snapshot
+
+
+# --------------------------------------------------------------------------- #
+# Diffing
+# --------------------------------------------------------------------------- #
+def diff_loot(old: dict[str, float], new: dict[str, float]) -> dict[str, Any]:
+    return {
+        "added": sorted(set(new) - set(old)),
+        "removed": sorted(set(old) - set(new)),
+        "weight": sorted(
+            (item, old[item], new[item]) for item in set(old) & set(new) if abs(old[item] - new[item]) > 1e-6
+        ),
+    }
+
+
+def diff_stats(old: dict[str, dict[str, float]], new: dict[str, dict[str, float]]) -> list[tuple[str, str, float, float]]:
+    changes = []
+    for item_id in sorted(set(old) & set(new)):
+        before, after = old[item_id], new[item_id]
+        for field in sorted(set(before) & set(after), key=stat_sort_key):
+            if abs(before[field] - after[field]) > 1e-6:
+                changes.append((item_id, field, before[field], after[field]))
+    return changes
+
+
+def check_data_gap(old_loot: dict[str, float], new_loot: dict[str, float], same_build: bool) -> None:
+    if old_loot and not new_loot:
+        raise SkipRun("season loot came back empty")
+    removed = len(set(old_loot) - set(new_loot))
+    if same_build and old_loot and removed > max(10, len(old_loot) * 0.5):
+        raise SkipRun(f"{removed} of {len(old_loot)} loot items vanished without a new build; treating as a data gap")
+
+
+# --------------------------------------------------------------------------- #
+# Korean text
+# --------------------------------------------------------------------------- #
+def stat_sort_key(field: str) -> tuple[int, str]:
+    order = list(STAT_LABELS_KO)
+    return (order.index(field) if field in order else len(order), field)
+
+
+def fmt(value: float) -> str:
+    if float(value).is_integer():
+        return str(int(value))
+    return f"{value:.4f}".rstrip("0").rstrip(".")
+
+
+def rarity_ko(rarity: str | None) -> str | None:
+    return RARITY_KO.get(rarity or "", rarity) if rarity else None
+
+
+def rarity_rank(rarity: str | None) -> int:
+    return RARITY_ORDER.index(rarity) if rarity in RARITY_ORDER else len(RARITY_ORDER)
+
+
+def display_name(item_id: str, infos: dict[str, dict[str, Any]], names_ko: dict[str, str | None]) -> str:
+    return names_ko.get(item_id) or (infos.get(item_id) or {}).get("name") or item_id
+
+
+def grouped_lines(item_ids: list[str], infos, names_ko) -> list[str]:
+    """'프렌지 자동 산탄총 (일반·고급·희귀)' — one line per display name."""
+    groups: dict[str, set[str | None]] = {}
+    for item_id in item_ids:
+        groups.setdefault(display_name(item_id, infos, names_ko), set()).add((infos.get(item_id) or {}).get("rarity"))
+    lines = []
+    for name in sorted(groups):
+        rarities = [rarity_ko(r) for r in sorted(groups[name], key=rarity_rank) if r]
+        lines.append(f"{name} ({'·'.join(rarities)})" if rarities else name)
+    return lines
+
+
+def weight_lines(changes: list[tuple[str, float, float]], infos, names_ko) -> list[str]:
+    groups: dict[tuple[str, float, float], set[str | None]] = {}
+    for item_id, before, after in changes:
+        key = (display_name(item_id, infos, names_ko), before, after)
+        groups.setdefault(key, set()).add((infos.get(item_id) or {}).get("rarity"))
+    lines = []
+    for (name, before, after), rarities in sorted(groups.items()):
+        tiers = [rarity_ko(r) for r in sorted(rarities, key=rarity_rank) if r]
+        label = f"{name} ({'·'.join(tiers)})" if tiers else name
+        lines.append(f"{label}: 드롭 가중치 {fmt(before)} → {fmt(after)}")
+    return lines
+
+
+def stat_lines(changes: list[tuple[str, str, float, float]], infos, names_ko) -> list[str]:
+    per_weapon: dict[str, list[str]] = {}
+    for item_id, field, before, after in changes:
+        info = infos.get(item_id) or {}
+        tier = rarity_ko(info.get("rarity"))
+        label = display_name(item_id, infos, names_ko) + (f" [{tier}]" if tier else "")
+        field_label = STAT_LABELS_KO.get(field, field)
+        per_weapon.setdefault(label, []).append(f"{field_label} {fmt(before)} → {fmt(after)}")
+    return [f"{label}: {', '.join(parts[:8])}{' 외' if len(parts) > 8 else ''}" for label, parts in sorted(per_weapon.items())]
+
+
+def section(title: str, lines: list[str]) -> list[str]:
+    if not lines:
+        return []
+    shown = [f"- {line}" for line in lines[:MAX_LINES]]
+    if len(lines) > MAX_LINES:
+        shown.append(f"- 외 {len(lines) - MAX_LINES}건")
+    return [f"■ {title}", *shown, ""]
+
+
+def build_item_text(version: str, loot: dict[str, Any], stats: list, infos, names_ko) -> tuple[str, str]:
+    added = grouped_lines(loot["added"], infos, names_ko)
+    removed = grouped_lines(loot["removed"], infos, names_ko)
+    weights = weight_lines(loot["weight"], infos, names_ko)
+    stat_text = stat_lines(stats, infos, names_ko)
+
+    def count(item_ids) -> int:
+        return len({display_name(item_id, infos, names_ko) for item_id in item_ids})
+
+    parts = []
+    if added:
+        parts.append(f"전리품 추가 {len(added)}종")
+    if removed:
+        parts.append(f"전리품 제외 {len(removed)}종")
+    if weights:
+        parts.append(f"드롭 가중치 조정 {count(c[0] for c in loot['weight'])}종")
+    if stat_text:
+        parts.append(f"스탯 변경 {count(c[0] for c in stats)}종")
+    title = f"포트나이트 v{version} 배틀로얄 — " + ", ".join(parts)
+
+    body = [f"포트나이트 v{version} 배틀로얄 게임플레이 변경 사항", ""]
+    body += section("전리품에 추가된 무기", added)
+    body += section("전리품에서 제외된 무기", removed)
+    body += section("드롭 가중치 조정", weights)
+    body += section("무기 스탯 변경", stat_text)
+    body.append(FOOTER)
+    return title, "\n".join(body)
+
+
+# --------------------------------------------------------------------------- #
+# RSS
+# --------------------------------------------------------------------------- #
+def make_item(title: str, description: str, published: str, key: str) -> dict[str, str]:
+    return {
+        "guid": "fnkr-" + hashlib.sha256(key.encode("utf-8")).hexdigest()[:20],
+        "title": title,
+        "link": SITE_URL or API_DOCS,
+        "published": published,
+        "description": description,
+    }
+
+
+def make_feed(items: list[dict[str, str]]) -> bytes:
+    rss = ET.Element("rss", {"version": "2.0"})
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = "포트나이트 배틀로얄 게임플레이 업데이트"
+    ET.SubElement(channel, "link").text = SITE_URL or API_DOCS
+    ET.SubElement(channel, "description").text = (
+        "배틀로얄 시즌 전리품에 무기가 추가·제외되거나 드롭 가중치·무기 스탯이 바뀌면 알려 주는 비공식 한국어 피드입니다. "
+        "스킨, 아이템 상점 등 외형 변경은 다루지 않습니다."
+    )
+    ET.SubElement(channel, "language").text = "ko-kr"
+    ET.SubElement(channel, "generator").text = "Fortnite Gameplay Feed (GitHub Actions)"
+    ordered = sorted(items, key=lambda item: item["published"], reverse=True)[:MAX_ITEMS]
+    if ordered:
+        ET.SubElement(channel, "lastBuildDate").text = format_datetime(parse_time(ordered[0]["published"]))
+    for item in ordered:
+        node = ET.SubElement(channel, "item")
+        ET.SubElement(node, "title").text = item["title"]
+        ET.SubElement(node, "link").text = item["link"]
+        ET.SubElement(node, "guid", {"isPermaLink": "false"}).text = item["guid"]
+        ET.SubElement(node, "pubDate").text = format_datetime(parse_time(item["published"]))
+        ET.SubElement(node, "description").text = item["description"]
+        ET.SubElement(node, "category").text = "배틀로얄 게임플레이"
+    return ET.tostring(rss, encoding="utf-8", xml_declaration=True)
+
+
+def merge_backfill(items: list[dict[str, str]], backfill: list[dict[str, str]]) -> list[dict[str, str]]:
+    """Backfill entries are authoritative: same guid → replaced with the current text."""
+    by_guid = {entry["guid"]: entry for entry in backfill}
+    merged = [by_guid.pop(item.get("guid"), item) for item in items]
+    return merged + list(by_guid.values())
+
+
+def warn_unconfigured_loot_tables(ops, config: dict[str, Any]) -> None:
+    configured = {t["path"].lower() for t in config["loot_tables"]}
+    ignored = {p.lower() for p in config.get("ignored_hotfix_tables", [])}
+    counts: dict[str, int] = {}
+    for op in ops:
+        if op.kind == "DataTable" and "lootpackage" in op.table.lower() and op.field in ("Weight", "ItemDefinition"):
+            counts[op.table] = counts.get(op.table, 0) + 1
+    for table, count in sorted(counts.items(), key=lambda kv: -kv[1]):
+        if table.lower() not in configured and table.lower() not in ignored and count >= 20:
+            message = f"Hotfixes change {count} loot rows in {table}, which is not in loot_tables (new season?)"
+            log.warning(message)
+            if os.getenv("GITHUB_ACTIONS"):
+                print(f"::warning title=Unconfigured loot table::{message}")
+
+
+# --------------------------------------------------------------------------- #
+# Main
+# --------------------------------------------------------------------------- #
+def main() -> int:
+    config = load_config()
+    state = load_state()
+    api = FnApi()
+
+    build = current_build(api)
+    log.info("Fortnite build %s", build["build"])
+    ops = fetch_hotfixes(api, config["hotfix_file"], state.get("hotfix_ops"))
+    warn_unconfigured_loot_tables(ops, config)
+
+    loot_all = season_loot(api, ops, config["loot_tables"])
+    infos = weapon_infos(api, set(loot_all) | set(state["loot"]), state["weapons"], build["build"])
+    loot = {item: weight for item, weight in loot_all.items() if infos.get(item, {}).get("weapon")}
+    log.info("Season loot: %d weapons (%d items before filtering)", len(loot), len(loot_all))
+
+    same_build = state.get("build") == build["build"]
+    check_data_gap(state["loot"], loot, same_build)
+    stats = weapon_stats(api, ops, {item: infos[item] for item in loot})
+    log.info("Tracked stats for %d weapons", len(stats))
+
+    now = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    items = merge_backfill(state["items"], load_backfill())
+
+    if not state["loot"]:
+        log.info("No previous season-loot snapshot: baseline captured, no feed entry written")
+    else:
+        loot_diff = diff_loot(state["loot"], loot)
+        stat_diff = diff_stats(state["stats"], stats)
+        if any(loot_diff.values()) or stat_diff:
+            changed = set(loot_diff["added"]) | set(loot_diff["removed"])
+            changed |= {c[0] for c in loot_diff["weight"]} | {c[0] for c in stat_diff}
+            resolver = KoNameResolver(api, KO_NAMES_PATH, LOCRES_CACHE, build["build"])
+            names_ko = resolver.resolve(
+                {item: {"name": infos[item]["name"], "path": infos[item].get("path")} for item in changed}
+            )
+            resolver.save()
+            title, description = build_item_text(build["version"], loot_diff, stat_diff, infos, names_ko)
+            digest = json.dumps([build["build"], loot_diff, stat_diff], sort_keys=True)
+            items.append(make_item(title, description, now, digest))
+            log.info("New feed entry: %s", title)
+        else:
+            log.info("No season loot or weapon stat changes")
+
+    removed = set(state["loot"]) - set(loot)
+    state.update(
+        {
+            "schema_version": SCHEMA_VERSION,
+            "build": build["build"],
+            "version": build["version"],
+            "hotfix_ops": len(ops),
+            "loot": dict(sorted(loot.items())),
+            "stats": dict(sorted(stats.items())),
+            "weapons": {k: v for k, v in sorted(infos.items()) if k in loot or k in removed},
+            "items": sorted(items, key=lambda item: item["published"], reverse=True)[:MAX_ITEMS],
+        }
+    )
+    feed_bytes = make_feed(state["items"])
+    ET.fromstring(feed_bytes)
+    FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
+    STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    FEED_PATH.write_bytes(feed_bytes)
+    # sort_keys: identical data must serialize identically, or every run commits noise.
+    STATE_PATH.write_text(json.dumps(state, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+    log.info("Wrote %s with %d entries", FEED_PATH, len(state["items"]))
+    return 0
+
+
+def run() -> int:
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    try:
+        return main()
+    except SkipRun as exc:
+        log.warning("Skipped this run, feed and state unchanged: %s", exc)
+        return 0
+    except Exception as exc:
+        log.error("Feed build failed: %s", exc)
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(run())

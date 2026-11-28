@@ -1,0 +1,83 @@
+name: Update Fortnite gameplay RSS feed
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/update-feed.yml"
+      - "scripts/**"
+      - "tests/**"
+      - "data/backfill.json"
+      - "data/config.json"
+      - "requirements.txt"
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fortnite-steam-feed
+  cancel-in-progress: false
+
+jobs:
+  build-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Read current Fortnite build
+        id: build
+        run: |
+          build=$(curl -fsS https://prod.fn-api.cc/v1/version | python -c "import json,sys; print(json.load(sys.stdin)['gameVersion'])" || echo unknown)
+          echo "key=${build//[^A-Za-z0-9._-]/_}" >> "$GITHUB_OUTPUT"
+
+      # Korean localization files (~45 MB) are only downloaded when a weapon name is
+      # missing from data/ko_names.json; cache them per game build.
+      - name: Restore localization cache
+        id: locres
+        uses: actions/cache/restore@v6
+        with:
+          path: .cache/locres
+          key: locres-ko-${{ steps.build.outputs.key }}
+
+      - name: Generate Korean RSS feed
+        env:
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python -m scripts.build_feed
+
+      - name: Save localization cache
+        if: steps.locres.outputs.cache-hit != 'true' && hashFiles('.cache/locres/**') != ''
+        uses: actions/cache/save@v6
+        with:
+          path: .cache/locres
+          key: locres-ko-${{ steps.build.outputs.key }}
+
+      - name: Commit updated feed and tracking state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml data/state.json data/ko_names.json
+          if git diff --cached --quiet; then
+            echo "No gameplay changes detected."
+          else
+            git commit -m "Update Fortnite gameplay RSS feed"
+            git push
+          fi
