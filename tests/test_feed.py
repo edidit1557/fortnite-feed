@@ -297,6 +297,13 @@ class SiteTests(unittest.TestCase):
             self.assertIn('href="../1/"', page)
             self.assertIn('href="../../assets/site.css"', page)
             self.assertTrue((root / "v43.10" / "index.html").exists())
+            home = (root / "index.html").read_text(encoding="utf-8")
+            latest, rail = home.split('class="rail-wrap"')
+            self.assertIn('<a href="v43.10/2/">둘째 &amp; 셋째</a>', latest, "newest item shown in full at the top")
+            self.assertIn('data-kind="stats"', latest)
+            self.assertIn('href="v43.10/1/"', rail)
+            self.assertNotIn('href="v43.10/2/"', rail, "the newest item is not repeated in the rail")
+            self.assertIn('href="assets/site.css"', home)
             stamp = (root / "v43.10" / "2" / "index.html").stat().st_mtime_ns
             write_site(root, items)
             self.assertEqual((root / "v43.10" / "2" / "index.html").stat().st_mtime_ns, stamp, "unchanged pages are not rewritten")

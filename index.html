@@ -1,85 +1,27 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>포트나이트 게임플레이 업데이트 RSS</title>
-  <link rel="alternate" type="application/rss+xml" title="포트나이트 배틀로얄 게임플레이 업데이트" href="feed.xml">
-  <style>
-    :root{color-scheme:dark}
-    body{font:16px/1.7 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;max-width:760px;margin:48px auto;padding:0 20px;background:#101318;color:#f2f4f8;word-break:keep-all}
-    a{color:#78b7ff}
-    .pill{display:inline-block;padding:3px 9px;border-radius:999px;background:#24452f;color:#a9efbd;font-size:13px}
-    small,.date{color:#a8b0bd}
-    h2{margin-top:40px;font-size:20px}
-    article{border:1px solid #2a313c;border-radius:10px;padding:16px 18px;margin:16px 0;background:#151a21;scroll-margin-top:16px}
-    article:target,article.current{border-color:#78b7ff;box-shadow:0 0 0 2px #78b7ff55}
-    article h3{margin:0 0 4px;font-size:17px;line-height:1.5}
-    .body{white-space:pre-line;overflow-wrap:anywhere;margin-top:10px;color:#dfe3ea}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트나이트 게임플레이 업데이트</title>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" type="application/rss+xml" title="포트나이트 배틀로얄 게임플레이 업데이트" href="feed.xml">
 </head>
 <body>
-  <h1>포트나이트 배틀로얄 게임플레이 업데이트</h1>
-  <p><span class="pill">RSS 2.0 · 한국어</span></p>
-  <p>배틀로얄 시즌 전리품에 무기가 추가되거나 제외될 때, 드롭 가중치나 무기 스탯이 바뀔 때 알려 주는 피드입니다. 스킨, 아이템 상점 같은 외형 변경은 다루지 않습니다.</p>
-  <p><strong>RSS 피드:</strong> <a href="feed.xml">feed.xml 열기</a></p>
-  <p><strong>데이터 출처:</strong> <a href="https://fn-api.cc/docs">FN Api</a>가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 6시간마다 비교합니다. 무기 이름은 게임에 들어 있는 공식 한국어 번역을 씁니다. 자동 추적 이전 기록은 <a href="https://fortnite.gg/weapons/changes">Fortnite.GG 무기 변경 기록</a>에서 옮겨 왔습니다.</p>
-  <p><small>Epic Games와 관련이 없는 비공식 커뮤니티 프로젝트이며, 공식 패치 노트가 아닙니다.</small></p>
-
-  <h2>최근 항목</h2>
-  <div id="items"><p class="date">불러오는 중…</p></div>
-
-  <script>
-    (async () => {
-      const list = document.getElementById("items");
-      try {
-        const response = await fetch("feed.xml", { cache: "no-cache" });
-        const xml = new DOMParser().parseFromString(await response.text(), "application/xml");
-        const items = Array.from(xml.querySelectorAll("channel > item"));
-        list.textContent = "";
-        if (!items.length) {
-          list.innerHTML = '<p class="date">아직 항목이 없습니다.</p>';
-          return;
-        }
-        for (const item of items) {
-          const text = (name) => item.querySelector(name)?.textContent?.trim() || "";
-          const article = document.createElement("article");
-          article.id = text("guid");
-          const title = document.createElement("h3");
-          const link = text("link");
-          if (link && !link.includes("#")) {
-            const anchor = document.createElement("a");
-            anchor.href = link;
-            anchor.textContent = text("title");
-            title.append(anchor);
-          } else {
-            title.textContent = text("title");
-          }
-          const date = document.createElement("div");
-          date.className = "date";
-          const published = new Date(text("pubDate"));
-          date.textContent = isNaN(published) ? "" : published.toLocaleDateString("ko-KR", { year: "numeric", month: "long", day: "numeric" });
-          const body = document.createElement("div");
-          body.className = "body";
-          body.textContent = text("description");
-          article.append(title, date, body);
-          list.append(article);
-        }
-        // Items are added after load, so the browser's own jump to #<guid> has already passed.
-        const showLinked = () => {
-          document.querySelectorAll("article.current").forEach((a) => a.classList.remove("current"));
-          const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
-          if (target) {
-            target.classList.add("current");
-            target.scrollIntoView({ block: "start" });
-          }
-        };
-        showLinked();
-        window.addEventListener("hashchange", showLinked);
-      } catch (error) {
-        list.innerHTML = '<p class="date">항목을 불러오지 못했습니다. <a href="feed.xml">feed.xml</a>을 직접 열어 보세요.</p>';
-      }
-    })();
-  </script>
+<main>
+<h1>포트나이트 배틀로얄 게임플레이 업데이트</h1>
+<p class="intro">배틀로얄 시즌 전리품에 무기가 추가되거나 제외될 때, 드롭 가중치나 무기 스탯이 바뀔 때 알려 주는 비공식 한국어 피드입니다. 스킨, 아이템 상점 같은 외형 변경은 다루지 않습니다. <a href="feed.xml">RSS 피드(feed.xml)</a></p>
+<div class="home-latest"><h2 class="section-title">최신 업데이트</h2>
+<div class="eyebrow"><span class="badge">v43.10 · 5번째</span><span class="badge">Fortnite.GG 기록 (자동 추적 이전)</span></div>
+<h1 class="latest-title"><a href="v43.10/5/">포트나이트 v43.10 핫픽스 — 자동 산탄총 제외, 프렌지 자동 산탄총 추가</a></h1>
+<div class="date">2026년 11월 22일</div>
+<div class="notes"><p>Fortnite.GG는 이 변경을 v43.10 핫픽스로 기록하고 있습니다.</p></div>
+<section data-kind="loot"><h2>전리품에서 제외된 무기 <small>1종</small></h2><div class="grid"><article class="card"><div class="icon" style="--tier:var(--r-legendary)"><img src="https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"></div><div><h3>자동 산탄총</h3><div class=tiers><span class="tier" style="--tier:var(--r-common)">일반</span><span class="tier" style="--tier:var(--r-uncommon)">고급</span><span class="tier" style="--tier:var(--r-rare)">희귀</span><span class="tier" style="--tier:var(--r-epic)">영웅</span><span class="tier" style="--tier:var(--r-legendary)">전설</span></div><ul class="changes"><li><span class="label down">배틀로얄 전리품에서 제외</span><span class="value"><span class="tag down">감소</span></span></li></ul></div></article></div></section>
+<section data-kind="loot"><h2>전리품에 추가된 무기 <small>1종</small></h2><div class="grid"><article class="card"><div class="icon" style="--tier:var(--r-legendary)"><img src="https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_c/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"></div><div><h3>프렌지 자동 산탄총</h3><div class=tiers><span class="tier" style="--tier:var(--r-common)">일반</span><span class="tier" style="--tier:var(--r-uncommon)">고급</span><span class="tier" style="--tier:var(--r-rare)">희귀</span><span class="tier" style="--tier:var(--r-epic)">영웅</span><span class="tier" style="--tier:var(--r-legendary)">전설</span></div><ul class="changes"><li><span class="label up">배틀로얄 전리품에 추가</span><span class="value"><span class="tag up">증가</span></span></li></ul></div></article></div></section>
+<p class="more"><a href="v43.10/5/">상세 페이지로 이동 →</a></p></div>
+<div class="rail-wrap" data-rail><div class="rail-head"><h2 class="section-title">이전 업데이트</h2><div class="rail-buttons"><button type="button" data-dir="-1" aria-label="이전 항목으로 스크롤">‹</button><button type="button" data-dir="1" aria-label="다음 항목으로 스크롤">›</button></div></div><div class="rail" tabindex="0" aria-label="이전 업데이트 목록"><a class="rail-card" href="v43.10/4/"><span class="badge">v43.10 · 4번째</span><strong>포트나이트 v43.10 핫픽스 — 무기 4종 버프 5건, 너프 25건</strong><span class="date">2026년 11월 17일</span><span class=strip><img src="https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_x/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_wharfshaft_launcher_athena_x/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"></span></a><a class="rail-card" href="v43.10/3/"><span class="badge">v43.10 · 3번째</span><strong>포트나이트 v43.10 핫픽스 — 플랩잭 소총 추가, 배틀로얄 드롭 확률 조정</strong><span class="date">2026년 11월 15일</span><span class=strip><img src="https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_c/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_athena_grandmavibes/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_vr/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_c/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"></span></a><a class="rail-card" href="v43.10/2/"><span class="badge">v43.10 · 2번째</span><strong>포트나이트 v43.10 핫픽스 — 신화 등급 추가, 랭크 전리품 조정</strong><span class="date">2026년 11월 13일</span><span class=strip><img src="https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_ur/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_ur/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_ur_ore_t03/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"></span></a><a class="rail-card" href="v43.10/1/"><span class="badge">v43.10 · 1번째</span><strong>포트나이트 v43.10 업데이트 — 버프 11건, 너프 11건, 추가 21건, 제외 4건</strong><span class="date">2026년 11월 12일</span><span class=strip><img src="https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_c/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_vr/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"><img src="https://cdn.fn-api.cc/weapons/wid_assault_paprika_dps_athena_c/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer"></span></a></div></div>
+<footer class="foot"><p>데이터 출처: <a href="https://fn-api.cc/docs">FN Api</a>가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 6시간마다 비교합니다. 무기 이름은 게임의 공식 한국어 번역입니다. 자동 추적 이전 기록은 <a href="https://fortnite.gg/weapons/changes">Fortnite.GG 무기 변경 기록</a>에서 옮겨 왔습니다.</p><p>Epic Games와 관련이 없는 비공식 커뮤니티 프로젝트이며, 공식 패치 노트가 아닙니다.</p></footer>
+</main>
+<script src="assets/site.js"></script>
 </body>
 </html>

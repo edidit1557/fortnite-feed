@@ -1,4 +1,5 @@
-"""Static Korean pages for feed items: /v<version>/<n>/ and a per-version list /v<version>/.
+"""Static Korean pages: the front page (newest item in full, older ones in a scroll rail),
+one page per feed item at /v<version>/<n>/, and a per-version list at /v<version>/.
 
 Pages are written next to feed.xml so GitHub Pages serves them. Output is deterministic
 (no build timestamps), so unchanged items do not produce commits.
@@ -66,6 +67,28 @@ border:1px solid color-mix(in srgb,var(--tier) 60%,transparent)}
 .list{list-style:none;padding:0}
 .list li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
 .list a{text-decoration:none;font-weight:600}
+.intro{color:var(--muted);margin:4px 0 28px}
+.section-title{font-size:14px;letter-spacing:.04em;color:var(--muted);font-weight:600;margin:0 0 10px}
+.home-latest{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 18px 8px}
+.home-latest .card{background:var(--bg)}
+.latest-title a{color:inherit;text-decoration:none}
+.latest-title a:hover{text-decoration:underline}
+.more{margin:20px 0 12px;font-weight:600}
+.rail-wrap{margin-top:36px}
+.rail-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.rail-buttons{display:flex;gap:8px}
+.rail-buttons button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:22px;line-height:1;cursor:pointer}
+.rail-buttons button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.rail-buttons button:disabled{opacity:.35;cursor:default}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.rail:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.rail-card{flex:0 0 min(78%,270px);scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:12px;
+background:var(--panel);border:1px solid var(--line);color:var(--text);text-decoration:none}
+.rail-card:hover{border-color:var(--accent)}
+.rail-card .badge{align-self:flex-start;font-size:12px;color:var(--muted)}
+.rail-card strong{font-size:15px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rail-card .strip{display:flex;gap:6px;margin-top:auto}
+.rail-card .strip img{width:40px;height:40px;object-fit:contain;border-radius:8px;background:#0c0f14;border:1px solid var(--line)}
 [hidden]{display:none!important}
 """
 
@@ -76,6 +99,23 @@ document.querySelectorAll('.filters button').forEach(function (button) {
     document.querySelectorAll('.filters button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === button)); });
     document.querySelectorAll('section[data-kind]').forEach(function (s) { s.hidden = kind !== 'all' && s.dataset.kind !== kind; });
   });
+});
+document.querySelectorAll('[data-rail]').forEach(function (wrap) {
+  var rail = wrap.querySelector('.rail');
+  var buttons = wrap.querySelectorAll('.rail-buttons button');
+  function update() {
+    var max = rail.scrollWidth - rail.clientWidth - 4;  // a few px of slack for scroll snapping
+    buttons[0].disabled = rail.scrollLeft <= 4;
+    buttons[1].disabled = rail.scrollLeft >= max;
+  }
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      rail.scrollBy({ left: Number(button.dataset.dir) * rail.clientWidth * 0.9, behavior: 'smooth' });
+    });
+  });
+  rail.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
 });
 """
 
@@ -127,18 +167,18 @@ def _page(title: str, body: str, depth: int) -> str:
     )
 
 
-def render_item(item: dict[str, Any], siblings: list[dict[str, Any]]) -> str:
+def _item_content(item: dict[str, Any], title_html: str) -> list[str]:
+    """Badges, title, date, notes, filters and weapon-card sections of one item."""
     detail = item.get("detail") or {}
-    version, page = item["version"], int(item["page"])
     groups = [g for g in detail.get("groups") or [] if g.get("cards")]
     kinds = [k for k in KIND_LABELS if any(g.get("kind", "other") == k for g in groups)]
-
+    badges = []
+    if item.get("version") and item.get("page"):
+        badges.append(f'<span class="badge">v{e(str(item["version"]))} · {int(item["page"])}번째</span>')
+    badges.append(f'<span class="badge">{e(SOURCE_LABELS.get(detail.get("source"), "게임 데이터"))}</span>')
     parts = [
-        f'<nav class="crumbs"><a href="../../">← 전체 업데이트</a> · <a href="../">v{e(version)} 목록</a></nav>',
-        '<div class="eyebrow">'
-        f'<span class="badge">v{e(version)} · {page}번째</span>'
-        f'<span class="badge">{e(SOURCE_LABELS.get(detail.get("source"), "게임 데이터"))}</span></div>',
-        f"<h1>{e(item['title'])}</h1>",
+        '<div class="eyebrow">' + "".join(badges) + "</div>",
+        title_html,
         f'<div class="date">{_date_ko(item["published"])}</div>',
     ]
     if detail.get("notes"):
@@ -155,6 +195,25 @@ def render_item(item: dict[str, Any], siblings: list[dict[str, Any]]) -> str:
                 f' <small>{len(group["cards"])}종</small></h2><div class="grid">{cards}</div></section>')
     else:  # an item without structured detail: show its text
         parts.append(f'<div class="notes"><p style="white-space:pre-line">{e(item.get("description", ""))}</p></div>')
+    return parts
+
+
+def _source_footer(detail: dict[str, Any]) -> str:
+    foot = [f"<p>{e(n)}</p>" for n in detail.get("footnotes") or []]
+    if detail.get("source") == "fortnitegg":
+        foot.append('<p>출처: <a href="https://fortnite.gg/weapons/changes">Fortnite.GG 무기 변경 기록</a>(독립 커뮤니티 트래커)을 '
+                    "한국어로 요약했습니다. 이 피드가 자동 추적을 시작하기 전의 기록입니다.</p>")
+    else:
+        foot.append('<p>출처: <a href="https://fn-api.cc/docs">FN Api</a>가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 '
+                    "이전 상태와 비교해 자동으로 만든 내용입니다. 무기 이름은 게임의 공식 한국어 번역입니다.</p>")
+    foot.append("<p>Epic Games와 관련이 없는 비공식 프로젝트이며, 공식 패치 노트가 아닙니다. 무기 이미지는 FN Api가 게임 파일에서 추출해 제공하는 것입니다.</p>")
+    return '<footer class="foot">' + "".join(foot) + "</footer>"
+
+
+def render_item(item: dict[str, Any], siblings: list[dict[str, Any]]) -> str:
+    version, page = item["version"], int(item["page"])
+    parts = [f'<nav class="crumbs"><a href="../../">← 전체 업데이트</a> · <a href="../">v{e(version)} 목록</a></nav>']
+    parts += _item_content(item, f"<h1>{e(item['title'])}</h1>")
 
     ordered = sorted(siblings, key=lambda i: int(i["page"]))
     index = next((n for n, s in enumerate(ordered) if int(s["page"]) == page), None)
@@ -166,17 +225,59 @@ def render_item(item: dict[str, Any], siblings: list[dict[str, Any]]) -> str:
         n = ordered[index + 1]
         next_link = f'<a href="../{int(n["page"])}/">다음: {e(n["title"])} →</a>'
     parts.append(f'<nav class="pager">{prev_link}{next_link}</nav>')
-
-    foot = [f"<p>{e(n)}</p>" for n in detail.get("footnotes") or []]
-    if detail.get("source") == "fortnitegg":
-        foot.append('<p>출처: <a href="https://fortnite.gg/weapons/changes">Fortnite.GG 무기 변경 기록</a>(독립 커뮤니티 트래커)을 '
-                    "한국어로 요약했습니다. 이 피드가 자동 추적을 시작하기 전의 기록입니다.</p>")
-    else:
-        foot.append('<p>출처: <a href="https://fn-api.cc/docs">FN Api</a>가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 '
-                    "이전 상태와 비교해 자동으로 만든 내용입니다. 무기 이름은 게임의 공식 한국어 번역입니다.</p>")
-    foot.append("<p>Epic Games와 관련이 없는 비공식 프로젝트이며, 공식 패치 노트가 아닙니다. 무기 이미지는 FN Api가 게임 파일에서 추출해 제공하는 것입니다.</p>")
-    parts.append('<footer class="foot">' + "".join(foot) + "</footer>")
+    parts.append(_source_footer(item.get("detail") or {}))
     return _page(item["title"], "\n".join(parts), depth=2)
+
+
+def _item_href(item: dict[str, Any]) -> str:
+    return f'v{item["version"]}/{int(item["page"])}/'
+
+
+def _rail_card(item: dict[str, Any]) -> str:
+    icons = []
+    for group in (item.get("detail") or {}).get("groups") or []:
+        for card in group.get("cards") or []:
+            if card.get("icon") and card["icon"] not in icons:
+                icons.append(card["icon"])
+    strip = "".join(f'<img src="{e(src)}" alt="" loading="lazy" referrerpolicy="no-referrer">' for src in icons[:4])
+    return (f'<a class="rail-card" href="{e(_item_href(item))}">'
+            f'<span class="badge">v{e(str(item["version"]))} · {int(item["page"])}번째</span>'
+            f'<strong>{e(item["title"])}</strong>'
+            f'<span class="date">{_date_ko(item["published"])}</span>'
+            f'{f"<span class=strip>{strip}</span>" if strip else ""}</a>')
+
+
+def render_home(items: list[dict[str, Any]], feed_url: str = "feed.xml") -> str:
+    """Front page: the newest item in full, older items in a horizontal rail."""
+    paged = sorted((i for i in items if i.get("version") and i.get("page")),
+                   key=lambda i: (i["published"], i["guid"]), reverse=True)
+    parts = [
+        "<h1>포트나이트 배틀로얄 게임플레이 업데이트</h1>",
+        '<p class="intro">배틀로얄 시즌 전리품에 무기가 추가되거나 제외될 때, 드롭 가중치나 무기 스탯이 바뀔 때 알려 주는 '
+        f'비공식 한국어 피드입니다. 스킨, 아이템 상점 같은 외형 변경은 다루지 않습니다. <a href="{e(feed_url)}">RSS 피드(feed.xml)</a></p>',
+    ]
+    if not paged:
+        parts.append('<p class="date">아직 업데이트가 없습니다.</p>')
+        return _page("포트나이트 게임플레이 업데이트", "\n".join(parts), depth=0)
+
+    latest, older = paged[0], paged[1:]
+    parts.append('<div class="home-latest"><h2 class="section-title">최신 업데이트</h2>')
+    parts += _item_content(latest, f'<h1 class="latest-title"><a href="{e(_item_href(latest))}">{e(latest["title"])}</a></h1>')
+    parts.append(f'<p class="more"><a href="{e(_item_href(latest))}">상세 페이지로 이동 →</a></p></div>')
+    if older:
+        parts.append(
+            '<div class="rail-wrap" data-rail>'
+            '<div class="rail-head"><h2 class="section-title">이전 업데이트</h2>'
+            '<div class="rail-buttons">'
+            '<button type="button" data-dir="-1" aria-label="이전 항목으로 스크롤">‹</button>'
+            '<button type="button" data-dir="1" aria-label="다음 항목으로 스크롤">›</button></div></div>'
+            '<div class="rail" tabindex="0" aria-label="이전 업데이트 목록">'
+            + "".join(_rail_card(i) for i in older) + "</div></div>")
+    parts.append('<footer class="foot"><p>데이터 출처: <a href="https://fn-api.cc/docs">FN Api</a>가 공개하는 포트나이트 게임 파일과 '
+                 'Epic 핫픽스 설정을 6시간마다 비교합니다. 무기 이름은 게임의 공식 한국어 번역입니다. 자동 추적 이전 기록은 '
+                 '<a href="https://fortnite.gg/weapons/changes">Fortnite.GG 무기 변경 기록</a>에서 옮겨 왔습니다.</p>'
+                 "<p>Epic Games와 관련이 없는 비공식 커뮤니티 프로젝트이며, 공식 패치 노트가 아닙니다.</p></footer>")
+    return _page("포트나이트 게임플레이 업데이트", "\n".join(parts), depth=0)
 
 
 def render_version(version: str, items: list[dict[str, Any]]) -> str:
@@ -210,4 +311,5 @@ def write_site(root: Path, items: list[dict[str, Any]], base_url: str = "") -> i
         for item in version_items:
             _write_if_changed(root / f"v{version}" / str(int(item["page"])) / "index.html", render_item(item, version_items))
         _write_if_changed(root / f"v{version}" / "index.html", render_version(version, version_items))
+    _write_if_changed(root / "index.html", render_home(items))
     return len(paged)

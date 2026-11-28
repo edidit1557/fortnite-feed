@@ -43,4 +43,26 @@ border:1px solid color-mix(in srgb,var(--tier) 60%,transparent)}
 .list{list-style:none;padding:0}
 .list li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
 .list a{text-decoration:none;font-weight:600}
+.intro{color:var(--muted);margin:4px 0 28px}
+.section-title{font-size:14px;letter-spacing:.04em;color:var(--muted);font-weight:600;margin:0 0 10px}
+.home-latest{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 18px 8px}
+.home-latest .card{background:var(--bg)}
+.latest-title a{color:inherit;text-decoration:none}
+.latest-title a:hover{text-decoration:underline}
+.more{margin:20px 0 12px;font-weight:600}
+.rail-wrap{margin-top:36px}
+.rail-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.rail-buttons{display:flex;gap:8px}
+.rail-buttons button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:22px;line-height:1;cursor:pointer}
+.rail-buttons button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.rail-buttons button:disabled{opacity:.35;cursor:default}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.rail:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.rail-card{flex:0 0 min(78%,270px);scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:12px;
+background:var(--panel);border:1px solid var(--line);color:var(--text);text-decoration:none}
+.rail-card:hover{border-color:var(--accent)}
+.rail-card .badge{align-self:flex-start;font-size:12px;color:var(--muted)}
+.rail-card strong{font-size:15px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rail-card .strip{display:flex;gap:6px;margin-top:auto}
+.rail-card .strip img{width:40px;height:40px;object-fit:contain;border-radius:8px;background:#0c0f14;border:1px solid var(--line)}
 [hidden]{display:none!important}
