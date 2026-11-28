@@ -311,6 +311,38 @@ class KoreanTextTests(unittest.TestCase):
         self.assertFalse(bf.is_major_version("44.10"))
         self.assertFalse(bf.is_major_version(None))
 
+    def test_ingame_news_is_feed_only_with_its_own_image(self):
+        fetched = ("2026-11-26T03:00:08Z", [
+            {"id": "b2", "title": "새 소식", "image": "https://cdn/b.jpeg", "sortingPriority": 90},
+            {"id": "a1", "title": "골든 위크 ", "image": "https://cdn/a.jpeg?width=1920", "sortingPriority": 100},
+        ])
+        news = bf.update_ingame_news({}, fetched, "2026-11-29T00:00:00Z")
+        self.assertEqual(news["a1"], {"title": "골든 위크", "image": "https://cdn/a.jpeg?width=1920",
+                                      "published": "2026-11-26T03:00:08Z"})
+        self.assertEqual(news["b2"]["published"], "2026-11-26T03:00:07Z", "news-tab order kept one second apart")
+        # A later run keeps the first date; a vanished message stays; a failed fetch changes nothing.
+        later = bf.update_ingame_news(news, ("2026-12-01T00:00:00Z", [{"id": "c3", "title": "C", "image": None}]),
+                                      "2026-12-01T06:00:00Z")
+        self.assertEqual(later["a1"]["published"], "2026-11-26T03:00:08Z")
+        self.assertEqual(later["c3"]["published"], "2026-12-01T00:00:00Z")
+        self.assertIs(bf.update_ingame_news(news, None, "2026-12-01T00:00:00Z"), news)
+        future = bf.update_ingame_news({}, ("2030-01-01T00:00:00Z", [{"id": "d", "title": "D"}]), "2026-12-01T00:00:00Z")
+        self.assertEqual(future["d"]["published"], "2026-12-01T00:00:00Z", "a batch date in the future is not trusted")
+
+        seasons = [{"season": 43, "start": "2026-11-01T00:00:00Z", "end": "2026-12-05T00:00:00Z", "image": "https://cdn/43.jpg"}]
+        root = ET.fromstring(bf.make_feed(bf.ingame_news_items(news), seasons))
+        items = {i.findtext("guid"): i for i in root.iter("item")}
+        a1 = items["ingame-a1"]
+        self.assertEqual(a1.findtext("link"), "https://www.fortnite.com/news#a1")
+        self.assertEqual(a1.find("enclosure").get("url"), "https://cdn/a.jpeg?width=1920", "news image, not key art")
+        self.assertEqual([c.text for c in a1.findall("category")], ["배틀로얄 게임플레이", "뉴스"], "no card-type: plain news")
+        self.assertEqual(a1.findtext("description") or "", "")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            from scripts.site import write_site
+            self.assertEqual(write_site(Path(tmp), []), 0)
+            self.assertNotIn("골든 위크", (Path(tmp) / "index.html").read_text(encoding="utf-8"))
+
     def test_items_with_a_page_link_to_it(self):
         with mock.patch.object(bf, "SITE_URL", "https://example.github.io/feed"):
             item = bf.make_item("t", "d", "2026-11-29T00:00:00Z", "k", "43.20", 2, {"groups": []})
