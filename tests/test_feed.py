@@ -235,6 +235,23 @@ class KoreanTextTests(unittest.TestCase):
         self.assertEqual(len(set(links)), 2)
         self.assertTrue(links[0].endswith("#a"))
 
+    def test_items_get_the_key_art_of_their_season(self):
+        seasons = [
+            {"season": 42, "start": "2026-09-01T00:00:00Z", "end": "2026-11-01T00:00:00Z", "image": "https://cdn/42.jpg"},
+            {"season": 43, "start": "2026-11-01T15:30:00Z", "end": "2026-12-05T04:58:00Z", "image": "https://cdn/43.jpg"},
+        ]
+        items = [
+            {"guid": "a", "title": "A", "published": "2026-11-22T00:00:00Z", "description": ""},
+            {"guid": "b", "title": "B", "published": "2026-10-10T00:00:00Z", "description": ""},
+            {"guid": "c", "title": "C", "published": "2026-12-20T00:00:00Z", "description": ""},  # gap: latest started
+        ]
+        root = ET.fromstring(bf.make_feed(items, seasons))
+        art = {i.findtext("guid"): i.find("enclosure").attrib for i in root.iter("item")}
+        self.assertEqual(art["a"], {"url": "https://cdn/43.jpg", "type": "image/jpeg", "length": "0"})
+        self.assertEqual(art["b"]["url"], "https://cdn/42.jpg")
+        self.assertEqual(art["c"]["url"], "https://cdn/43.jpg")
+        self.assertIsNone(ET.fromstring(bf.make_feed(items)).find("./channel/item/enclosure"), "no seasons → no image")
+
     def test_items_with_a_page_link_to_it(self):
         with mock.patch.object(bf, "SITE_URL", "https://example.github.io/feed"):
             item = bf.make_item("t", "d", "2026-11-29T00:00:00Z", "k", "43.20", 2, {"groups": []})

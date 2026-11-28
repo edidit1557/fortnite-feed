@@ -584,6 +584,44 @@ def item_link(item: dict[str, Any]) -> str:
     return f"{site_base()}#{item['guid']}"
 
 
+def fetch_seasons(api: FnApi) -> list[dict[str, Any]]:
+    """Season date ranges with their 16:9 key art (FN Api /seasons). Empty on failure."""
+    try:
+        records = api.data("seasons")
+    except Exception as exc:
+        log.warning("Could not read seasons; feed items get no image: %s", exc)
+        return []
+    seasons = []
+    for record in records if isinstance(records, list) else []:
+        images = record.get("images") or {}
+        image = images.get("background") or images.get("icon")
+        if image and record.get("start") and record.get("end"):
+            seasons.append({"season": record.get("season"), "name": record.get("name"),
+                            "start": record["start"], "end": record["end"], "image": image})
+    return sorted(seasons, key=lambda s: s["start"])
+
+
+def season_image(published: str, seasons: list[dict[str, Any]]) -> str | None:
+    """Key art of the season the item was published in (latest season if none matches)."""
+    if not seasons:
+        return None
+    moment = parse_time(published)
+    for season in seasons:
+        if parse_time(season["start"]) <= moment < parse_time(season["end"]):
+            return season["image"]
+    started = [s for s in seasons if parse_time(s["start"]) <= moment]
+    return (started or seasons)[-1]["image"]
+
+
+def image_type(url: str) -> str:
+    path = url.split("?", 1)[0].lower()
+    if path.endswith(".png"):
+        return "image/png"
+    if path.endswith(".webp"):
+        return "image/webp"
+    return "image/jpeg"
+
+
 def next_page(items: list[dict[str, Any]], counters: dict[str, int], version: str) -> int:
     """Next page number for a version; never reuses a number, even after old items roll off."""
     used = [int(i["page"]) for i in items if i.get("version") == version and i.get("page")]
@@ -592,7 +630,7 @@ def next_page(items: list[dict[str, Any]], counters: dict[str, int], version: st
     return page
 
 
-def make_feed(items: list[dict[str, str]]) -> bytes:
+def make_feed(items: list[dict[str, str]], seasons: list[dict[str, Any]] | None = None) -> bytes:
     rss = ET.Element("rss", {"version": "2.0"})
     channel = ET.SubElement(rss, "channel")
     ET.SubElement(channel, "title").text = "포트나이트 배틀로얄 게임플레이 업데이트"
@@ -614,6 +652,11 @@ def make_feed(items: list[dict[str, str]]) -> bytes:
         ET.SubElement(node, "pubDate").text = format_datetime(parse_time(item["published"]))
         ET.SubElement(node, "description").text = item["description"]
         ET.SubElement(node, "category").text = "배틀로얄 게임플레이"
+        # Steam (Millennium External Data Sources) uses an image enclosure as the news
+        # card picture, shown at 16:9; without one it falls back to the game's banner.
+        image = season_image(item["published"], seasons or [])
+        if image:
+            ET.SubElement(node, "enclosure", {"url": image, "type": image_type(image), "length": "0"})
     return ET.tostring(rss, encoding="utf-8", xml_declaration=True)
 
 
@@ -654,6 +697,8 @@ def main() -> int:
         cache = {"build": build["build"], "config": config["loot_tables"], "loot_rows": {}, "stat_rows": {}}
         cache["sources"] = loot_sources(api, config, build["version"])
     sources = cache["sources"]
+    if not cache.get("seasons"):  # season list (with key art) per build; retried while empty
+        cache["seasons"] = fetch_seasons(api)
     paths = [s["path"] for s in sources]
     for path in paths:
         if path not in cache["loot_rows"]:
@@ -736,7 +781,7 @@ def main() -> int:
             "items": sorted(items, key=lambda item: item["published"], reverse=True)[:MAX_ITEMS],
         }
     )
-    feed_bytes = make_feed(state["items"])
+    feed_bytes = make_feed(state["items"], cache.get("seasons"))
     ET.fromstring(feed_bytes)
     FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)

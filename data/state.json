@@ -4312,6 +4312,309 @@
     ]
    }
   },
+  "seasons": [
+   {
+    "end": "2017-12-14T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/1.jpg",
+    "name": null,
+    "season": 1,
+    "start": "2017-10-24T00:00:00.000Z"
+   },
+   {
+    "end": "2018-02-22T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/2.jpg",
+    "name": null,
+    "season": 2,
+    "start": "2017-12-14T00:00:00.000Z"
+   },
+   {
+    "end": "2018-05-01T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/3.jpg",
+    "name": null,
+    "season": 3,
+    "start": "2018-02-22T00:00:00.000Z"
+   },
+   {
+    "end": "2018-07-11T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/4.jpg",
+    "name": null,
+    "season": 4,
+    "start": "2018-05-01T00:00:00.000Z"
+   },
+   {
+    "end": "2018-09-27T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/5.jpg",
+    "name": null,
+    "season": 5,
+    "start": "2018-07-11T00:00:00.000Z"
+   },
+   {
+    "end": "2018-12-06T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/6.jpg",
+    "name": null,
+    "season": 6,
+    "start": "2018-09-27T00:00:00.000Z"
+   },
+   {
+    "end": "2019-02-28T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/7.jpg",
+    "name": null,
+    "season": 7,
+    "start": "2018-12-06T00:00:00.000Z"
+   },
+   {
+    "end": "2019-05-09T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/8.jpg",
+    "name": null,
+    "season": 8,
+    "start": "2019-02-28T00:00:00.000Z"
+   },
+   {
+    "end": "2019-08-01T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/9.jpg",
+    "name": null,
+    "season": 9,
+    "start": "2019-05-09T00:00:00.000Z"
+   },
+   {
+    "end": "2019-10-13T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/10.jpg",
+    "name": null,
+    "season": 10,
+    "start": "2019-08-01T00:00:00.000Z"
+   },
+   {
+    "end": "2020-02-20T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/11.jpg",
+    "name": null,
+    "season": 11,
+    "start": "2019-10-15T00:00:00.000Z"
+   },
+   {
+    "end": "2020-06-17T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/12.jpg",
+    "name": null,
+    "season": 12,
+    "start": "2020-02-20T00:00:00.000Z"
+   },
+   {
+    "end": "2020-08-27T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/13.jpg",
+    "name": null,
+    "season": 13,
+    "start": "2020-06-17T00:00:00.000Z"
+   },
+   {
+    "end": "2020-12-02T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/14.jpg",
+    "name": null,
+    "season": 14,
+    "start": "2020-08-27T00:00:00.000Z"
+   },
+   {
+    "end": "2021-03-16T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/15.jpg",
+    "name": null,
+    "season": 15,
+    "start": "2020-12-02T00:00:00.000Z"
+   },
+   {
+    "end": "2021-06-08T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/16.jpg",
+    "name": null,
+    "season": 16,
+    "start": "2021-03-16T00:00:00.000Z"
+   },
+   {
+    "end": "2021-09-13T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/17.jpg",
+    "name": null,
+    "season": 17,
+    "start": "2021-06-08T00:00:00.000Z"
+   },
+   {
+    "end": "2021-12-05T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/18.jpg",
+    "name": null,
+    "season": 18,
+    "start": "2021-09-13T00:00:00.000Z"
+   },
+   {
+    "end": "2022-03-20T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/19.jpg",
+    "name": null,
+    "season": 19,
+    "start": "2021-12-05T00:00:00.000Z"
+   },
+   {
+    "end": "2022-06-05T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/20.jpg",
+    "name": null,
+    "season": 20,
+    "start": "2022-03-20T00:00:00.000Z"
+   },
+   {
+    "end": "2022-09-18T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/21.jpg",
+    "name": null,
+    "season": 21,
+    "start": "2022-06-05T00:00:00.000Z"
+   },
+   {
+    "end": "2022-12-04T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/22.jpg",
+    "name": null,
+    "season": 22,
+    "start": "2022-09-18T00:00:00.000Z"
+   },
+   {
+    "end": "2023-03-10T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/23.jpg",
+    "name": null,
+    "season": 23,
+    "start": "2022-12-04T00:00:00.000Z"
+   },
+   {
+    "end": "2023-06-09T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/24.jpg",
+    "name": null,
+    "season": 24,
+    "start": "2023-03-10T00:00:00.000Z"
+   },
+   {
+    "end": "2023-08-25T07:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/25.jpg",
+    "name": "Wilds",
+    "season": 25,
+    "start": "2023-06-09T06:00:00.000Z"
+   },
+   {
+    "end": "2023-11-03T07:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/26.jpg",
+    "name": "Last Resort",
+    "season": 26,
+    "start": "2023-08-25T07:00:00.000Z"
+   },
+   {
+    "end": "2023-12-03T04:30:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/27.jpg",
+    "name": "Fortnite OG",
+    "season": 27,
+    "start": "2023-11-03T07:00:00.000Z"
+   },
+   {
+    "end": "2024-03-08T12:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/28.jpg",
+    "name": "Underground",
+    "season": 28,
+    "start": "2023-12-03T04:30:00.000Z"
+   },
+   {
+    "end": "2024-05-24T10:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/29.jpg",
+    "name": "Myths & Mortals",
+    "season": 29,
+    "start": "2024-03-08T12:00:00.000Z"
+   },
+   {
+    "end": "2024-08-16T03:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/30.jpg",
+    "name": "Wrecked",
+    "season": 30,
+    "start": "2024-05-24T10:00:00.000Z"
+   },
+   {
+    "end": "2024-11-03T06:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/31.jpg",
+    "name": "Absolute Doom",
+    "season": 31,
+    "start": "2024-08-16T03:00:00.000Z"
+   },
+   {
+    "end": "2024-12-01T03:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/32.jpg",
+    "name": "Chapter 2 Remix",
+    "season": 32,
+    "start": "2024-11-03T06:00:00.000Z"
+   },
+   {
+    "end": "2025-02-21T02:59:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/33.jpg",
+    "name": "Hunters",
+    "season": 33,
+    "start": "2024-12-01T03:00:00.000Z"
+   },
+   {
+    "end": "2025-05-01T02:59:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/34.jpg",
+    "name": "Lawless",
+    "season": 34,
+    "start": "2025-02-21T03:00:00.000Z"
+   },
+   {
+    "end": "2025-06-07T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/35.jpg",
+    "name": "Galactic Battle",
+    "season": 35,
+    "start": "2025-05-02T00:00:00.000Z"
+   },
+   {
+    "end": "2025-08-08T04:58:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/36.jpg",
+    "name": "Super",
+    "season": 36,
+    "start": "2025-06-07T15:30:00.000Z"
+   },
+   {
+    "end": "2025-11-01T04:58:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/37.jpg",
+    "name": "Shock 'N Awesome",
+    "season": 37,
+    "start": "2025-08-07T15:30:00.000Z"
+   },
+   {
+    "end": "2025-11-30T04:58:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/38.jpg",
+    "name": "The Simpsons",
+    "season": 38,
+    "start": "2025-11-01T15:30:00.000Z"
+   },
+   {
+    "end": "2026-03-19T00:00:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/39.jpg",
+    "name": "Pacific Break",
+    "season": 39,
+    "start": "2025-11-29T00:00:00.000Z"
+   },
+   {
+    "end": "2026-06-06T04:58:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/40.jpg",
+    "name": "Showdown",
+    "season": 40,
+    "start": "2026-03-19T15:30:00.000Z"
+   },
+   {
+    "end": "2026-08-20T04:58:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/41.jpg",
+    "name": "Runners",
+    "season": 41,
+    "start": "2026-06-06T15:30:00.000Z"
+   },
+   {
+    "end": "2026-11-01T04:58:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/42.jpg",
+    "name": "Override",
+    "season": 42,
+    "start": "2026-08-20T15:30:00.000Z"
+   },
+   {
+    "end": "2026-12-05T04:58:00.000Z",
+    "image": "https://cdn.fn-api.cc/seasons/bg/43.jpg",
+    "name": "Treasure Hunters",
+    "season": 43,
+    "start": "2026-11-01T15:30:00.000Z"
+   }
+  ],
   "sources": [
    {
     "path": "/BetterFishing/DataTables/BetterFishing_CompositeLP",
