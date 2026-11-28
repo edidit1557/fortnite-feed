@@ -252,6 +252,20 @@ class KoreanTextTests(unittest.TestCase):
         self.assertEqual(art["c"]["url"], "https://cdn/43.jpg")
         self.assertIsNone(ET.fromstring(bf.make_feed(items)).find("./channel/item/enclosure"), "no seasons → no image")
 
+    def test_version_picks_the_season_before_the_date(self):
+        seasons = [
+            {"season": 42, "start": "2026-09-01T00:00:00Z", "end": "2026-11-01T15:00:00Z", "image": "https://cdn/42.jpg"},
+            {"season": 43, "start": "2026-11-01T15:30:00Z", "end": "2026-12-05T04:58:00Z", "image": "https://cdn/43.jpg"},
+        ]
+        # The v43.00 update is dated Nov 1 00:00, before season 43 starts at 15:30.
+        self.assertEqual(bf.season_image("2026-11-01T00:00:00Z", seasons, "43.00"), "https://cdn/43.jpg")
+        self.assertEqual(bf.season_image("2026-11-01T00:00:00Z", seasons), "https://cdn/42.jpg")
+        self.assertEqual(bf.season_image("2026-10-15T00:00:00Z", seasons, "42.40"), "https://cdn/42.jpg")
+        self.assertEqual(bf.season_image("2026-12-06T00:00:00Z", seasons, "44.00"), "https://cdn/43.jpg", "unknown season → by date")
+        with mock.patch.object(bf, "fetch_seasons", return_value=seasons) as fetch:
+            bf.refresh_seasons_if_needed(None, seasons, [{"published": "2026-11-20T00:00:00Z", "version": "44.00"}])
+        fetch.assert_called_once()
+
     def test_season_list_is_refetched_only_for_items_after_the_last_season(self):
         s43 = {"season": 43, "start": "2026-11-01T15:30:00Z", "end": "2026-12-05T04:58:00Z", "image": "https://cdn/43.jpg"}
         s44 = {"season": 44, "start": "2026-12-05T09:00:00Z", "end": "2027-02-01T00:00:00Z", "image": "https://cdn/44.jpg"}

@@ -18694,6 +18694,3839 @@
    "published": "2026-11-12T00:00:00Z",
    "title": "포트나이트 v43.10 업데이트 — 버프 11건, 너프 11건, 추가 21건, 제외 4건",
    "version": "43.10"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 11월 8일, v43.00 핫픽스)\n\n■ 무기 스탯 변경\n- 우솝의 새총 (고급·희귀·영웅·전설)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "75",
+          "before": "77",
+          "effect": "nerf",
+          "label": "피해량",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "78",
+          "before": "81",
+          "effect": "nerf",
+          "label": "피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "82",
+          "before": "85",
+          "effect": "nerf",
+          "label": "피해량",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "86",
+          "before": "89",
+          "effect": "nerf",
+          "label": "피해량",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "75",
+          "before": "77",
+          "effect": "nerf",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "78",
+          "before": "81",
+          "effect": "nerf",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "86",
+          "before": "89",
+          "effect": "nerf",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "1.75",
+          "before": "1.8",
+          "effect": "nerf",
+          "label": "헤드샷 배율",
+          "rarities": [
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ]
+         },
+         {
+          "text": "Fortnite.GG에서 접혀 있는 변경 9건은 옮기지 못했습니다."
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png",
+        "name": "우솝의 새총",
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "stats",
+      "title": "무기 스탯 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 너프 20건, 제외 1건, 무기 2종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-11-08-v4300-hotfix",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 4,
+   "published": "2026-11-08T00:00:00Z",
+   "title": "포트나이트 v43.00 핫픽스 — 스탯 변경 1종",
+   "version": "43.00"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 11월 4일, v43.00 핫픽스)\n\n■ 전리품에 추가된 무기\n- 황금 폭죽 (전설)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_flameceleb_consumable/icon.png",
+        "name": "황금 폭죽",
+        "rarities": [
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에 추가된 무기"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 추가 1건, 무기 1종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-11-04-v4300-hotfix",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 3,
+   "published": "2026-11-04T00:00:00Z",
+   "title": "포트나이트 v43.00 핫픽스 — 전리품 추가 1종",
+   "version": "43.00"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 11월 2일, v43.00 핫픽스)\n\n■ 전리품에 추가된 무기\n- 소형 버블 보호막 (고급)\n- 휴대용 벙커 (고급)\n- 휴대용 충격파 수류탄 (영웅)\n\n■ 전리품에서 제외된 무기\n- Pocket Crash Pad Jr (고급)\n- 가디언 보호막 (희귀)\n- 건설 가능 벙커 (일반)\n- 연기구름  (일반)\n\n■ 등장 확률 변경\n- 구급상자 (고급)\n- 꼬치구이 (고급)\n- 나미의 귤 (고급)\n- 보호막 물약 (희귀)\n- 붕대 (일반)\n- 소형 보호막 물약 (고급)\n- 오버드라이브 수류탄 (희귀)\n- 집라인 배치기 (희귀)\n- 처그 저그 (전설)\n- 홀짝 주스 (영웅)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FShieldBubble%2FGameplay%2FShieldBubbleJr%2FIcons%2FT-Icon-BR-Gadget-SilverBlazerMini&format=png",
+        "name": "소형 버블 보호막",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FPortAShackGameplay%2FIcons%2FT-T-Icon-BR-PortAShack&format=png",
+        "name": "휴대용 벙커",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FGame%2FUI%2FFoundation%2FTextures%2FIcons%2FAthena%2FT-Icon-BR-SK-legendary-impulse-grenade&format=png",
+        "name": "휴대용 충격파 수류탄",
+        "rarities": [
+         "Epic"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에 추가된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": null,
+        "name": "Pocket Crash Pad Jr",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_shieldweapon/icon.png",
+        "name": "가디언 보호막",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FPortAShackGameplay%2FIcons%2FT-T-Icon-BR-PortAShack&format=png",
+        "name": "건설 가능 벙커",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_smokecloud/icon.png",
+        "name": "연기구름 ",
+        "rarities": [
+         "Common"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에서 제외된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "1.4%",
+          "before": "2%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "8.7%",
+          "before": "12.1%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_paprika_medbox/icon.png",
+        "name": "구급상자",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.4%",
+          "before": "2%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "8.7%",
+          "before": "12.1%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_consumable_meatonstick_athena/icon.png",
+        "name": "꼬치구이",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.4%",
+          "before": "2%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "8.7%",
+          "before": "12.1%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_consumable_shreddingjune_athena/icon.png",
+        "name": "나미의 귤",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2.3%",
+          "before": "3.3%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "12.3%",
+          "before": "17%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_paprika_shieldpot/icon.png",
+        "name": "보호막 물약",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2%",
+          "before": "2.7%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "5.8%",
+          "before": "8%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Common"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_paprika_bandage/icon.png",
+        "name": "붕대",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "3.9%",
+          "before": "5.4%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "16.4%",
+          "before": "22.7%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_paprika_shieldsmall/icon.png",
+        "name": "소형 보호막 물약",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "4.6–5.9%",
+          "before": "1%",
+          "effect": "up",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "20.9–28.7%",
+          "before": "5.3%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "31.5–39.2%",
+          "before": "Chests Rare 14.8%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "31.5–39.2%",
+          "before": "14.8%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FImpulseGrenade%2FGameplay%2FStimpulseGrenade%2FIcons%2FT_Icon_BR_Gadget_StimpulseGrenade&format=png",
+        "name": "오버드라이브 수류탄",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2.6%",
+          "before": "1.4%",
+          "effect": "up",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "4.6%",
+          "before": "6.3%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_ziplinedeployer_vr/icon.png",
+        "name": "집라인 배치기",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.82%",
+          "before": "1.1%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_agilechug/icon.png",
+        "name": "처그 저그",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2.5%",
+          "before": "3.4%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_slurpjuicestw/icon.png",
+        "name": "홀짝 주스",
+        "rarities": [
+         "Epic"
+        ]
+       }
+      ],
+      "kind": "weight",
+      "title": "등장 확률 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 추가 3건, 제외 5건, 무기 18종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-11-02-v4300-hotfix",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 2,
+   "published": "2026-11-02T00:00:00Z",
+   "title": "포트나이트 v43.00 핫픽스 — 전리품 추가 3종, 전리품 제외 4종, 등장 확률 조정 10종",
+   "version": "43.00"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 11월 1일, v43.00 업데이트)\n\n■ 전리품에 추가된 무기\n- Pocket Slap Berry (고급)\n- Vault Key (희귀)\n- 가디언 보호막 (희귀)\n- 균열 물고기 (영웅)\n- 기관권총 (일반·고급·희귀·영웅·전설)\n- 꼬치구이 (고급)\n- 나미의 귤 (고급)\n- 도금 드라군 산탄총 (고급·희귀·영웅·전설)\n- 매운 물고기 (희귀)\n- 번들버스 리피터 소총 (고급·희귀·영웅·전설)\n- 센티널 펌프 액션 산탄총 (일반·고급·희귀·영웅·전설)\n- 악취 물고기 (고급)\n- 열감지 물고기 (전설)\n- 우솝의 새총 (고급·희귀·영웅·전설)\n- 자동 산탄총 (일반·고급·희귀·영웅·전설)\n- 작살총 (희귀)\n- 전술 기관단총 (고급·희귀·영웅·전설)\n- 조로의 삼도류 (영웅)\n- 집라인 배치기 (희귀)\n- 폭발성 대포알 (희귀)\n- 외 6종\n\n■ 전리품에서 제외된 무기\n- 8비트 산탄총 (일반·고급·희귀·영웅·전설)\n- Cheat Code Locator (전설)\n- Kingdom Key (영웅)\n- Sea Salt Ice Cream (희귀)\n- Shrub Bomb (전설)\n- Sonic Power Sneakers (영웅·신화)\n- 강화된 8비트 산탄총 (신화)\n- 고추 (일반)\n- 광란 레베카의 총 (이색)\n- 꽥꽥 간식 (전설)\n- 나 어딨숲 (전설)\n- 나무 말뚝 산탄총 (희귀·영웅·전설)\n- 돌격소총   (일반·고급·희귀·영웅·전설)\n- 레베카의 총 (고급·희귀·영웅·전설·신화)\n- 마녀의 빗자루 (영웅)\n- 마이다스 플로퍼 (전설)\n- 마이다스의 명작 (신화)\n- 메가 버스터 (희귀)\n- 보호막 통 (희귀)\n- 본래틀러 기관단총 (고급·희귀·영웅·전설)\n- 외 26종\n\n■ 무기 스탯 변경\n- 8비트 산탄총 (일반·고급·희귀·영웅·전설)\n- 나무 말뚝 산탄총 (희귀·영웅·전설)\n- 레버 액션 산탄총 (일반·고급·희귀·영웅·전설)\n- 악령 사냥용 양손 석궁 (일반·고급·희귀·영웅·전설)\n- 오버클럭 8비트 산탄총 (이색)\n- 플랩잭 소총 (일반·고급·희귀·영웅·전설)\n- 하이 스테이크 산탄총 (신화)\n- 화승 권총 (일반·고급)\n\n■ 등장 확률 변경\n- 구급상자 (고급)\n- 보호막 물약 (희귀)\n- 붕대 (일반)\n- 소형 보호막 물약 (고급)\n- 연기구름  (일반)\n- 오버드라이브 수류탄 (희귀)\n- 처그 저그 (전설)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": null,
+        "name": "Pocket Slap Berry",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": null,
+        "name": "Vault Key",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_shieldweapon/icon.png",
+        "name": "가디언 보호막",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_rift/icon.png",
+        "name": "균열 물고기",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_c/icon.png",
+        "name": "기관권총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_consumable_meatonstick_athena/icon.png",
+        "name": "꼬치구이",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_consumable_shreddingjune_athena/icon.png",
+        "name": "나미의 귤",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon",
+           "Rare",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         },
+         {
+          "effect": "up",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_vr/icon.png",
+        "name": "도금 드라군 산탄총",
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_fireflopper/icon.png",
+        "name": "매운 물고기",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon",
+           "Rare",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         },
+         {
+          "effect": "up",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_vr/icon.png",
+        "name": "번들버스 리피터 소총",
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Common",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         },
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon",
+           "Rare",
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_c/icon.png",
+        "name": "센티널 펌프 액션 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_gasflopper/icon.png",
+        "name": "악취 물고기",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_thermal/icon.png",
+        "name": "열감지 물고기",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         },
+         {
+          "effect": "up",
+          "rarities": [
+           "Rare",
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png",
+        "name": "우솝의 새총",
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png",
+        "name": "자동 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_happyghost/icon.png",
+        "name": "작살총",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         },
+         {
+          "effect": "up",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_pistol_scavenger_athena_r/icon.png",
+        "name": "전술 기관단총",
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_graftedcrunchy_alt/icon.png",
+        "name": "조로의 삼도류",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_ziplinedeployer_vr/icon.png",
+        "name": "집라인 배치기",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_purpledrool_athena_r/icon.png",
+        "name": "폭발성 대포알",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_c/icon.png",
+        "name": "해머 돌격소총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_slurpjuicestw/icon.png",
+        "name": "홀짝 주스",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_flopper_hopflopper/icon.png",
+        "name": "홉 플로퍼",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에 추가"
+         },
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon",
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         },
+         {
+          "effect": "up",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_pistol_flintlock_athena_c/icon.png",
+        "name": "화승 권총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에 추가"
+         },
+         {
+          "effect": "up",
+          "rarities": [
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_c/icon.png",
+        "name": "휴대용 권총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FGame%2FUI%2FFoundation%2FTextures%2FIcons%2FAthena%2FT-T-Icon-BR-SilverBlazer&format=png",
+        "name": "휴대용 버블 보호막",
+        "rarities": [
+         "Rare"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에 추가된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_arcadeshotgun_c/icon.png",
+        "name": "8비트 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": null,
+        "name": "Cheat Code Locator",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": null,
+        "name": "Kingdom Key",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": null,
+        "name": "Sea Salt Ice Cream",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": null,
+        "name": "Shrub Bomb",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Epic",
+           "Mythic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": null,
+        "name": "Sonic Power Sneakers",
+        "rarities": [
+         "Epic",
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_arcadeshotgun_ur/icon.png",
+        "name": "강화된 8비트 산탄총",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_pepper/icon.png",
+        "name": "고추",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_heatsnake_drift_x/icon.png",
+        "name": "광란 레베카의 총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_ducksnacks_vr/icon.png",
+        "name": "꽥꽥 간식",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FGame%2FUI%2FFoundation%2FTextures%2FIcons%2FAthena%2FT-T-Icon-BR-SM-Athena-Bush-01&format=png",
+        "name": "나 어딨숲",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_vampirestake_shotgun_r/icon.png",
+        "name": "나무 말뚝 산탄총",
+        "rarities": [
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_autohigh_athena_c_ore_t03/icon.png",
+        "name": "돌격소총  ",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Mythic"
+          ],
+          "text": "전리품에서 제외"
+         },
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_heatsnake_drift_vr/icon.png",
+        "name": "레베카의 총",
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary",
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_witchbroom/icon.png",
+        "name": "마녀의 빗자루",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_mechanicflopper/icon.png",
+        "name": "마이다스 플로퍼",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_golden_athena_ur/icon.png",
+        "name": "마이다스의 명작",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_mintpunt_r/icon.png",
+        "name": "메가 버스터",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_shieldgenerator/icon.png",
+        "name": "보호막 통",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에서 제외"
+         },
+         {
+          "effect": "down",
+          "rarities": [
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_smg_bonerattler_athena_vr/icon.png",
+        "name": "본래틀러 기관단총",
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_apple/icon.png",
+        "name": "사과",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FShieldBubble%2FGameplay%2FShieldBubbleJr%2FIcons%2FT-Icon-BR-Gadget-SilverBlazerMini&format=png",
+        "name": "소형 버블 보호막",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_fiendhunter_dualies_c/icon.png",
+        "name": "악령 사냥용 양손 석궁",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_cabbage/icon.png",
+        "name": "양배추",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_arcadeshotgun_x/icon.png",
+        "name": "오버클럭 8비트 산탄총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_muster_athena_c/icon.png",
+        "name": "전술용 권총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_jellybean/icon.png",
+        "name": "젤리빈",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Uncommon",
+           "Rare",
+           "Epic"
+          ],
+          "text": "전리품에서 제외"
+         },
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_athena_c_ore_t03/icon.png",
+        "name": "중돌격소총",
+        "rarities": [
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_candycorn_x/icon.png",
+        "name": "찰싹 캔디콘",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FGame%2FUI%2FFoundation%2FTextures%2FIcons%2FAthena%2FT-T-Icon-BR-BRChugBomb&format=png",
+        "name": "처그 스플래시",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_crimsonmist_tacsg_c/icon.png",
+        "name": "청소 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_standard_athena_x/icon.png",
+        "name": "초강력 펌프 액션 산탄총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_candycorn/icon.png",
+        "name": "캔디콘",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_coconut/icon.png",
+        "name": "코코넛",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common",
+           "Epic",
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         },
+         {
+          "effect": "down",
+          "rarities": [
+           "Uncommon",
+           "Rare"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_shotgun_standard_athena_c/icon.png",
+        "name": "펌프 액션 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_smg_bonerattler_athena_x/icon.png",
+        "name": "표식 본래틀러 기관단총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_autohigh_athena_x/icon.png",
+        "name": "풍선 펑 돌격소총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_showmanzap_gumbogroove/icon.png",
+        "name": "프레디의 악몽",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_vampirestake_shotgun_ur/icon.png",
+        "name": "하이 스테이크 산탄총",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_autohigh_athena_ur/icon.png",
+        "name": "향상된 돌격소총  ",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Common"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_hopdrop/icon.png",
+        "name": "홉 드롭",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_goldentruffle/icon.png",
+        "name": "황금 트러플",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FPortAShackGameplay%2FIcons%2FT-T-Icon-BR-PortAShack&format=png",
+        "name": "휴대용 벙커",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FShieldBubble%2FGameplay%2FShieldBubbleJr%2FIcons%2FT-Icon-BR-Gadget-SilverBlazerMini&format=png",
+        "name": "휴대용 소형 버블 보호막",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FGame%2FUI%2FFoundation%2FTextures%2FIcons%2FAthena%2FT-Icon-BR-SK-legendary-impulse-grenade&format=png",
+        "name": "휴대용 충격파 수류탄",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_relicextractor/icon.png",
+        "name": "휴대용 회수기",
+        "rarities": [
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에서 제외된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "1.35",
+          "before": "1.4",
+          "effect": "nerf",
+          "label": "발사 속도",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_arcadeshotgun_c/icon.png",
+        "name": "8비트 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "94",
+          "before": "92",
+          "effect": "buff",
+          "label": "피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "99",
+          "before": "97",
+          "effect": "buff",
+          "label": "피해량",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "103",
+          "before": "101",
+          "effect": "buff",
+          "label": "피해량",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "61.1",
+          "before": "59.8",
+          "effect": "buff",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "64.4",
+          "before": "63.1",
+          "effect": "buff",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "67",
+          "before": "65.7",
+          "effect": "buff",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "34.8",
+          "before": "34",
+          "effect": "buff",
+          "label": "원거리 피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "1.33",
+          "before": "1.3",
+          "effect": "buff",
+          "label": "발사 속도",
+          "rarities": [
+           "Rare",
+           "Epic",
+           "Legendary"
+          ]
+         },
+         {
+          "text": "Fortnite.GG에서 접혀 있는 변경 5건은 옮기지 못했습니다."
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_vampirestake_shotgun_r/icon.png",
+        "name": "나무 말뚝 산탄총",
+        "rarities": [
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.96",
+          "before": "0.95",
+          "effect": "buff",
+          "label": "발사 속도",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_c/icon.png",
+        "name": "레버 액션 산탄총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2.53",
+          "before": "2.52",
+          "effect": "nerf",
+          "label": "재장전 시간",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "2.42",
+          "before": "2.4",
+          "effect": "nerf",
+          "label": "재장전 시간",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "2.19",
+          "before": "2.18",
+          "effect": "nerf",
+          "label": "재장전 시간",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "2.07",
+          "before": "2.06",
+          "effect": "nerf",
+          "label": "재장전 시간",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "4",
+          "before": "3.9",
+          "effect": "buff",
+          "label": "발사 속도",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_fiendhunter_dualies_c/icon.png",
+        "name": "악령 사냥용 양손 석궁",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.35",
+          "before": "1.4",
+          "effect": "nerf",
+          "label": "발사 속도",
+          "rarities": [
+           "Exotic"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_arcadeshotgun_x/icon.png",
+        "name": "오버클럭 8비트 산탄총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "3.58",
+          "before": "3.63",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "3.41",
+          "before": "3.47",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "3.25",
+          "before": "3.3",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "3.09",
+          "before": "3.14",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "2.93",
+          "before": "2.97",
+          "effect": "buff",
+          "label": "재장전 시간",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "30",
+          "before": "31",
+          "effect": "nerf",
+          "label": "건축물 피해량",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "33",
+          "before": "34",
+          "effect": "nerf",
+          "label": "건축물 피해량",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "6.3",
+          "before": "6.35",
+          "effect": "nerf",
+          "label": "발사 속도",
+          "rarities": [
+           "Common",
+           "Uncommon",
+           "Rare",
+           "Epic",
+           "Legendary"
+          ]
+         },
+         {
+          "text": "Fortnite.GG에서 접혀 있는 변경 18건은 옮기지 못했습니다."
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_chrono_pan_rifle_athena_c/icon.png",
+        "name": "플랩잭 소총",
+        "rarities": [
+         "Common",
+         "Uncommon",
+         "Rare",
+         "Epic",
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "108",
+          "before": "106",
+          "effect": "buff",
+          "label": "피해량",
+          "rarities": [
+           "Mythic"
+          ]
+         },
+         {
+          "after": "70.2",
+          "before": "68.9",
+          "effect": "buff",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Mythic"
+          ]
+         },
+         {
+          "after": "40",
+          "before": "39.2",
+          "effect": "buff",
+          "label": "원거리 피해량",
+          "rarities": [
+           "Mythic"
+          ]
+         },
+         {
+          "after": "21.6",
+          "before": "21.2",
+          "effect": "buff",
+          "label": "최대 사거리 피해량",
+          "rarities": [
+           "Mythic"
+          ]
+         },
+         {
+          "after": "1.33",
+          "before": "1.3",
+          "effect": "buff",
+          "label": "발사 속도",
+          "rarities": [
+           "Mythic"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_vampirestake_shotgun_ur/icon.png",
+        "name": "하이 스테이크 산탄총",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "81",
+          "before": "86",
+          "effect": "nerf",
+          "label": "피해량",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "86",
+          "before": "90",
+          "effect": "nerf",
+          "label": "피해량",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "48.6",
+          "before": "51.6",
+          "effect": "nerf",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "51.6",
+          "before": "54",
+          "effect": "nerf",
+          "label": "중거리 피해량",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "40.5",
+          "before": "34.4",
+          "effect": "buff",
+          "label": "원거리 피해량",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "43",
+          "before": "36",
+          "effect": "buff",
+          "label": "원거리 피해량",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "32.4",
+          "before": "34.4",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "34.4",
+          "before": "36",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "text": "Fortnite.GG에서 접혀 있는 변경 1건은 옮기지 못했습니다."
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_pistol_flintlock_athena_c/icon.png",
+        "name": "화승 권총",
+        "rarities": [
+         "Common",
+         "Uncommon"
+        ]
+       }
+      ],
+      "kind": "stats",
+      "title": "무기 스탯 변경"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "2–2.4%",
+          "before": "3.5–4.7%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "10–12.1%",
+          "before": "21.2–25.9%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "20.6–26.2%",
+          "before": "36–65.5%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "5.2–26.2%",
+          "before": "8.9–65.5%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_paprika_medbox/icon.png",
+        "name": "구급상자",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "3.3–4%",
+          "before": "2.1–2.8%",
+          "effect": "up",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "14.1–17%",
+          "before": "10.2–14.1%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "33–41.5%",
+          "before": "Chests Rare 22.3–28.2%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "5.2–41.5%",
+          "before": "8.9–28.2%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_paprika_shieldpot/icon.png",
+        "name": "보호막 물약",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2.7–3.4%",
+          "before": "4.9–6.5%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "6.6–8%",
+          "before": "<0.1–17.3%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Common"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_paprika_bandage/icon.png",
+        "name": "붕대",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "5.4–6.7%",
+          "before": "3.5–4.6%",
+          "effect": "up",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 랭크, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "18.7–22.7%",
+          "before": "13.5–18.8%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_paprika_shieldsmall/icon.png",
+        "name": "소형 보호막 물약",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.2–2.1%",
+          "before": "0.83–1.6%",
+          "effect": "up",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "3.8–11.6%",
+          "before": "3.2–8.1%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "24.8%",
+          "before": "15.5%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "23.1–30.5%",
+          "before": "15.5–22.4%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄 · 제로 빌드, 배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Common"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_smokecloud/icon.png",
+        "name": "연기구름 ",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1–1.7%",
+          "before": "1.9–2.7%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "5.3–5.5%",
+          "before": "11.5–13.9%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "13–14.8%",
+          "before": "Chests Rare 25.3–31.9%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "13–14.8%",
+          "before": "25.3–31.9%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FImpulseGrenade%2FGameplay%2FStimpulseGrenade%2FIcons%2FT_Icon_BR_Gadget_StimpulseGrenade&format=png",
+        "name": "오버드라이브 수류탄",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.1%",
+          "before": "0.8%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "7.1–9.2%",
+          "before": "11.5–19.6%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "7.1–11.5%",
+          "before": "11.5–19.6%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_agilechug/icon.png",
+        "name": "처그 저그",
+        "rarities": [
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "weight",
+      "title": "등장 확률 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 버프 132건, 너프 67건, 추가 113건, 제외 127건, 무기 169종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-11-01-v4300-update",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 1,
+   "published": "2026-11-01T00:00:00Z",
+   "title": "포트나이트 v43.00 업데이트 — 전리품 추가 26종, 전리품 제외 46종, 등장 확률 조정 7종, 스탯 변경 8종",
+   "version": "43.00"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 10월 28일, v42.40 핫픽스)\n\n■ 전리품에 추가된 무기\n- 휴대용 회수기 (전설)\n\n■ 전리품에서 제외된 무기\n- 레베카의 총 (전설)\n- 중돌격소총 (전설)\n\n■ 등장 확률 변경\n- 구급상자 (고급)\n- 전술용 권총 (전설)\n- 초강력 펌프 액션 산탄총 (이색)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_relicextractor/icon.png",
+        "name": "휴대용 회수기",
+        "rarities": [
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에 추가된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_heatsnake_drift_vr/icon.png",
+        "name": "레베카의 총",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_athena_c_ore_t03/icon.png",
+        "name": "중돌격소총",
+        "rarities": [
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에서 제외된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "36–44.9%",
+          "before": "53.8–65.5%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "36–44.9%",
+          "before": "53.8–65.5%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Uncommon"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_paprika_medbox/icon.png",
+        "name": "구급상자",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.7%",
+          "before": "3.5%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "1.7%",
+          "before": "3.5%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_muster_athena_c/icon.png",
+        "name": "전술용 권총",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.46%",
+          "before": "<0.1%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Exotic"
+          ]
+         },
+         {
+          "after": "12.7%",
+          "before": "<0.1%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Exotic"
+          ]
+         },
+         {
+          "after": "12.7%",
+          "before": "<0.1%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Exotic"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_standard_athena_x/icon.png",
+        "name": "초강력 펌프 액션 산탄총",
+        "rarities": [
+         "Exotic"
+        ]
+       }
+      ],
+      "kind": "weight",
+      "title": "등장 확률 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 추가 1건, 제외 2건, 무기 6종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-10-28-v4240-hotfix",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 5,
+   "published": "2026-10-28T00:00:00Z",
+   "title": "포트나이트 v42.40 핫픽스 — 전리품 추가 1종, 전리품 제외 2종, 등장 확률 조정 3종",
+   "version": "42.40"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 10월 20일, v42.40 핫픽스)\n\n■ 등장 확률 변경\n- Kingdom Key (영웅)\n- Sonic Power Sneakers (영웅)\n- 꽥꽥 간식 (전설)\n- 메가 버스터 (희귀)\n- 프레디의 악몽 (전설)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "3.3%",
+          "before": "4.2%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "5.7%",
+          "before": "6.9%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "5.7%",
+          "before": "6.9%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         }
+        ],
+        "icon": null,
+        "name": "Kingdom Key",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "3.3%",
+          "before": "4.2%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "5.7%",
+          "before": "6.9%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "5.7%",
+          "before": "6.9%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         }
+        ],
+        "icon": null,
+        "name": "Sonic Power Sneakers",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.1%",
+          "before": "1.4%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "9.5%",
+          "before": "11.4%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "9.5%",
+          "before": "11.4%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_ducksnacks_vr/icon.png",
+        "name": "꽥꽥 간식",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "3.3%",
+          "before": "4.2%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "5.7%",
+          "before": "Chests Rare 6.9%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "5.7%",
+          "before": "6.9%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_mintpunt_r/icon.png",
+        "name": "메가 버스터",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "4.4%",
+          "before": "1.4%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "16.7%",
+          "before": "11.4%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "16.7%",
+          "before": "11.4%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_showmanzap_gumbogroove/icon.png",
+        "name": "프레디의 악몽",
+        "rarities": [
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "weight",
+      "title": "등장 확률 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 무기 5종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-10-20-v4240-hotfix",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 4,
+   "published": "2026-10-20T00:00:00Z",
+   "title": "포트나이트 v42.40 핫픽스 — 등장 확률 조정 5종",
+   "version": "42.40"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 10월 19일, v42.40 핫픽스)\n\n■ 등장 확률 변경\n- 본래틀러 기관단총 (고급·희귀)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "16.4%",
+          "before": "19.5%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Uncommon"
+          ]
+         },
+         {
+          "after": "3.1%",
+          "before": "3.7%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_smg_bonerattler_athena_vr/icon.png",
+        "name": "본래틀러 기관단총",
+        "rarities": [
+         "Uncommon",
+         "Rare"
+        ]
+       }
+      ],
+      "kind": "weight",
+      "title": "등장 확률 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 무기 1종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-10-19-v4240-hotfix",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 3,
+   "published": "2026-10-19T00:00:00Z",
+   "title": "포트나이트 v42.40 핫픽스 — 등장 확률 조정 1종",
+   "version": "42.40"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 10월 17일, v42.40 핫픽스)\n\n■ 전리품에서 제외된 무기\n- 독을 품은 악령 사냥용 양손 석궁입니다. (이색)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_fiendhunter_dualies_x/icon.png",
+        "name": "독을 품은 악령 사냥용 양손 석궁입니다.",
+        "rarities": [
+         "Exotic"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에서 제외된 무기"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 추가 3건, 제외 1건, 무기 18종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-10-17-v4240-hotfix",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 2,
+   "published": "2026-10-17T00:00:00Z",
+   "title": "포트나이트 v42.40 핫픽스 — 전리품 제외 1종",
+   "version": "42.40"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 10월 15일, v42.40 업데이트)\n\n■ 전리품에 추가된 무기\n- 독을 품은 악령 사냥용 양손 석궁입니다. (이색)\n- 마녀의 빗자루 (영웅)\n\n■ 전리품에서 제외된 무기\n- 로켓 비행 호박 발사기 (이색)\n- 마녀의 빗자루 (영웅)\n- 호박 발사기    (전설)\n\n■ 등장 확률 변경\n- Kingdom Key (영웅)\n- Sonic Power Sneakers (영웅)\n- 꽥꽥 간식 (전설)\n- 마녀의 빗자루 (영웅)\n- 메가 버스터 (희귀)\n- 프레디의 악몽 (전설)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_fiendhunter_dualies_x/icon.png",
+        "name": "독을 품은 악령 사냥용 양손 석궁입니다.",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드 · 랭크",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_witchbroom/icon.png",
+        "name": "마녀의 빗자루",
+        "rarities": [
+         "Epic"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에 추가된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Exotic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_launcher_pumpkin_athena_x/icon.png",
+        "name": "로켓 비행 호박 발사기",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Epic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_witchbroom/icon.png",
+        "name": "마녀의 빗자루",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_figment_launcher_pumpkin_athena_r_ore_t03/icon.png",
+        "name": "호박 발사기   ",
+        "rarities": [
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에서 제외된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "4.2%",
+          "before": "3.3%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         }
+        ],
+        "icon": null,
+        "name": "Kingdom Key",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.49%",
+          "before": "0.82%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         },
+         {
+          "after": "4.2%",
+          "before": "3.3%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Epic"
+          ]
+         }
+        ],
+        "icon": null,
+        "name": "Sonic Power Sneakers",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.4%",
+          "before": "1.1%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_ducksnacks_vr/icon.png",
+        "name": "꽥꽥 간식",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.49%",
+          "before": "<0.1%",
+          "effect": "up",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 랭크",
+          "rarities": [
+           "Epic"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_witchbroom/icon.png",
+        "name": "마녀의 빗자루",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "4.2%",
+          "before": "3.3%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_mintpunt_r/icon.png",
+        "name": "메가 버스터",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.4%",
+          "before": "1.1%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_showmanzap_gumbogroove/icon.png",
+        "name": "프레디의 악몽",
+        "rarities": [
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "weight",
+      "title": "등장 확률 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 버프 16건, 너프 5건, 추가 15건, 제외 26건, 무기 52종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-10-15-v4240-update",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 1,
+   "published": "2026-10-15T00:00:00Z",
+   "title": "포트나이트 v42.40 업데이트 — 전리품 추가 2종, 전리품 제외 3종, 등장 확률 조정 6종",
+   "version": "42.40"
+  },
+  {
+   "description": "배틀로얄 변경 (2026년 10월 11일, v42.30 핫픽스)\n\n■ 전리품에 추가된 무기\n- Pocket Crash Pad Jr (고급)\n- 소형 버블 보호막 (고급)\n- 휴대용 벙커 (고급)\n\n■ 전리품에서 제외된 무기\n- God Mode Llama (전설)\n- Pocket Witch Broom (신화)\n- 가디언 보호막 (희귀)\n\n■ 등장 확률 변경\n- Shrub Bomb (전설)\n- 건설 가능 벙커 (일반)\n- 나 어딨숲 (전설)\n- 연기구름  (일반)\n- 오버드라이브 수류탄 (희귀)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": null,
+        "name": "Pocket Crash Pad Jr",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FShieldBubble%2FGameplay%2FShieldBubbleJr%2FIcons%2FT-Icon-BR-Gadget-SilverBlazerMini&format=png",
+        "name": "소형 버블 보호막",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "up",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Uncommon"
+          ],
+          "text": "전리품에 추가"
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FPortAShackGameplay%2FIcons%2FT-T-Icon-BR-PortAShack&format=png",
+        "name": "휴대용 벙커",
+        "rarities": [
+         "Uncommon"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에 추가된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "rarities": [
+           "Legendary"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": null,
+        "name": "God Mode Llama",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Mythic"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": null,
+        "name": "Pocket Witch Broom",
+        "rarities": [
+         "Mythic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Rare"
+          ],
+          "text": "전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_athena_shieldweapon/icon.png",
+        "name": "가디언 보호막",
+        "rarities": [
+         "Rare"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에서 제외된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "1.2%",
+          "before": "2%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "2.7%",
+          "before": "4.5%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "2.7%",
+          "before": "4.5%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": null,
+        "name": "Shrub Bomb",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.3%",
+          "before": "0.94%",
+          "effect": "up",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "7.1%",
+          "before": "5%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "15.5%",
+          "before": "11.2%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "15.5%",
+          "before": "11.2%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Common"
+          ]
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FPortAShackGameplay%2FIcons%2FT-T-Icon-BR-PortAShack&format=png",
+        "name": "건설 가능 벙커",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "0.44%",
+          "before": "0.75%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "2.4%",
+          "before": "4%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "5.3%",
+          "before": "9%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ]
+         },
+         {
+          "after": "5.3%",
+          "before": "9%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Legendary"
+          ]
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FGame%2FUI%2FFoundation%2FTextures%2FIcons%2FAthena%2FT-T-Icon-BR-SM-Athena-Bush-01&format=png",
+        "name": "나 어딨숲",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1.3%",
+          "before": "1.9%",
+          "effect": "down",
+          "label": "바닥 아이템 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "7.1%",
+          "before": "10%",
+          "effect": "down",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "15.5%",
+          "before": "21.7%",
+          "effect": "down",
+          "label": "희귀 상자 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Common"
+          ]
+         },
+         {
+          "after": "15.5%",
+          "before": "21.7%",
+          "effect": "down",
+          "label": "보급품 등장 확률",
+          "note": "배틀로얄 · 제로 빌드",
+          "rarities": [
+           "Common"
+          ]
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_smokecloud/icon.png",
+        "name": "연기구름 ",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "11.5–13.9%",
+          "before": "8–10.4%",
+          "effect": "up",
+          "label": "상자 등장 확률",
+          "note": "배틀로얄, 배틀로얄 · 랭크",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "25.3%",
+          "before": "Chests Rare 19.2%",
+          "effect": "up",
+          "label": "희귀 상자 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         },
+         {
+          "after": "25.3%",
+          "before": "19.2%",
+          "effect": "up",
+          "label": "보급품 등장 확률",
+          "rarities": [
+           "Rare"
+          ]
+         }
+        ],
+        "icon": "https://prod.fn-api.cc/v1/images?path=%2FImpulseGrenade%2FGameplay%2FStimpulseGrenade%2FIcons%2FT_Icon_BR_Gadget_StimpulseGrenade&format=png",
+        "name": "오버드라이브 수류탄",
+        "rarities": [
+         "Rare"
+        ]
+       }
+      ],
+      "kind": "weight",
+      "title": "등장 확률 변경"
+     }
+    ],
+    "notes": [
+     "Fortnite.GG 기록(모든 모드 합산): 버프 75건, 너프 22건, 추가 43건, 제외 15건, 무기 49종. 여기서는 배틀로얄(랭크·제로 빌드 포함) 관련 변경만 옮겼습니다.",
+     "모드 표시가 없는 줄은 배틀로얄 기준입니다."
+    ],
+    "source": "fortnitegg"
+   },
+   "guid": "fortnitegg-2026-10-11-v4230-hotfixes",
+   "link": "https://fortnite.gg/weapons/changes",
+   "page": 1,
+   "published": "2026-10-11T00:00:00Z",
+   "title": "포트나이트 v42.30 핫픽스 — 전리품 추가 3종, 전리품 제외 3종, 등장 확률 조정 5종",
+   "version": "42.30"
   }
  ],
  "loot": {

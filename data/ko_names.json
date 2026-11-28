@@ -1,4 +1,84 @@
 {
+  "Athena_BrickBunker": {
+    "en": "Brick-A-Bunker",
+    "ko": "건설 가능 벙커",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "Athena_Bush": {
+    "en": "Bush",
+    "ko": "나 어딨숲",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "Athena_ChillBronco": {
+    "en": "Chug Splash",
+    "ko": "처그 스플래시",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "Athena_PortaShackGrenade_A": {
+    "en": "Port-A-Bunker",
+    "ko": "휴대용 벙커",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "Athena_Stimpulse": {
+    "en": "Overdrive Grenade",
+    "ko": "오버드라이브 수류탄",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "ForbiddenFruit_Athena_SilverBlazer_Mini_UC": {
+    "en": "Shield Bubble Jr.",
+    "ko": "소형 버블 보호막",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "GID_ShockGrenade": {
+    "en": "Pocket Shockwave Grenade",
+    "ko": "휴대용 충격파 수류탄",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "GID_SilverBlazer": {
+    "en": "Pocket Shield Bubble",
+    "ko": "휴대용 버블 보호막",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "GID_SilverBlazer_Mini_UC": {
+    "en": "Pocket Shield Bubble Jr.",
+    "ko": "휴대용 소형 버블 보호막",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_AgileChug": {
+    "en": "Chug Jug",
+    "ko": "처그 저그",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_ArcadeShotgun_C": {
+    "en": "8-Bit Shotgun",
+    "ko": "8비트 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_ArcadeShotgun_UR": {
+    "en": "Enhanced 8-Bit Shotgun",
+    "ko": "강화된 8비트 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_ArcadeShotgun_X": {
+    "en": "Overclocked 8-Bit Shotgun",
+    "ko": "오버클럭 8비트 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_AutoHigh_Athena_C_Ore_T03": {
+    "en": "Assault Rifle",
+    "ko": "돌격소총  ",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_AutoHigh_Athena_UR": {
+    "en": "Enhanced Assault Rifle",
+    "ko": "향상된 돌격소총  ",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_AutoHigh_Athena_X": {
+    "en": "Balloon Popper Assault Rifle",
+    "ko": "풍선 펑 돌격소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
   "WID_Assault_Chrono_Pan_Rifle_Athena_C": {
     "en": "Flapjack Rifle",
     "ko": "플랩잭 소총",
@@ -39,6 +119,11 @@
     "ko": "번들버스 리피터 소총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Assault_Heavy_Athena_C_Ore_T03": {
+    "en": "Heavy Assault Rifle",
+    "ko": "중돌격소총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
   "WID_Assault_Heavy_Recoil_Athena_C": {
     "en": "Hammer Assault Rifle",
     "ko": "해머 돌격소총",
@@ -54,9 +139,129 @@
     "ko": "모듈식 스트라이커 돌격소총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Athena_Apple": {
+    "en": "Apple",
+    "ko": "사과",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_Cabbage": {
+    "en": "Cabbage",
+    "ko": "양배추",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_CandyCorn": {
+    "en": "Candy Corn",
+    "ko": "캔디콘",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_CandyCorn_X": {
+    "en": "Slap Candy Corn",
+    "ko": "찰싹 캔디콘",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_Coconut": {
+    "en": "Coconut",
+    "ko": "코코넛",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_FiendHunter_Dualies_C": {
+    "en": "Dual Fiend Hunters",
+    "ko": "악령 사냥용 양손 석궁",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_FiendHunter_Dualies_X": {
+    "en": "Venomous Dual Fiend Hunters",
+    "ko": "독을 품은 악령 사냥용 양손 석궁입니다.",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_Flopper_FireFlopper": {
+    "en": "Spicy Fish",
+    "ko": "매운 물고기",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_Flopper_GasFlopper": {
+    "en": "Stink Fish",
+    "ko": "악취 물고기",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_Flopper_HopFlopper": {
+    "en": "Hop Flopper",
+    "ko": "홉 플로퍼",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_Flopper_Rift": {
+    "en": "Rift Fish",
+    "ko": "균열 물고기",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_Flopper_Thermal": {
+    "en": "Thermal Fish",
+    "ko": "열감지 물고기",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_GoldenTruffle": {
+    "en": "Golden Truffle",
+    "ko": "황금 트러플",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
   "WID_Athena_GrandmaVibes": {
     "en": "Leekcapper",
     "ko": "리크캡퍼",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_HappyGhost": {
+    "en": "Harpoon Gun",
+    "ko": "작살총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_HopDrop": {
+    "en": "Hop Drop",
+    "ko": "홉 드롭",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_JellyBean": {
+    "en": "Jelly Bean",
+    "ko": "젤리빈",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_MechanicFlopper": {
+    "en": "Midas Flopper",
+    "ko": "마이다스 플로퍼",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_Pepper": {
+    "en": "Pepper",
+    "ko": "고추",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_ShieldGenerator": {
+    "en": "Shield Keg",
+    "ko": "보호막 통",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_ShieldWeapon": {
+    "en": "Guardian Shield",
+    "ko": "가디언 보호막",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Athena_WitchBroom": {
+    "en": "Witch Broom",
+    "ko": "마녀의 빗자루",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Consumable_MeatOnStick_Athena": {
+    "en": "Meat on a Stick",
+    "ko": "꼬치구이",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Consumable_ShreddingJune_Athena": {
+    "en": "Nami's Tangerine",
+    "ko": "나미의 귤",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_CrimsonMist_TacSG_C": {
+    "en": "Sweeper Shotgun",
+    "ko": "청소 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
   "WID_Delilah_Slingshot_HarmlessThrift_Athena_UR": {
@@ -69,6 +274,51 @@
     "ko": "우솝의 새총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_DuckSnacks_VR": {
+    "en": "Quack Snacks",
+    "ko": "꽥꽥 간식",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Figment_Launcher_Pumpkin_Athena_R_Ore_T03": {
+    "en": "Pumpkin Launcher",
+    "ko": "호박 발사기   ",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Figment_Paprika_Bandage": {
+    "en": "Bandage",
+    "ko": "붕대",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Figment_Paprika_MedBox": {
+    "en": "Med Kit",
+    "ko": "구급상자",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Figment_Paprika_ShieldPot": {
+    "en": "Shield Potion",
+    "ko": "보호막 물약",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Figment_Paprika_ShieldSmall": {
+    "en": "Small Shield Potion",
+    "ko": "소형 보호막 물약",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Figment_Pistol_Flintlock_Athena_C": {
+    "en": "Flint-Knock Pistol",
+    "ko": "화승 권총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Figment_Pistol_Scavenger_Athena_R": {
+    "en": "Tactical Submachine Gun",
+    "ko": "전술 기관단총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Figment_Shotgun_Standard_Athena_C": {
+    "en": "Pump Shotgun",
+    "ko": "펌프 액션 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
   "WID_FlameCeleb_Consumable": {
     "en": "Golden Firework",
     "ko": "황금 폭죽",
@@ -79,9 +329,49 @@
     "ko": "조로의 삼도류",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_HeatSnake_Drift_VR": {
+    "en": "Rebecca's Guns",
+    "ko": "레베카의 총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_HeatSnake_Drift_X": {
+    "en": "Frantic Rebecca's Guns",
+    "ko": "광란 레베카의 총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Launcher_Pumpkin_Athena_X": {
+    "en": "Easy Ride Pumpkin Launcher",
+    "ko": "로켓 비행 호박 발사기",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_MintPunt_R": {
+    "en": "Mega Buster",
+    "ko": "메가 버스터",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Pistol_CorePistol_Athena_C": {
+    "en": "Sidearm Pistol",
+    "ko": "휴대용 권총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
   "WID_Pistol_Flintlock_Athena_X": {
     "en": "Super Flint-Knock Pistol",
     "ko": "슈퍼 화승 권총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Pistol_Golden_Athena_UR": {
+    "en": "Midas' Masterpiece",
+    "ko": "마이다스의 명작",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Pistol_Machine_Athena_C": {
+    "en": "Machine SMG",
+    "ko": "기관권총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Pistol_Muster_Athena_C": {
+    "en": "Tactical Pistol",
+    "ko": "전술용 권총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
   "WID_Pistol_Scavenger_Athena_UR_Ore_T03": {
@@ -97,6 +387,21 @@
   "WID_PurpleDrool_Athena_R": {
     "en": "Explosive Cannon Ball",
     "ko": "폭발성 대포알",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_RelicExtractor": {
+    "en": "Portable Extractor",
+    "ko": "휴대용 회수기",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_SMG_BoneRattler_Athena_VR": {
+    "en": "Bonerattler SMG",
+    "ko": "본래틀러 기관단총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_SMG_BoneRattler_Athena_X": {
+    "en": "Marker Bonerattler SMG",
+    "ko": "표식 본래틀러 기관단총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
   "WID_Shotgun_Auto_FeralCorgiPap_Athena_R": {
@@ -139,6 +444,16 @@
     "ko": "자동 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Shotgun_Pump_FirePetal_Athena_C": {
+    "en": "Sentinel Pump Shotgun",
+    "ko": "센티널 펌프 액션 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Standard_Athena_X": {
+    "en": "Overpowered Pump Shotgun",
+    "ko": "초강력 펌프 액션 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
   "WID_Shotgun_Swing_Athena_C": {
     "en": "Lever Action Shotgun",
     "ko": "레버 액션 산탄총",
@@ -164,9 +479,39 @@
     "ko": "레버 액션 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_ShowmanZap_GumboGroove": {
+    "en": "Freddy's Nightmare",
+    "ko": "프레디의 악몽",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_SlurpJuiceSTW": {
+    "en": "Slurp Juice",
+    "ko": "홀짝 주스",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_SmokeCloud": {
+    "en": "Smoke Cloud",
+    "ko": "연기구름 ",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_VampireStake_Shotgun_R": {
+    "en": "Wood Stake Shotgun",
+    "ko": "나무 말뚝 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_VampireStake_Shotgun_UR": {
+    "en": "High Stakes' Shotgun",
+    "ko": "하이 스테이크 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
   "WID_WharfShaft_Launcher_Athena_X": {
     "en": "A$AP Rocky's Shock Rocket",
     "ko": "에이셉 라키의 충격 로켓",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_ZiplineDeployer_VR": {
+    "en": "Skyline Deployer",
+    "ko": "집라인 배치기",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   }
 }

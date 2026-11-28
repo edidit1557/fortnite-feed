@@ -601,15 +601,27 @@ def fetch_seasons(api: FnApi) -> list[dict[str, Any]]:
     return sorted(seasons, key=lambda s: s["start"])
 
 
+def version_season(version: Any) -> int | None:
+    """FN Api numbers seasons like game versions: v43.10 → season 43."""
+    try:
+        return int(str(version).split(".", 1)[0])
+    except (TypeError, ValueError):
+        return None
+
+
 def refresh_seasons_if_needed(api: FnApi, seasons: list[dict[str, Any]], items: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Fetch the season list again when an item is newer than the end of every known season.
+    """Fetch the season list again when an item is newer than every known season.
 
     The list is cached per build, so right after a new season's build FN Api may not have
     listed that season yet; without this, its items would keep the previous key art until
     the next build. (Items in a gap between two past seasons do not trigger a refetch.)"""
     if seasons:
         last_end = max(parse_time(s["end"]) for s in seasons)
-        if all(parse_time(i["published"]) < last_end for i in items):
+        known = {s.get("season") for s in seasons}
+        newest = max((s.get("season") or 0 for s in seasons), default=0)
+        if all(parse_time(i["published"]) < last_end
+               and (version_season(i.get("version")) in known or (version_season(i.get("version")) or 0) <= newest)
+               for i in items):
             return seasons
     fresh = fetch_seasons(api)
     if fresh and fresh != seasons:
@@ -618,10 +630,18 @@ def refresh_seasons_if_needed(api: FnApi, seasons: list[dict[str, Any]], items: 
     return seasons
 
 
-def season_image(published: str, seasons: list[dict[str, Any]]) -> str | None:
-    """Key art of the season the item was published in (latest season if none matches)."""
+def season_image(published: str, seasons: list[dict[str, Any]], version: Any = None) -> str | None:
+    """Key art of the item's season: by game version (v43.x → season 43) when known,
+    otherwise the season it was published in (latest started season if none matches).
+
+    The version wins because history entries only carry a date: the v43.00 update is dated
+    Nov 1 00:00 UTC while season 43 starts at 15:30 that day."""
     if not seasons:
         return None
+    number = version_season(version)
+    for season in seasons:
+        if number is not None and season.get("season") == number:
+            return season["image"]
     moment = parse_time(published)
     for season in seasons:
         if parse_time(season["start"]) <= moment < parse_time(season["end"]):
@@ -671,7 +691,7 @@ def make_feed(items: list[dict[str, str]], seasons: list[dict[str, Any]] | None 
         ET.SubElement(node, "category").text = "배틀로얄 게임플레이"
         # Steam (Millennium External Data Sources) uses an image enclosure as the news
         # card picture, shown at 16:9; without one it falls back to the game's banner.
-        image = season_image(item["published"], seasons or [])
+        image = season_image(item["published"], seasons or [], item.get("version"))
         if image:
             ET.SubElement(node, "enclosure", {"url": image, "type": image_type(image), "length": "0"})
     return ET.tostring(rss, encoding="utf-8", xml_declaration=True)
