@@ -6,10 +6,16 @@
   <title>포트나이트 게임플레이 업데이트 RSS</title>
   <link rel="alternate" type="application/rss+xml" title="포트나이트 배틀로얄 게임플레이 업데이트" href="feed.xml">
   <style>
+    :root{color-scheme:dark}
     body{font:16px/1.7 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;max-width:760px;margin:48px auto;padding:0 20px;background:#101318;color:#f2f4f8;word-break:keep-all}
-    a{color:#78b7ff}code{background:#242a34;padding:3px 6px;border-radius:5px;overflow-wrap:anywhere}
+    a{color:#78b7ff}
     .pill{display:inline-block;padding:3px 9px;border-radius:999px;background:#24452f;color:#a9efbd;font-size:13px}
-    small{color:#a8b0bd}
+    small,.date{color:#a8b0bd}
+    h2{margin-top:40px;font-size:20px}
+    article{border:1px solid #2a313c;border-radius:10px;padding:16px 18px;margin:16px 0;background:#151a21;scroll-margin-top:16px}
+    article:target,article.current{border-color:#78b7ff;box-shadow:0 0 0 2px #78b7ff55}
+    article h3{margin:0 0 4px;font-size:17px;line-height:1.5}
+    .body{white-space:pre-line;overflow-wrap:anywhere;margin-top:10px;color:#dfe3ea}
   </style>
 </head>
 <body>
@@ -19,5 +25,53 @@
   <p><strong>RSS 피드:</strong> <a href="feed.xml">feed.xml 열기</a></p>
   <p><strong>데이터 출처:</strong> <a href="https://fn-api.cc/docs">FN Api</a>가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 6시간마다 비교합니다. 무기 이름은 게임에 들어 있는 공식 한국어 번역을 씁니다. 자동 추적 이전 기록은 <a href="https://fortnite.gg/weapons/changes">Fortnite.GG 무기 변경 기록</a>에서 옮겨 왔습니다.</p>
   <p><small>Epic Games와 관련이 없는 비공식 커뮤니티 프로젝트이며, 공식 패치 노트가 아닙니다.</small></p>
+
+  <h2>최근 항목</h2>
+  <div id="items"><p class="date">불러오는 중…</p></div>
+
+  <script>
+    (async () => {
+      const list = document.getElementById("items");
+      try {
+        const response = await fetch("feed.xml", { cache: "no-cache" });
+        const xml = new DOMParser().parseFromString(await response.text(), "application/xml");
+        const items = Array.from(xml.querySelectorAll("channel > item"));
+        list.textContent = "";
+        if (!items.length) {
+          list.innerHTML = '<p class="date">아직 항목이 없습니다.</p>';
+          return;
+        }
+        for (const item of items) {
+          const text = (name) => item.querySelector(name)?.textContent?.trim() || "";
+          const article = document.createElement("article");
+          article.id = text("guid");
+          const title = document.createElement("h3");
+          title.textContent = text("title");
+          const date = document.createElement("div");
+          date.className = "date";
+          const published = new Date(text("pubDate"));
+          date.textContent = isNaN(published) ? "" : published.toLocaleDateString("ko-KR", { year: "numeric", month: "long", day: "numeric" });
+          const body = document.createElement("div");
+          body.className = "body";
+          body.textContent = text("description");
+          article.append(title, date, body);
+          list.append(article);
+        }
+        // Items are added after load, so the browser's own jump to #<guid> has already passed.
+        const showLinked = () => {
+          document.querySelectorAll("article.current").forEach((a) => a.classList.remove("current"));
+          const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (target) {
+            target.classList.add("current");
+            target.scrollIntoView({ block: "start" });
+          }
+        };
+        showLinked();
+        window.addEventListener("hashchange", showLinked);
+      } catch (error) {
+        list.innerHTML = '<p class="date">항목을 불러오지 못했습니다. <a href="feed.xml">feed.xml</a>을 직접 열어 보세요.</p>';
+      }
+    })();
+  </script>
 </body>
 </html>

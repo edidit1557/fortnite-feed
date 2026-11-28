@@ -225,6 +225,16 @@ class KoreanTextTests(unittest.TestCase):
         self.assertEqual(root.findtext("./channel/item/title"), "제목")
         self.assertTrue(root.findtext("./channel/item/guid").startswith("fnkr-"))
 
+    def test_every_item_gets_a_distinct_link(self):
+        # Millennium's External Data Sources drops items whose <link> repeats.
+        items = [
+            {"guid": "a", "title": "A", "link": "https://same", "published": "2026-11-22T00:00:00Z", "description": ""},
+            {"guid": "b", "title": "B", "link": "https://same", "published": "2026-11-17T00:00:00Z", "description": ""},
+        ]
+        links = [n.text for n in ET.fromstring(bf.make_feed(items)).iter("link")][1:]
+        self.assertEqual(len(set(links)), 2)
+        self.assertTrue(links[0].endswith("#a"))
+
     def test_backfill_replaces_same_guid(self):
         merged = bf.merge_backfill(
             [{"guid": "g1", "title": "old"}, {"guid": "x", "title": "keep"}],

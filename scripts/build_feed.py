@@ -485,13 +485,15 @@ def build_item_text(
 # RSS
 # --------------------------------------------------------------------------- #
 def make_item(title: str, description: str, published: str, key: str) -> dict[str, str]:
-    return {
-        "guid": "fnkr-" + hashlib.sha256(key.encode("utf-8")).hexdigest()[:20],
-        "title": title,
-        "link": SITE_URL or API_DOCS,
-        "published": published,
-        "description": description,
-    }
+    guid = "fnkr-" + hashlib.sha256(key.encode("utf-8")).hexdigest()[:20]
+    return {"guid": guid, "title": title, "link": item_link(guid), "published": published, "description": description}
+
+
+def item_link(guid: str) -> str:
+    """A distinct link per item: feed readers such as Millennium's External Data Sources
+    drop items whose <link> repeats, so a shared link would show only one item.
+    The anchor opens that item on the site's index page."""
+    return f"{SITE_URL or API_DOCS}#{guid}"
 
 
 def make_feed(items: list[dict[str, str]]) -> bytes:
@@ -511,7 +513,7 @@ def make_feed(items: list[dict[str, str]]) -> bytes:
     for item in ordered:
         node = ET.SubElement(channel, "item")
         ET.SubElement(node, "title").text = item["title"]
-        ET.SubElement(node, "link").text = item["link"]
+        ET.SubElement(node, "link").text = item_link(item["guid"])
         ET.SubElement(node, "guid", {"isPermaLink": "false"}).text = item["guid"]
         ET.SubElement(node, "pubDate").text = format_datetime(parse_time(item["published"]))
         ET.SubElement(node, "description").text = item["description"]
