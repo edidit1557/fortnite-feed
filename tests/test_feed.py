@@ -389,7 +389,13 @@ class KoreanTextTests(unittest.TestCase):
         node = {i.findtext("guid"): i for i in root.iter("item")}["fortnite-news-teto"]
         self.assertEqual(node.findtext("link"), "https://www.fortnite.com/news/teto?lang=ko")
         self.assertEqual(node.find("enclosure").get("url"), "https://cms/1920/teto", "article image, not key art")
-        self.assertEqual([c.text for c in node.findall("category")], ["배틀로얄 게임플레이", "뉴스"], "no card-type: plain news")
+        self.assertEqual([c.text for c in node.findall("category")], ["배틀로얄 게임플레이", "뉴스", "steam-featured"],
+                         "plain news card; the newest news is featured")
+        older = dict(fn.site_news_items(news)[0], guid="fortnite-news-older", published="2026-11-01T00:00:00Z")
+        update = {"guid": "u-update", "title": "u", "published": "2026-11-20T00:00:00Z", "description": "", "kind": "update"}
+        root = ET.fromstring(bf.make_feed(fn.site_news_items(news) + [older, update]))
+        featured = [i.findtext("guid") for i in root.iter("item") if "steam-featured" in [c.text for c in i.findall("category")]]
+        self.assertEqual(featured, ["fortnite-news-teto"], "only the newest news, never an update")
         self.assertEqual(node.findtext("description"), "첫 줄 이어짐\n링크 여기\n제목\n- 항목")
 
         with tempfile.TemporaryDirectory() as tmp:

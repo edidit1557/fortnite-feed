@@ -721,6 +721,8 @@ def make_feed(items: list[dict[str, str]], seasons: list[dict[str, Any]] | None 
     ET.SubElement(channel, "language").text = "ko-kr"
     ET.SubElement(channel, "generator").text = "Fortnite Gameplay Feed (GitHub Actions)"
     ordered = sorted(items, key=lambda item: item["published"], reverse=True)[:MAX_ITEMS]
+    # The newest news article is the game's featured ("특집") entry in Steam's library.
+    featured = next((item["guid"] for item in ordered if item_kind(item) == "news"), None)
     if ordered:
         ET.SubElement(channel, "lastBuildDate").text = format_datetime(parse_time(ordered[0]["published"]))
     for item in ordered:
@@ -737,6 +739,8 @@ def make_feed(items: list[dict[str, str]], seasons: list[dict[str, Any]] | None 
         card = card_type(item)
         if card:  # Steam event type of the card itself (plugin default: news, 28)
             ET.SubElement(node, "category").text = f"steam-card-type:{card}"
+        if item["guid"] == featured:
+            ET.SubElement(node, "category").text = "steam-featured"
         # Steam (Millennium External Data Sources) uses an image enclosure as the news
         # card picture, shown at 16:9; without one it falls back to the game's banner.
         image = item.get("image") or season_image(item["published"], seasons or [], item.get("version"))
