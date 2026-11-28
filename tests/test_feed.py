@@ -330,6 +330,7 @@ class CardRowTests(unittest.TestCase):
                       "changes": [{"text": "전리품에서 제외", "rarities": all5, "effect": "down"}]})
         self.assertNotIn("tier sm", html)
         self.assertIn('<span class="label down">전리품에서 제외</span>', html)
+        self.assertNotIn("감소", html, "no up/down tag next to loot rows")
         partial = _card({"name": "총", "icon": None, "rarities": ["Rare", "Epic"],
                          "changes": [{"text": "랭크에서 제외", "rarities": ["Epic"]}, {"text": "추가", "rarities": ["Rare"]}]})
         self.assertEqual(partial.count("tier sm"), 2, "rows naming only some tiers keep their chips")

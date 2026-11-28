@@ -15,7 +15,9 @@ RARITY_KO = {"Common": "일반", "Uncommon": "고급", "Rare": "희귀", "Epic":
              "Legendary": "전설", "Mythic": "신화", "Exotic": "이색"}
 RARITY_ORDER = list(RARITY_KO)
 KIND_LABELS = {"loot": "전리품", "weight": "드롭 확률", "stats": "스탯", "other": "기타"}
-EFFECT_LABELS = {"buff": "버프", "nerf": "너프", "up": "증가", "down": "감소"}
+# Only balance changes get a tag: whether a value moving up or down helps is not obvious
+# from the numbers. Up/down (loot added, odds raised) still colour the text and values.
+EFFECT_LABELS = {"buff": "버프", "nerf": "너프"}
 SOURCE_LABELS = {
     "auto": "게임 데이터 자동 감지",
     "fortnitegg": "Fortnite.GG 기록 (자동 추적 이전)",
