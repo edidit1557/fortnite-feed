@@ -157,6 +157,28 @@ def _percent_change(before: Any, after: Any) -> str:
     return f"{(new - old) / abs(old) * 100:+.0f}%".replace("-", "−")
 
 
+def _merge_text_rows(changes: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Join text rows that say the same thing for different tiers.
+
+    Sources split e.g. "added Uncommon/Rare/Legendary to BR + Blitz" and "added Epic to
+    BR + Reload + Blitz"; once only Battle Royale is kept both read "전리품에 추가"."""
+    merged: list[dict[str, Any]] = []
+    index: dict[tuple, dict[str, Any]] = {}
+    for change in changes:
+        if change.get("label") and change.get("before") is not None:
+            merged.append(change)
+            continue
+        key = (change.get("text") or change.get("label"), change.get("note"), change.get("effect"))
+        if key in index:
+            row = index[key]
+            row["rarities"] = _sorted_rarities(sorted(set(row.get("rarities") or []) | set(change.get("rarities") or [])))
+            continue
+        row = dict(change)
+        index[key] = row
+        merged.append(row)
+    return merged
+
+
 def _card(card: dict[str, Any]) -> str:
     rarities = _sorted_rarities(card.get("rarities") or [])
     top = rarities[-1] if rarities else None
@@ -164,7 +186,7 @@ def _card(card: dict[str, Any]) -> str:
             if card.get("icon") else "<span>?</span>")
     tiers = "".join(f'<span class="tier" style="--tier:{_tier_var(r)}">{e(RARITY_KO.get(r, r))}</span>' for r in rarities)
     changes = []
-    for change in card.get("changes") or []:
+    for change in _merge_text_rows(card.get("changes") or []):
         effect = change.get("effect")
         tag = f'<span class="tag {e(effect)}">{e(EFFECT_LABELS[effect])}</span>' if effect in EFFECT_LABELS else ""
         row_tiers = "".join(

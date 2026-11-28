@@ -381,6 +381,18 @@ class CardRowTests(unittest.TestCase):
                          "changes": [{"text": "랭크에서 제외", "rarities": ["Epic"]}, {"text": "추가", "rarities": ["Rare"]}]})
         self.assertEqual(partial.count("tier sm"), 2, "rows naming only some tiers keep their chips")
 
+    def test_split_text_rows_are_merged(self):
+        from scripts.site import _card
+        html = _card({"name": "도금 드라군 산탄총", "icon": None, "rarities": ["Uncommon", "Rare", "Epic", "Legendary"],
+                      "changes": [{"text": "전리품에 추가", "rarities": ["Uncommon", "Rare", "Legendary"], "effect": "up"},
+                                  {"text": "전리품에 추가", "rarities": ["Epic"], "effect": "up"}]})
+        self.assertEqual(html.count("전리품에 추가"), 1)
+        self.assertNotIn("tier sm", html, "merged row covers the card's tiers")
+        kept = _card({"name": "총", "icon": None, "rarities": ["Rare", "Epic"],
+                      "changes": [{"text": "전리품에 추가", "rarities": ["Rare"], "effect": "up"},
+                                  {"text": "전리품에 추가", "rarities": ["Epic"], "effect": "up", "note": "배틀로얄 · 랭크"}]})
+        self.assertEqual(kept.count("전리품에 추가"), 2, "different modes stay separate")
+
     def test_backfill_has_every_listed_rarity(self):
         backfill = json.loads((Path(__file__).resolve().parents[1] / "data" / "backfill.json").read_text(encoding="utf-8"))
         page4 = next(e for e in backfill if e["page"] == 4)
