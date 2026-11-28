@@ -577,9 +577,11 @@ def make_item(title: str, description: str, published: str, key: str,
 
 KIND_KO = {"update": "업데이트", "hotfix": "핫픽스"}
 
-# Steam EProtoClanEventType values for entry cards (see card_type).
-STEAM_SEASON_UPDATE = 33  # "시즌 업데이트"
-STEAM_SMALL_UPDATE = 12   # "소규모 업데이트 및 패치 노트"
+# Steam EProtoClanEventType values for entry cards (see card_type); labels are Steam's own
+# Korean strings (PartnerEvent_<n> in steamui/localization/shared_koreana-json.js).
+STEAM_SEASON_UPDATE = 33   # "시즌 업데이트"
+STEAM_REGULAR_UPDATE = 13  # "일반 업데이트"
+STEAM_SMALL_UPDATE = 12    # "소규모 업데이트 및 패치 노트"
 
 
 def is_major_version(version: Any) -> bool:
@@ -588,12 +590,12 @@ def is_major_version(version: Any) -> bool:
     return len(parts) >= 2 and parts[0].isdigit() and parts[1].strip("0") == ""
 
 
-def card_type(item: dict[str, Any]) -> int | None:
+def card_type(item: dict[str, Any]) -> int:
     """Card type: every hotfix is a small update; a major-version (vXX.00) update is a season
-    update. Minor-version updates keep the plugin's default card (news)."""
+    update; any other update is a regular update."""
     if item_kind(item) == "hotfix":
         return STEAM_SMALL_UPDATE
-    return STEAM_SEASON_UPDATE if is_major_version(item.get("version")) else None
+    return STEAM_SEASON_UPDATE if is_major_version(item.get("version")) else STEAM_REGULAR_UPDATE
 
 
 def item_kind(item: dict[str, Any]) -> str:
