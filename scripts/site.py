@@ -310,14 +310,14 @@ def _rail_card(item: dict[str, Any]) -> str:
             f'{f"<span class=strip>{strip}</span>" if strip else ""}</a>')
 
 
-def render_home(items: list[dict[str, Any]], feed_url: str = "feed.xml") -> str:
+def render_home(items: list[dict[str, Any]]) -> str:
     """Front page: the newest item in full, older items in a horizontal rail."""
     paged = sorted((i for i in items if i.get("version") and i.get("page")),
                    key=lambda i: (i["published"], i["guid"]), reverse=True)
     parts = [
         "<h1>포트나이트 배틀로얄 게임플레이 업데이트</h1>",
         '<p class="intro">배틀로얄 시즌 전리품에 무기가 추가되거나 제외될 때, 드롭 가중치나 무기 스탯이 바뀔 때 알려 주는 '
-        f'비공식 한국어 피드입니다. 스킨, 아이템 상점 같은 외형 변경은 다루지 않습니다. <a href="{e(feed_url)}">RSS 피드(feed.xml)</a></p>',
+        '비공식 한국어 피드입니다. 스킨, 아이템 상점 같은 외형 변경은 다루지 않습니다.</p>',
     ]
     if not paged:
         parts.append('<p class="date">아직 업데이트가 없습니다.</p>')

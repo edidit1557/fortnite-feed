@@ -351,6 +351,7 @@ class SiteTests(unittest.TestCase):
             self.assertIn('href="updates/v43.10/1/"', rail)
             self.assertNotIn('href="updates/v43.10/2/"', rail, "the newest item is not repeated in the rail")
             self.assertIn('href="assets/site.css"', home)
+            self.assertNotIn('<a href="feed.xml"', home, "no visible feed link on the front page")
             stamp = (root / "updates" / "v43.10" / "2" / "index.html").stat().st_mtime_ns
             write_site(root, items)
             self.assertEqual((root / "updates" / "v43.10" / "2" / "index.html").stat().st_mtime_ns, stamp, "unchanged pages are not rewritten")
