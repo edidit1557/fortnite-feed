@@ -17024,7 +17024,7 @@
    }
   }
  },
- "hotfix_ops": 442,
+ "hotfix_ops": 469,
  "items": [
   {
    "description": "배틀로얄 전리품 변경 (2026년 11월 22일)\n\n■ 전리품에서 제외된 무기\n- 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\n■ 전리품에 추가된 무기\n- 프렌지 자동 산탄총 (일반·고급·희귀·영웅·전설)\n\n출처: Fortnite.GG 무기 변경 기록(독립 커뮤니티 트래커) https://fortnite.gg/weapons/changes\n이 피드가 자동 추적을 시작하기 전의 기록을 옮겨 온 항목입니다. Fortnite.GG는 Epic Games와 관련이 없습니다.",
@@ -22725,6 +22725,17 @@
    "image": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmrxvvs8a0du107n7acf1pbaw",
    "published": "2026-07-27T02:59:53Z",
    "title": "Lil Tecca가 포트나이트 페스티벌 시즌 15 아이콘으로 무대에 오릅니다"
+  },
+  "/news/out-of-time-chapter-finale-event-or-december-5": {
+   "excerpt": [
+    "시간 종료. 메가 상자가 곧 열리려 하는데... 캡틴 X는 대체 누구일까요?",
+    "12월 6일 일요일 오전 4시 (한국 시간)에 열리는 단 한 번의 음악 공연, 시간 종료 이벤트에서 가면 뒤에 숨겨진 정체를 확인하세요. 챕터 7의 끝, 그리고 새로운 시작...",
+    "마지막 여운까지, 완벽하게.",
+    "참석하고 순금 선장 의상 받기"
+   ],
+   "image": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmwwo5ay26mpk06ojvfjzd5lh",
+   "published": "2026-11-28T03:00:00Z",
+   "title": "시간 종료 챕터 피날레 이벤트 | 12월 6일 (한국 시간)"
   },
   "/news/publish-islands-with-llm-conversations-starting-july-30": {
    "excerpt": [
