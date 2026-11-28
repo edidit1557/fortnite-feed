@@ -1,15 +1,6 @@
 {
-  "_comment": "loot_tables: the current season's Battle Royale loot-package DataTables (game paths as used by Epic's hotfixes). Update when a new season changes the loot plugin; the workflow prints a warning when hotfixes start editing a loot table that is not listed here.",
-  "loot_tables": [
-    {
-      "path": "/DelilahLoot/DataTables/DelilahLootPackageData_Client",
-      "label": "Current season Battle Royale loot (DelilahLoot plugin, v43.x)"
-    }
-  ],
-  "hotfix_file": "DefaultGame.ini",
-  "ignored_hotfix_tables": [
-    "/Game/Items/Datatables/AthenaLootPackages_Client",
-    "/ZeroBuildLoot/DataTables/NoBuildBR/LootPackagesData_ZeroBuild",
-    "/Game/Athena/Playlists/NoBuildBR/OverrideLootPackagesData_NoBuildBR"
-  ]
+  "_comment": "Loot tables are detected automatically for each game build from the GameFeature plugins that apply to the playlist below. To pin tables manually instead, list them in loot_tables, e.g. [{\"plugin\": \"DelilahLoot\", \"path\": \"/DelilahLoot/DataTables/DelilahLootPackageData_Client\"}].",
+  "playlist": "Playlist_DefaultSolo",
+  "loot_tables": [],
+  "hotfix_file": "DefaultGame.ini"
 }

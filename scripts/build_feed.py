@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
 """Generate a Korean Fortnite Battle Royale gameplay RSS feed.
 
-Each run computes the *live* state of the current season's Battle Royale loot
-and weapon stats, compares it with the previous run, and writes an RSS item
-when something changed:
+Each run computes the *live* state of Battle Royale loot and weapon stats,
+compares it with the previous run, and writes an RSS item when something changed:
 
-* season loot   = the season's loot-package DataTable from the game files
-                  (``data/config.json`` → ``loot_tables``) with Epic's live
-                  cloudstorage hotfixes applied (vaulting = weight set to 0),
+* loot sources  = the loot-package DataTables the main BR playlist uses, found
+                  automatically per game build from the GameFeature plugins'
+                  version ranges and playlist tag queries (scripts/loot_source.py),
+* season loot   = those tables with Epic's live cloudstorage hotfixes applied
+                  (vaulting = weight set to 0),
 * weapon stats  = each tracked weapon's balance row with hotfixes applied.
+
+Shipped table rows only change with a new game build, so they are cached per
+build in data/state.json; a normal run only downloads the hotfix file.
 
 Game files and hotfix files are read through FN Api (https://fn-api.cc), an
 independent mirror that is not affiliated with Epic Games. Weapon names are
@@ -33,6 +37,7 @@ import xml.etree.ElementTree as ET
 from scripts.fnapi import API_DOCS, FnApi, FnApiError
 from scripts.hotfix import apply_datatable_hotfixes, datatable_rows, item_definition, parse_hotfixes, table_ops
 from scripts.ko_names import KoNameResolver
+from scripts.loot_source import detect_loot_tables
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_ROOT = Path(os.getenv("FEED_OUTPUT_ROOT", REPO_ROOT))
@@ -44,7 +49,7 @@ FEED_PATH = OUTPUT_ROOT / "feed.xml"
 LOCRES_CACHE = Path(os.getenv("LOCRES_CACHE", REPO_ROOT / ".cache" / "locres"))
 SITE_URL = os.getenv("SITE_URL", "").strip()
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 MAX_ITEMS = 50
 MAX_LINES = 20
 
@@ -116,10 +121,12 @@ def load_json(path: Path, default: Any) -> Any:
 
 
 def load_config() -> dict[str, Any]:
-    config = load_json(CONFIG_PATH, None)
-    if not isinstance(config, dict) or not config.get("loot_tables"):
-        raise RuntimeError(f"{CONFIG_PATH} must define at least one entry in loot_tables")
+    config = load_json(CONFIG_PATH, {})
+    if not isinstance(config, dict):
+        raise RuntimeError(f"{CONFIG_PATH} must be a JSON object")
+    config.setdefault("playlist", "Playlist_DefaultSolo")
     config.setdefault("hotfix_file", "DefaultGame.ini")
+    config["loot_tables"] = [t for t in config.get("loot_tables") or [] if isinstance(t, dict) and t.get("path")]
     return config
 
 
@@ -129,13 +136,15 @@ def load_state() -> dict[str, Any]:
         raise RuntimeError(f"{STATE_PATH} is not a JSON object")
     items = state.get("items") if isinstance(state.get("items"), list) else []
     if state.get("schema_version") != SCHEMA_VERSION:
-        # Older schemas tracked FN Api's loot-pool endpoint, which never contained the
-        # season's weapons; their auto-generated entries are dropped and a new baseline starts.
+        # A different snapshot format: keep the published items, start a new baseline.
+        # (Schema 2 tracked FN Api's loot-pool endpoint, which never held the season's
+        # weapons, so its auto-generated "fnapi-" entries are dropped.)
         items = [i for i in items if not str(i.get("guid", "")).startswith("fnapi-")]
         state = {"schema_version": SCHEMA_VERSION}
     state["items"] = items
-    for key in ("loot", "stats", "weapons"):
+    for key in ("loot", "stats", "weapons", "cache"):
         state.setdefault(key, {})
+    state.setdefault("loot_source", [])
     return state
 
 
@@ -178,25 +187,43 @@ def fetch_hotfixes(api: FnApi, filename: str, previous_count: int | None):
     return ops
 
 
-def season_loot(api: FnApi, ops, tables: list[dict[str, str]]) -> dict[str, float]:
-    """{item id: summed live weight} for every item with weight > 0 in the season loot tables."""
+def _weight(row: dict[str, Any]) -> float:
+    try:
+        return float(row.get("Weight") or 0)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def loot_sources(api: FnApi, config: dict[str, Any], version: str) -> list[dict[str, str]]:
+    """Loot tables of the main BR playlist: config override, else automatic detection."""
+    if config["loot_tables"]:
+        return [{"plugin": t.get("plugin") or "config", "path": t["path"]} for t in config["loot_tables"]]
+    tables = detect_loot_tables(api, config["playlist"], version)
+    if not tables:
+        raise RuntimeError(
+            f"No GameFeature plugin applies loot tables to {config['playlist']} on v{version}. "
+            f"Set loot_tables in {CONFIG_PATH.name} manually until detection is fixed."
+        )
+    return tables
+
+
+def fetch_loot_rows(api: FnApi, path: str) -> dict[str, list[Any]]:
+    """Shipped loot rows in compact form: {row name: [item id, weight]}."""
+    try:
+        rows = datatable_rows(api.json("assets/json", path=path))
+    except FnApiError as exc:
+        raise RuntimeError(f"Loot table {path} could not be read: {exc}") from exc
+    return {name: [item_definition(row), _weight(row)] for name, row in rows.items() if isinstance(row, dict)}
+
+
+def live_loot(shipped: dict[str, dict[str, list[Any]]], ops) -> dict[str, float]:
+    """{item id: summed live weight} for every WID item with weight > 0 after hotfixes."""
     weights: dict[str, float] = {}
-    for table in tables:
-        path = table["path"]
-        try:
-            rows = datatable_rows(api.json("assets/json", path=path))
-        except FnApiError as exc:
-            raise RuntimeError(
-                f"Loot table {path} could not be read ({exc}). If a new season started, "
-                f"update loot_tables in {CONFIG_PATH.name}."
-            ) from exc
+    for path, compact in shipped.items():
+        rows = {name: {"ItemDefinition": item, "Weight": weight} for name, (item, weight) in compact.items()}
         patched, _ = apply_datatable_hotfixes(rows, table_ops(ops, path))
         for row in patched.values():
-            item = item_definition(row)
-            try:
-                weight = float(row.get("Weight") or 0)
-            except (TypeError, ValueError):
-                weight = 0.0
+            item, weight = item_definition(row), _weight(row)
             if item.startswith("WID_") and weight > 0:
                 weights[item] = round(weights.get(item, 0.0) + weight, 6)
     return weights
@@ -249,19 +276,42 @@ def weapon_infos(api: FnApi, item_ids: set[str], cached: dict[str, dict[str, Any
     return infos
 
 
-def weapon_stats(api: FnApi, ops, infos: dict[str, dict[str, Any]]) -> dict[str, dict[str, float]]:
-    """Live (hotfixed) balance values for each tracked weapon."""
+def _numeric_fields(row: dict[str, Any]) -> dict[str, float]:
+    return {
+        field: value
+        for field, value in row.items()
+        if isinstance(value, (int, float)) and not isinstance(value, bool)
+    }
+
+
+def weapon_stats(
+    api: FnApi, ops, infos: dict[str, dict[str, Any]], cache: dict[str, dict[str, dict[str, float]]]
+) -> dict[str, dict[str, float]]:
+    """Live (hotfixed) balance values for each tracked weapon.
+
+    ``cache`` holds the shipped numeric fields of the needed rows ({table: {row: fields}})
+    for the current build; a stat table is only downloaded when a needed row is missing.
+    """
     by_table: dict[str, list[str]] = {}
     for item_id, info in infos.items():
         if info.get("weapon") and info.get("stat_table") and info.get("stat_row"):
             by_table.setdefault(info["stat_table"], []).append(item_id)
     snapshot: dict[str, dict[str, float]] = {}
     for table, item_ids in sorted(by_table.items()):
-        try:
-            rows = datatable_rows(api.json("assets/json", path=table))
-        except Exception as exc:
-            log.warning("Could not read stat table %s: %s", table, exc)
-            continue
+        needed = {infos[i]["stat_row"] for i in item_ids}
+        cached = cache.setdefault(table, {})
+        if not needed <= set(cached):
+            try:
+                rows = datatable_rows(api.json("assets/json", path=table))
+            except Exception as exc:
+                log.warning("Could not read stat table %s: %s", table, exc)
+                continue
+            log.info("Downloaded stat table %s", table)
+            for row_name in needed:
+                # {} marks a row the table does not have, so it is not re-downloaded every run.
+                row = rows.get(row_name)
+                cached[row_name] = _numeric_fields(row) if isinstance(row, dict) else {}
+        rows = {name: dict(fields) for name, fields in cached.items() if name in needed}
         patched, touched = apply_datatable_hotfixes(rows, table_ops(ops, table))
         for item_id in item_ids:
             row_name = infos[item_id]["stat_row"]
@@ -381,16 +431,30 @@ def section(title: str, lines: list[str]) -> list[str]:
     return [f"■ {title}", *shown, ""]
 
 
-def build_item_text(version: str, loot: dict[str, Any], stats: list, infos, names_ko) -> tuple[str, str]:
+def source_change(old: list[dict[str, str]], new: list[dict[str, str]]) -> dict[str, list[str]]:
+    """Loot plugins that started / stopped applying to the main BR playlist."""
+    old_paths = {s["path"].lower(): s for s in old}
+    new_paths = {s["path"].lower(): s for s in new}
+    return {
+        "added": sorted(new_paths[p]["plugin"] for p in set(new_paths) - set(old_paths)),
+        "removed": sorted(old_paths[p]["plugin"] for p in set(old_paths) - set(new_paths)),
+    }
+
+
+def build_item_text(
+    version: str, loot: dict[str, Any], stats: list, infos, names_ko, sources: dict[str, list[str]] | None = None
+) -> tuple[str, str]:
     added = grouped_lines(loot["added"], infos, names_ko)
     removed = grouped_lines(loot["removed"], infos, names_ko)
     weights = weight_lines(loot["weight"], infos, names_ko)
     stat_text = stat_lines(stats, infos, names_ko)
+    source_lines = [f"새로 적용: {name}" for name in (sources or {}).get("added", [])]
+    source_lines += [f"적용 종료: {name}" for name in (sources or {}).get("removed", [])]
 
     def count(item_ids) -> int:
         return len({display_name(item_id, infos, names_ko) for item_id in item_ids})
 
-    parts = []
+    parts = ["전리품 구성 변경"] if source_lines else []
     if added:
         parts.append(f"전리품 추가 {len(added)}종")
     if removed:
@@ -402,6 +466,13 @@ def build_item_text(version: str, loot: dict[str, Any], stats: list, infos, name
     title = f"포트나이트 v{version} 배틀로얄 — " + ", ".join(parts)
 
     body = [f"포트나이트 v{version} 배틀로얄 게임플레이 변경 사항", ""]
+    if source_lines:
+        body += [
+            "■ 전리품 구성 변경 (새 시즌 또는 시즌 중 전리품 교체)",
+            *[f"- {line}" for line in source_lines],
+            "- 이번 항목의 추가·제외 목록은 바뀐 전리품 구성 전체를 기준으로 합니다.",
+            "",
+        ]
     body += section("전리품에 추가된 무기", added)
     body += section("전리품에서 제외된 무기", removed)
     body += section("드롭 가중치 조정", weights)
@@ -455,19 +526,12 @@ def merge_backfill(items: list[dict[str, str]], backfill: list[dict[str, str]]) 
     return merged + list(by_guid.values())
 
 
-def warn_unconfigured_loot_tables(ops, config: dict[str, Any]) -> None:
-    configured = {t["path"].lower() for t in config["loot_tables"]}
-    ignored = {p.lower() for p in config.get("ignored_hotfix_tables", [])}
-    counts: dict[str, int] = {}
-    for op in ops:
-        if op.kind == "DataTable" and "lootpackage" in op.table.lower() and op.field in ("Weight", "ItemDefinition"):
-            counts[op.table] = counts.get(op.table, 0) + 1
-    for table, count in sorted(counts.items(), key=lambda kv: -kv[1]):
-        if table.lower() not in configured and table.lower() not in ignored and count >= 20:
-            message = f"Hotfixes change {count} loot rows in {table}, which is not in loot_tables (new season?)"
-            log.warning(message)
-            if os.getenv("GITHUB_ACTIONS"):
-                print(f"::warning title=Unconfigured loot table::{message}")
+def write_job_summary(lines: list[str]) -> None:
+    """Show what this run tracked on the GitHub Actions run page."""
+    path = os.getenv("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as handle:
+            handle.write("\n".join(lines) + "\n")
 
 
 # --------------------------------------------------------------------------- #
@@ -481,17 +545,44 @@ def main() -> int:
     build = current_build(api)
     log.info("Fortnite build %s", build["build"])
     ops = fetch_hotfixes(api, config["hotfix_file"], state.get("hotfix_ops"))
-    warn_unconfigured_loot_tables(ops, config)
 
-    loot_all = season_loot(api, ops, config["loot_tables"])
+    # Shipped tables only change with a build, so loot sources and shipped rows are
+    # cached per build; a normal run only needs the hotfix file.
+    cache = state["cache"]
+    if cache.get("build") != build["build"] or cache.get("config") != config["loot_tables"]:
+        log.info("New build or loot config: detecting loot sources and refreshing the table cache")
+        cache = {"build": build["build"], "config": config["loot_tables"], "loot_rows": {}, "stat_rows": {}}
+        cache["sources"] = loot_sources(api, config, build["version"])
+    sources = cache["sources"]
+    paths = [s["path"] for s in sources]
+    for path in paths:
+        if path not in cache["loot_rows"]:
+            cache["loot_rows"][path] = fetch_loot_rows(api, path)
+            log.info("Downloaded loot table %s", path)
+    cache["loot_rows"] = {p: cache["loot_rows"][p] for p in paths}
+    log.info("Loot sources: %s", ", ".join(s["plugin"] for s in sources))
+
+    loot_all = live_loot(cache["loot_rows"], ops)
     infos = weapon_infos(api, set(loot_all) | set(state["loot"]), state["weapons"], build["build"])
     loot = {item: weight for item, weight in loot_all.items() if infos.get(item, {}).get("weapon")}
     log.info("Season loot: %d weapons (%d items before filtering)", len(loot), len(loot_all))
 
     same_build = state.get("build") == build["build"]
     check_data_gap(state["loot"], loot, same_build)
-    stats = weapon_stats(api, ops, {item: infos[item] for item in loot})
+    tracked = {item: infos[item] for item in loot}
+    stats = weapon_stats(api, ops, tracked, cache["stat_rows"])
+    needed_rows: dict[str, set[str]] = {}
+    for info in tracked.values():
+        if info.get("stat_table") and info.get("stat_row"):
+            needed_rows.setdefault(info["stat_table"], set()).add(info["stat_row"])
+    cache["stat_rows"] = {
+        table: {row: fields for row, fields in rows.items() if row in needed_rows.get(table, set())}
+        for table, rows in cache["stat_rows"].items()
+        if table in needed_rows
+    }
     log.info("Tracked stats for %d weapons", len(stats))
+    sources_diff = source_change(state["loot_source"], sources) if state["loot"] else {"added": [], "removed": []}
+    entry_title = None
 
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     items = merge_backfill(state["items"], load_backfill())
@@ -509,12 +600,23 @@ def main() -> int:
                 {item: {"name": infos[item]["name"], "path": infos[item].get("path")} for item in changed}
             )
             resolver.save()
-            title, description = build_item_text(build["version"], loot_diff, stat_diff, infos, names_ko)
+            title, description = build_item_text(build["version"], loot_diff, stat_diff, infos, names_ko, sources_diff)
             digest = json.dumps([build["build"], loot_diff, stat_diff], sort_keys=True)
             items.append(make_item(title, description, now, digest))
+            entry_title = title
             log.info("New feed entry: %s", title)
         else:
             log.info("No season loot or weapon stat changes")
+        if any(sources_diff.values()):
+            log.info("Loot sources changed: %s", sources_diff)
+
+    plugin_list = ", ".join("`" + s["plugin"] + "`" for s in sources)
+    write_job_summary([
+        f"### Fortnite v{build['version']}",
+        f"- 전리품 테이블: {plugin_list}",
+        f"- 추적 무기: {len(loot)}종, 스탯: {len(stats)}종, 핫픽스 줄: {len(ops)}",
+        f"- 결과: {entry_title or ('기준 데이터 저장' if not state['loot'] else '변경 없음')}",
+    ])
 
     removed = set(state["loot"]) - set(loot)
     state.update(
@@ -523,9 +625,12 @@ def main() -> int:
             "build": build["build"],
             "version": build["version"],
             "hotfix_ops": len(ops),
+            "cache": cache,
+            "loot_source": sources,
             "loot": dict(sorted(loot.items())),
             "stats": dict(sorted(stats.items())),
-            "weapons": {k: v for k, v in sorted(infos.items()) if k in loot or k in removed},
+            # Non-weapon items are kept too, so their records are not refetched every run.
+            "weapons": {k: v for k, v in sorted(infos.items()) if k in loot_all or k in removed},
             "items": sorted(items, key=lambda item: item["published"], reverse=True)[:MAX_ITEMS],
         }
     )

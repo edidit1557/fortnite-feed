@@ -9,6 +9,7 @@ from xml.etree import ElementTree as ET
 from scripts import build_feed as bf
 from scripts.hotfix import apply_datatable_hotfixes, item_definition, parse_hotfixes, table_ops
 from scripts.ko_names import KoNameResolver, LOCRES_MAGIC, parse_locres
+from scripts.loot_source import eval_tag_query, plugin_loot_table, version_in_range
 
 LOOT = "/DelilahLoot/DataTables/DelilahLootPackageData_Client"
 
@@ -53,8 +54,10 @@ class HotfixTests(unittest.TestCase):
 class FakeApi:
     def __init__(self, assets):
         self.assets = assets
+        self.calls = []
 
     def json(self, endpoint, **params):
+        self.calls.append(params.get("path"))
         return self.assets[params["path"]]
 
 
@@ -65,10 +68,107 @@ class SeasonLootTests(unittest.TestCase):
             "B": {"Weight": 2.0, "ItemDefinition": {"AssetPathName": "/a/WID_A.WID_A"}},
             "C": {"Weight": 1.0, "ItemDefinition": {"AssetPathName": "/a/Athena_Apple.Athena_Apple"}},
             "D": {"Weight": 1.0, "ItemDefinition": {"AssetPathName": "/a/WID_D.WID_D"}},
+            "E": {"Weight": 1.0, "ItemDefinition": {"AssetPathName": ""}, "LootPackageCall": "WorldList.X"},
         }}]
-        ops = parse_hotfixes(f"+DataTable={LOOT};RowUpdate;D;Weight;0")
-        loot = bf.season_loot(FakeApi({LOOT: asset}), ops, [{"path": LOOT}])
-        self.assertEqual(loot, {"WID_A": 3.0})
+        compact = bf.fetch_loot_rows(FakeApi({LOOT: asset}), LOOT)
+        self.assertEqual(compact["A"], ["WID_A", 1.0])
+        ops = parse_hotfixes("\n".join([
+            f"+DataTable={LOOT};RowUpdate;D;Weight;0",
+            f"+DataTable={LOOT};RowUpdate;E;ItemDefinition;/n/WID_E.WID_E",  # keeps E's shipped weight
+        ]))
+        self.assertEqual(bf.live_loot({LOOT: compact}, ops), {"WID_A": 3.0, "WID_E": 1.0})
+
+    def test_stat_tables_are_downloaded_only_when_a_row_is_missing(self):
+        table = "/Game/Athena/Items/Weapons/AthenaRangedWeapons"
+        api = FakeApi({table: [{"Rows": {"R1": {"DmgPB": 30.0, "Name": "x"}, "R2": {"DmgPB": 40.0}}}]})
+        infos = {"W1": {"weapon": True, "stat_table": table, "stat_row": "R1"}}
+        ops = parse_hotfixes(f"+DataTable={table};RowUpdate;R1;DmgPB;32.0")
+        cache = {}
+        self.assertEqual(bf.weapon_stats(api, ops, infos, cache)["W1"]["DmgPB"], 32.0)
+        self.assertEqual(cache, {table: {"R1": {"DmgPB": 30.0}}}, "only numeric shipped values are cached")
+        self.assertEqual(bf.weapon_stats(api, [], infos, cache)["W1"]["DmgPB"], 30.0)
+        self.assertEqual(api.calls, [table], "second run served from cache")
+
+        infos["W9"] = {"weapon": True, "stat_table": table, "stat_row": "Missing"}
+        bf.weapon_stats(api, [], infos, cache)
+        bf.weapon_stats(api, [], infos, cache)
+        self.assertEqual(len(api.calls), 2, "a row the table lacks is remembered, not refetched every run")
+
+
+DELILAH_GFD = [
+    {
+        "Type": "FortGameFeatureAction_AddToPlaylists",
+        "Properties": {"Playlists": {"Entries": [{
+            "VersionRange": {"InclusiveMin": {"VersionName": "43.00"}, "ExclusiveMax": {"VersionName": "44.00"}},
+            "PlaylistQuery": {
+                "TagDictionary": [{"TagName": "Athena.Playlist.Default"}, {"TagName": "Plugin.Playlist.Arena"}],
+                "QueryTokenStream": [0, 1, 5, 1, 1, 2, 0, 1],
+            },
+        }]}},
+    },
+    {
+        "Type": "FortGameFeatureData",
+        "Properties": {
+            "DefaultLootTableData": {"LootPackageData": {"AssetPathName": f"{LOOT}.DelilahLootPackageData_Client"}},
+            "PlaylistOverrideLootTableData": [{
+                "Key": {"TagName": "Plugin.Playlist.ZeroBuild"},
+                "Value": {"LootPackageData": {"AssetPathName": "/DelilahLoot/DataTables/NoBuild.NoBuild"}},
+            }],
+        },
+    },
+]
+BR_TAGS = {"Athena.Playlist.Default", "Athena.Playlist.Core", "Athena.Playlist.Solo"}
+
+
+class RateLimitTests(unittest.TestCase):
+    def test_reset_header_is_a_timestamp_and_waits_are_capped(self):
+        from scripts.fnapi import reset_delay
+        now = 1_795_868_000.0
+        self.assertEqual(reset_delay("1795868030", now=now), 30.0)  # X-RateLimit-Reset: epoch
+        self.assertEqual(reset_delay("1795867990", now=now), 0.0)   # already passed
+        self.assertEqual(reset_delay("12", now=now), 12.0)          # Retry-After: seconds
+        self.assertEqual(reset_delay("99999", now=now), 65.0)       # never sleep past one window
+        self.assertEqual(reset_delay(None), 5.0)
+        self.assertEqual(reset_delay("soon"), 5.0)
+
+
+class LootSourceTests(unittest.TestCase):
+    def test_version_range(self):
+        self.assertTrue(version_in_range("43.11", "43.00", "44.00"))
+        self.assertFalse(version_in_range("44.00", "43.00", "44.00"))
+        self.assertTrue(version_in_range("43.11", "40.00", "Future"))
+        self.assertFalse(version_in_range("39.50", "40.00", "Future"))
+
+    def test_tag_query(self):
+        all_any = {"TagDictionary": DELILAH_GFD[0]["Properties"]["Playlists"]["Entries"][0]["PlaylistQuery"]["TagDictionary"],
+                   "QueryTokenStream": [0, 1, 5, 1, 1, 2, 0, 1]}
+        self.assertTrue(eval_tag_query(all_any, BR_TAGS))
+        self.assertFalse(eval_tag_query(all_any, {"Athena.Playlist.Creative"}))
+        # ALL( ANY(Athena.Playlist), NONE(Athena.Playlist.Solo) ) — parent tags match children
+        none_query = {"TagDictionary": [{"TagName": "Athena.Playlist"}, {"TagName": "Athena.Playlist.Solo"}],
+                      "QueryTokenStream": [0, 1, 5, 2, 1, 1, 0, 3, 1, 1]}
+        self.assertFalse(eval_tag_query(none_query, BR_TAGS))
+        self.assertTrue(eval_tag_query(none_query, {"Athena.Playlist.Duos"}))
+        self.assertFalse(eval_tag_query({"QueryTokenStream": [0, 0]}, BR_TAGS))
+
+    def test_plugin_table_for_current_season_only(self):
+        self.assertEqual(plugin_loot_table(DELILAH_GFD, "43.11", BR_TAGS), LOOT)
+        self.assertIsNone(plugin_loot_table(DELILAH_GFD, "44.00", BR_TAGS), "next season: plugin no longer applies")
+        self.assertEqual(
+            plugin_loot_table(DELILAH_GFD, "43.11", BR_TAGS | {"Plugin.Playlist.ZeroBuild"}),
+            "/DelilahLoot/DataTables/NoBuild",
+        )
+
+    def test_source_change_and_item_text(self):
+        old = [{"plugin": "DelilahLoot", "path": LOOT}, {"plugin": "BetterFishing", "path": "/B/T"}]
+        new = [{"plugin": "NextLoot", "path": "/NextLoot/T"}, {"plugin": "BetterFishing", "path": "/B/T"}]
+        change = bf.source_change(old, new)
+        self.assertEqual(change, {"added": ["NextLoot"], "removed": ["DelilahLoot"]})
+        infos = {"W": {"name": "Gun", "rarity": "Rare"}}
+        title, body = bf.build_item_text("44.00", {"added": ["W"], "removed": [], "weight": []}, [], infos, {}, change)
+        self.assertTrue(title.startswith("포트나이트 v44.00 배틀로얄 — 전리품 구성 변경, 전리품 추가 1종"))
+        self.assertIn("- 새로 적용: NextLoot", body)
+        self.assertIn("- 적용 종료: DelilahLoot", body)
 
 
 class DiffTests(unittest.TestCase):
