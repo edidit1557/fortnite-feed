@@ -63,6 +63,14 @@ jobs:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python -m scripts.build_feed
 
+      # Steam library background for the Fortnite shortcut (artwork/): the newest fortnite.gg key art,
+      # upscaled with kie.ai when a new one appears. A failure here never stops the feed.
+      - name: Update Steam library background
+        continue-on-error: true
+        env:
+          KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
+        run: python -m scripts.key_art
+
       - name: Save localization cache
         if: steps.locres.outputs.cache-hit != 'true' && hashFiles('.cache/locres/**') != ''
         uses: actions/cache/save@v6
