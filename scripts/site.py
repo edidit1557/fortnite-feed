@@ -372,13 +372,13 @@ def render_home(items: list[dict[str, Any]]) -> str:
     paged = sorted((i for i in items if i.get("version") and i.get("page")),
                    key=lambda i: (i["published"], i["guid"]), reverse=True)
     parts = [
-        "<h1>포트나이트 배틀로얄 게임플레이 업데이트</h1>",
+        "<h1>포트나이트 패치 피드</h1>",
         '<p class="intro">배틀로얄 시즌 전리품에 무기가 추가되거나 제외될 때, 드롭 가중치나 무기 스탯이 바뀔 때 알려 주는 '
         '비공식 한국어 피드입니다. 스킨, 아이템 상점 같은 외형 변경은 다루지 않습니다.</p>',
     ]
     if not paged:
         parts.append('<p class="date">아직 업데이트가 없습니다.</p>')
-        return _page("포트나이트 게임플레이 업데이트", "\n".join(parts), depth=0)
+        return _page("포트나이트 패치 피드", "\n".join(parts), depth=0)
 
     latest, older = paged[0], paged[1:]
     parts.append('<div class="home-latest"><h2 class="section-title">최신 업데이트</h2>')
@@ -390,7 +390,7 @@ def render_home(items: list[dict[str, Any]]) -> str:
                  'Epic 핫픽스 설정을 1시간마다 비교합니다. 무기 이름은 게임의 공식 한국어 번역입니다. 자동 추적 이전 기록은 '
                  '<a href="https://fortnite.gg/weapons/changes">Fortnite.GG 무기 변경 기록</a>에서 옮겨 왔습니다.</p>'
                  "<p>Epic Games와 관련이 없는 비공식 커뮤니티 프로젝트이며, 공식 패치 노트가 아닙니다.</p></footer>")
-    return _page("포트나이트 게임플레이 업데이트", "\n".join(parts), depth=0)
+    return _page("포트나이트 패치 피드", "\n".join(parts), depth=0)
 
 
 def render_version(version: str, items: list[dict[str, Any]]) -> str:
