@@ -19,7 +19,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: fortnite-steam-feed
+  group: fortnite-feed
   cancel-in-progress: false
 
 jobs:
