@@ -246,7 +246,7 @@ def _page(title: str, body: str, depth: int) -> str:
         f"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"{up}assets/favicon-32.png\">\n"
         f"<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"{up}assets/favicon-192.png\">\n"
         f"<link rel=\"apple-touch-icon\" href=\"{up}assets/apple-touch-icon.png\">\n"
-        f"<link rel=\"alternate\" type=\"application/rss+xml\" title=\"포트나이트 배틀로얄 게임플레이 업데이트\" href=\"{up}feed.xml\">\n"
+        f"<link rel=\"alternate\" type=\"application/rss+xml\" title=\"포트나이트 패치 피드\" href=\"{up}feed.xml\">\n"
         f"</head>\n<body>\n<main>\n{body}\n</main>\n<script src=\"{up}assets/site.js\"></script>\n</body>\n</html>\n"
     )
 

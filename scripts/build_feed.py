@@ -712,7 +712,7 @@ def next_page(items: list[dict[str, Any]], counters: dict[str, int], version: st
 def make_feed(items: list[dict[str, str]], seasons: list[dict[str, Any]] | None = None) -> bytes:
     rss = ET.Element("rss", {"version": "2.0"})
     channel = ET.SubElement(rss, "channel")
-    ET.SubElement(channel, "title").text = "포트나이트 배틀로얄 게임플레이 업데이트"
+    ET.SubElement(channel, "title").text = "포트나이트 패치 피드"
     ET.SubElement(channel, "link").text = SITE_URL or API_DOCS
     ET.SubElement(channel, "description").text = (
         "배틀로얄 시즌 전리품에 무기가 추가·제외되거나 드롭 가중치·무기 스탯이 바뀌면 알려 주는 비공식 한국어 피드입니다. "
