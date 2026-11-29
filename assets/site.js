@@ -5,20 +5,26 @@ document.querySelectorAll('.filters button').forEach(function (button) {
     document.querySelectorAll('section[data-kind]').forEach(function (s) { s.hidden = kind !== 'all' && s.dataset.kind !== kind; });
   });
 });
-document.querySelectorAll('[data-rail]').forEach(function (wrap) {
-  var rail = wrap.querySelector('.rail');
-  var buttons = wrap.querySelectorAll('.rail-buttons button');
-  function update() {
-    var max = rail.scrollWidth - rail.clientWidth - 4;  // a few px of slack for scroll snapping
-    buttons[0].disabled = rail.scrollLeft <= 4;
-    buttons[1].disabled = rail.scrollLeft >= max;
-  }
-  buttons.forEach(function (button) {
-    button.addEventListener('click', function () {
-      rail.scrollBy({ left: Number(button.dataset.dir) * rail.clientWidth * 0.9, behavior: 'smooth' });
+// Front page: show the updates of one version at a time. Without script every card stays visible.
+document.querySelectorAll('[data-versions]').forEach(function (wrap) {
+  var chips = wrap.querySelectorAll('.chip');
+  var cards = wrap.querySelectorAll('.vlist [data-version]');
+  var link = wrap.querySelector('.vlink');
+  var current = wrap.querySelector('.vcurrent');
+  var count = wrap.querySelector('.vcount');
+  function pick(version) {
+    if (current) { current.textContent = 'v' + version; }
+    chips.forEach(function (c) {
+      if (c.dataset.version === version && count) { count.textContent = '업데이트 ' + c.dataset.count + '개'; }
     });
-  });
-  rail.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-  update();
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.version === version)); });
+    cards.forEach(function (c) { c.hidden = c.dataset.version !== version; });
+    if (link) {
+      link.href = link.dataset.base + 'v' + version + '/';
+      link.textContent = 'v' + version + ' 전체 목록 →';
+      link.hidden = false;
+    }
+  }
+  chips.forEach(function (c) { c.addEventListener('click', function () { pick(c.dataset.version); }); });
+  pick(wrap.dataset.versions);
 });

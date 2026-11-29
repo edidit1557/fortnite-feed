@@ -467,16 +467,38 @@ class SiteTests(unittest.TestCase):
             self.assertIn('href="../../../assets/site.css"', page)
             self.assertTrue((root / "updates" / "v43.10" / "index.html").exists())
             home = (root / "index.html").read_text(encoding="utf-8")
-            latest, rail = home.split('class="rail-wrap"')
+            latest, older = home.split('class="versions"')
             self.assertIn('<a href="updates/v43.10/2/">둘째 &amp; 셋째</a>', latest, "newest item shown in full at the top")
             self.assertIn('data-kind="stats"', latest)
-            self.assertIn('href="updates/v43.10/1/"', rail)
-            self.assertNotIn('href="updates/v43.10/2/"', rail, "the newest item is not repeated in the rail")
+            self.assertIn('href="updates/v43.10/1/"', older)
+            self.assertNotIn('href="updates/v43.10/2/"', older, "the newest item is not repeated below")
+            self.assertIn('data-versions="43.10"', older)
+            self.assertIn('class="chip" data-version="43.10"', older)
             self.assertIn('href="assets/site.css"', home)
             self.assertNotIn('<a href="feed.xml"', home, "no visible feed link on the front page")
             stamp = (root / "updates" / "v43.10" / "2" / "index.html").stat().st_mtime_ns
             write_site(root, items)
             self.assertEqual((root / "updates" / "v43.10" / "2" / "index.html").stat().st_mtime_ns, stamp, "unchanged pages are not rewritten")
+
+
+class VersionPickerTests(unittest.TestCase):
+    def test_versions_grouped_by_major_and_sorted_by_number(self):
+        from scripts.site import _render_versions
+
+        def item(version, page, day):
+            return {"guid": f"{version}-{page}", "title": f"v{version} #{page}", "version": version,
+                    "page": page, "published": f"2026-11-{day:02d}T00:00:00Z", "description": ""}
+
+        older = [item("43.10", 2, 20), item("43.10", 1, 18), item("43.9", 1, 15), item("42.40", 1, 10)]
+        out = _render_versions(older)
+        self.assertIn('data-versions="43.10"', out, "the newest older item's version is picked first")
+        self.assertLess(out.index("<h3>v43</h3>"), out.index("<h3>v42</h3>"), "newest major group first")
+        self.assertIn('<details class="vpick"><summary>버전 선택<span class="vcurrent">v43.10</span>', out,
+                      "the whole picker folds, folded at first, and names the picked version")
+        self.assertIn('<small class="vcount">업데이트 2개</small>', out, "header counts only the picked version")
+        self.assertLess(out.index('data-version="43.9"'), out.index('data-version="43.10"'), "43.9 sorts before 43.10")
+        self.assertIn('<span>v43.10<small>2</small></span>', out, "chip shows how many updates the version has")
+        self.assertEqual(out.count('class="update-card"'), 4)
 
 
 class CardRowTests(unittest.TestCase):

@@ -1,4 +1,4 @@
-"""Static Korean pages: the front page (newest item in full, older ones in a scroll rail),
+"""Static Korean pages: the front page (newest item in full, older ones picked by version),
 one page per feed item at /updates/v<version>/<n>/, and a per-version list at /updates/v<version>/.
 
 Pages are written next to feed.xml so GitHub Pages serves them. Output is deterministic
@@ -85,21 +85,36 @@ border:1px solid color-mix(in srgb,var(--tier) 60%,transparent)}
 .latest-title a{color:inherit;text-decoration:none}
 .latest-title a:hover{text-decoration:underline}
 .more{margin:20px 0 12px;font-weight:600}
-.rail-wrap{margin-top:36px}
-.rail-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.rail-buttons{display:flex;gap:8px}
-.rail-buttons button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:25px;line-height:1;cursor:pointer}
-.rail-buttons button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
-.rail-buttons button:disabled{opacity:.35;cursor:default}
-.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
-.rail:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
-.rail-card{flex:0 0 min(78%,270px);scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:12px;
+.versions{margin-top:36px}
+.vpick{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 16px}
+.vpick summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 26px 12px 0;position:relative;font-size:17px;font-weight:700}
+.vpick summary::-webkit-details-marker{display:none}
+.vpick summary::after{content:"";position:absolute;right:4px;top:50%;width:8px;height:8px;margin-top:-6px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+.vpick[open] summary::after{transform:rotate(-135deg);margin-top:-2px}
+.vpick summary:hover::after{border-color:var(--text)}
+.vpick summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.vcurrent{font-size:15px;padding:2px 10px;border-radius:6px;background:var(--accent);color:#0b1220;transform:skewX(-10deg)}
+.vpick summary small{font-size:15px;font-weight:400;color:var(--muted)}
+.vgroups{display:grid;gap:14px;padding:4px 0 16px;border-top:1px solid var(--line);padding-top:14px}
+.vgroup h3{margin:0 0 8px;font-size:15px;letter-spacing:.08em;color:var(--muted);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:16px;font-weight:700;line-height:1.3;color:var(--text);background:#0c0f14;border:1px solid var(--line);border-radius:8px;
+padding:5px 13px;cursor:pointer;transform:skewX(-10deg)}
+.chip>span{display:inline-block;transform:skewX(10deg)}
+.chip small{font-size:13px;font-weight:600;color:var(--muted);margin-left:6px}
+.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#0b1220}
+.chip[aria-pressed=true] small{color:#0b1220;opacity:.7}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.vlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}
+.update-card{display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:12px;
 background:var(--panel);border:1px solid var(--line);color:var(--text);text-decoration:none}
-.rail-card:hover{border-color:var(--accent)}
-.rail-card .badge{align-self:flex-start;font-size:15px;color:var(--muted)}
-.rail-card strong{font-size:18px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.rail-card .strip{display:flex;gap:6px;margin-top:auto}
-.rail-card .strip img{width:40px;height:40px;object-fit:contain;border-radius:8px;background:#0c0f14;border:1px solid var(--line)}
+.update-card:hover{border-color:var(--accent)}
+.update-card .badge{align-self:flex-start;font-size:15px;color:var(--muted)}
+.update-card strong{font-size:18px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.update-card .strip{display:flex;gap:6px;margin-top:auto}
+.update-card .strip img{width:40px;height:40px;object-fit:contain;border-radius:8px;background:#0c0f14;border:1px solid var(--line)}
+.vlink{display:inline-block;margin-top:14px;font-size:17px;font-weight:600}
 [hidden]{display:none!important}
 """
 
@@ -111,22 +126,28 @@ document.querySelectorAll('.filters button').forEach(function (button) {
     document.querySelectorAll('section[data-kind]').forEach(function (s) { s.hidden = kind !== 'all' && s.dataset.kind !== kind; });
   });
 });
-document.querySelectorAll('[data-rail]').forEach(function (wrap) {
-  var rail = wrap.querySelector('.rail');
-  var buttons = wrap.querySelectorAll('.rail-buttons button');
-  function update() {
-    var max = rail.scrollWidth - rail.clientWidth - 4;  // a few px of slack for scroll snapping
-    buttons[0].disabled = rail.scrollLeft <= 4;
-    buttons[1].disabled = rail.scrollLeft >= max;
-  }
-  buttons.forEach(function (button) {
-    button.addEventListener('click', function () {
-      rail.scrollBy({ left: Number(button.dataset.dir) * rail.clientWidth * 0.9, behavior: 'smooth' });
+// Front page: show the updates of one version at a time. Without script every card stays visible.
+document.querySelectorAll('[data-versions]').forEach(function (wrap) {
+  var chips = wrap.querySelectorAll('.chip');
+  var cards = wrap.querySelectorAll('.vlist [data-version]');
+  var link = wrap.querySelector('.vlink');
+  var current = wrap.querySelector('.vcurrent');
+  var count = wrap.querySelector('.vcount');
+  function pick(version) {
+    if (current) { current.textContent = 'v' + version; }
+    chips.forEach(function (c) {
+      if (c.dataset.version === version && count) { count.textContent = '업데이트 ' + c.dataset.count + '개'; }
     });
-  });
-  rail.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-  update();
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.version === version)); });
+    cards.forEach(function (c) { c.hidden = c.dataset.version !== version; });
+    if (link) {
+      link.href = link.dataset.base + 'v' + version + '/';
+      link.textContent = 'v' + version + ' 전체 목록 →';
+      link.hidden = false;
+    }
+  }
+  chips.forEach(function (c) { c.addEventListener('click', function () { pick(c.dataset.version); }); });
+  pick(wrap.dataset.versions);
 });
 """
 
@@ -299,22 +320,55 @@ def _item_href(item: dict[str, Any]) -> str:
     return f'{UPDATES_DIR}/v{item["version"]}/{int(item["page"])}/'
 
 
-def _rail_card(item: dict[str, Any]) -> str:
+def _version_key(version: str) -> tuple[int, ...]:
+    """'43.10' -> (43, 10), so versions sort by number rather than as text."""
+    return tuple(int(part) if part.isdigit() else 0 for part in str(version).split("."))
+
+
+def _update_card(item: dict[str, Any]) -> str:
     icons = []
     for group in (item.get("detail") or {}).get("groups") or []:
         for card in group.get("cards") or []:
             if card.get("icon") and card["icon"] not in icons:
                 icons.append(card["icon"])
     strip = "".join(f'<img src="{e(src)}" alt="" loading="lazy" referrerpolicy="no-referrer">' for src in icons[:4])
-    return (f'<a class="rail-card" href="{e(_item_href(item))}">'
+    return (f'<a class="update-card" data-version="{e(str(item["version"]))}" href="{e(_item_href(item))}">'
             f'<span class="badge">v{e(str(item["version"]))} · {int(item["page"])}번째</span>'
             f'<strong>{e(item["title"])}</strong>'
             f'<span class="date">{_date_ko(item["published"])}</span>'
             f'{f"<span class=strip>{strip}</span>" if strip else ""}</a>')
 
 
+def _render_versions(older: list[dict[str, Any]]) -> str:
+    """Older updates, picked one version at a time: versions grouped by major number (newest
+    group first, versions ascending inside a group), each a chip; the page script shows the
+    picked version's cards. The newest older item's version is picked first."""
+    counts: dict[str, int] = {}
+    for item in older:
+        counts[str(item["version"])] = counts.get(str(item["version"]), 0) + 1
+    groups: dict[str, list[str]] = {}
+    for version in sorted(counts, key=_version_key):
+        groups.setdefault(version.split(".")[0], []).append(version)
+    first = str(older[0]["version"])
+    picker = "".join(
+        f'<div class="vgroup"><h3>v{e(major)}</h3><div class="chips">'
+        + "".join(f'<button type="button" class="chip" data-version="{e(v)}" data-count="{counts[v]}" aria-pressed="false">'
+                  f'<span>v{e(v)}<small>{counts[v]}</small></span></button>' for v in versions)
+        + "</div></div>"
+        for major, versions in sorted(groups.items(), key=lambda kv: _version_key(kv[0]), reverse=True))
+    # The whole picker folds (<details>, folded at first); its header names the picked version.
+    return (f'<div class="versions" data-versions="{e(first)}">'
+            '<h2 class="section-title">이전 업데이트</h2>'
+            '<details class="vpick"><summary>버전 선택<span class="vcurrent">'
+            f'v{e(first)}</span><small class="vcount">업데이트 {counts[first]}개</small></summary>'
+            f'<div class="vgroups" role="group" aria-label="버전 선택">{picker}</div></details>'
+            f'<div class="vlist">{"".join(_update_card(i) for i in older)}</div>'
+            f'<a class="vlink" data-base="{UPDATES_DIR}/" href="{UPDATES_DIR}/v{e(first)}/" hidden>v{e(first)} 전체 목록 →</a>'
+            "</div>")
+
+
 def render_home(items: list[dict[str, Any]]) -> str:
-    """Front page: the newest item in full, older items in a horizontal rail."""
+    """Front page: the newest item in full, older items picked by version below it."""
     paged = sorted((i for i in items if i.get("version") and i.get("page")),
                    key=lambda i: (i["published"], i["guid"]), reverse=True)
     parts = [
@@ -331,14 +385,7 @@ def render_home(items: list[dict[str, Any]]) -> str:
     parts += _item_content(latest, f'<h1 class="latest-title"><a href="{e(_item_href(latest))}">{e(latest["title"])}</a></h1>')
     parts.append(f'<p class="more"><a href="{e(_item_href(latest))}">상세 페이지로 이동 →</a></p></div>')
     if older:
-        parts.append(
-            '<div class="rail-wrap" data-rail>'
-            '<div class="rail-head"><h2 class="section-title">이전 업데이트</h2>'
-            '<div class="rail-buttons">'
-            '<button type="button" data-dir="-1" aria-label="이전 항목으로 스크롤">‹</button>'
-            '<button type="button" data-dir="1" aria-label="다음 항목으로 스크롤">›</button></div></div>'
-            '<div class="rail" tabindex="0" aria-label="이전 업데이트 목록">'
-            + "".join(_rail_card(i) for i in older) + "</div></div>")
+        parts.append(_render_versions(older))
     parts.append('<footer class="foot"><p>데이터 출처: <a href="https://fn-api.cc/docs">FN Api</a>가 공개하는 포트나이트 게임 파일과 '
                  'Epic 핫픽스 설정을 1시간마다 비교합니다. 무기 이름은 게임의 공식 한국어 번역입니다. 자동 추적 이전 기록은 '
                  '<a href="https://fortnite.gg/weapons/changes">Fortnite.GG 무기 변경 기록</a>에서 옮겨 왔습니다.</p>'
