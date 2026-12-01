@@ -1,5 +1,5 @@
 /* Two subsets (KS X 1001 Hangul + site characters) of licensed AsiaSoft fonts:
-   SiteFont (heavy) for titles and tags, SiteBody (light) for running text.
+   SiteFont (medium) for titles and tags, SiteBody (light) for running text.
    The weight range keeps browsers from faking bold on these single-weight faces. */
 @font-face{font-family:"SiteFont";src:url("fonts/site-font.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:"SiteBody";src:url("fonts/site-body.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
