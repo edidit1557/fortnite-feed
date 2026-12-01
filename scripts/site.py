@@ -24,14 +24,16 @@ SOURCE_LABELS = {
 }
 
 CSS = """\
-/* Site font: a subset (KS X 1001 Hangul + site characters) of a licensed AsiaSoft font.
-   The weight range keeps browsers from faking bold on this single, already heavy face. */
+/* Two subsets (KS X 1001 Hangul + site characters) of licensed AsiaSoft fonts:
+   SiteFont (heavy) for titles and tags, SiteBody (light) for running text.
+   The weight range keeps browsers from faking bold on these single-weight faces. */
 @font-face{font-family:"SiteFont";src:url("fonts/site-font.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"SiteBody";src:url("fonts/site-body.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 :root{color-scheme:dark;--bg:#101318;--panel:#151a21;--line:#2a313c;--text:#f2f4f8;--muted:#a8b0bd;--accent:#78b7ff;
 --buff:#5fd38a;--nerf:#ff7a7a;--up:#7cc4ff;--down:#f0b061;
 --r-common:#9aa3ad;--r-uncommon:#5dbb3a;--r-rare:#3b9cff;--r-epic:#b25df0;--r-legendary:#f0a33a;--r-mythic:#f2d04b;--r-exotic:#39d6e8}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:19px/1.65 "SiteFont",system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+body{margin:0;background:var(--bg);color:var(--text);font:19px/1.65 "SiteBody","SiteFont",system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
 a{color:var(--accent)}
 main{max-width:960px;margin:0 auto;padding:32px 16px 64px}
 .crumbs{font-size:17px;color:var(--muted);margin-bottom:20px}
@@ -115,6 +117,7 @@ background:var(--panel);border:1px solid var(--line);color:var(--text);text-deco
 .update-card .strip{display:flex;gap:6px;margin-top:auto}
 .update-card .strip img{width:40px;height:40px;object-fit:contain;border-radius:8px;background:#0c0f14;border:1px solid var(--line)}
 .vlink{display:inline-block;margin-top:14px;font-size:17px;font-weight:600}
+h1,h2,h3,.badge,.tag,.tier,.vcurrent,.chip,.filters button,.vpick summary,.section-title,.more,.list a,.vlink,.update-card strong,.changes .after{font-family:"SiteFont","SiteBody",system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 [hidden]{display:none!important}
 """
 
