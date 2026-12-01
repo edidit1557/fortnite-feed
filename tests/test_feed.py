@@ -463,7 +463,9 @@ class SiteTests(unittest.TestCase):
             self.assertIn('data-kind="stats"', page)
             self.assertIn('90 → <span class="after nerf">83</span></span><span class="delta nerf">−8%</span>'
                           '<span class="tag nerf">너프</span>', page)
-            self.assertIn('href="../1/"', page)
+            self.assertIn('<a class="pager-btn" href="../1/" title="첫 업데이트" aria-label="이전: 첫 업데이트">← 이전</a>', page,
+                          "the pager is a short button; the title is only the tooltip")
+            self.assertIn('<span class="pager-btn" aria-disabled="true">다음 →</span>', page, "no next page: a dimmed button")
             self.assertIn('href="../../../assets/site.css"', page)
             self.assertTrue((root / "updates" / "v43.10" / "index.html").exists())
             home = (root / "index.html").read_text(encoding="utf-8")

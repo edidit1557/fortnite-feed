@@ -77,6 +77,11 @@ border:1px solid color-mix(in srgb,var(--tier) 60%,transparent)}
 .foot{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:16px;color:var(--muted)}
 .foot p{margin:6px 0}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:32px;font-size:17px}
+.pager-btn{display:inline-flex;align-items:center;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel);
+color:var(--text);font-weight:600;text-decoration:none}
+a.pager-btn:hover{border-color:var(--accent);color:var(--accent)}
+a.pager-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pager-btn[aria-disabled=true]{opacity:.35}
 .list{list-style:none;padding:0}
 .list li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
 .list a{text-decoration:none;font-weight:600}
@@ -304,14 +309,17 @@ def render_item(item: dict[str, Any], siblings: list[dict[str, Any]]) -> str:
 
     ordered = sorted(siblings, key=lambda i: int(i["page"]))
     index = next((n for n, s in enumerate(ordered) if int(s["page"]) == page), None)
-    prev_link = next_link = "<span></span>"
-    if index is not None and index > 0:
-        p = ordered[index - 1]
-        prev_link = f'<a href="../{int(p["page"])}/">← 이전: {e(p["title"])}</a>'
-    if index is not None and index + 1 < len(ordered):
-        n = ordered[index + 1]
-        next_link = f'<a href="../{int(n["page"])}/">다음: {e(n["title"])} →</a>'
-    parts.append(f'<nav class="pager">{prev_link}{next_link}</nav>')
+    def pager_button(target: dict[str, Any] | None, label: str) -> str:
+        # Short buttons; the other page's title is the tooltip and the accessible name.
+        if target is None:
+            return f'<span class="pager-btn" aria-disabled="true">{label}</span>'
+        title = e(target["title"])
+        return (f'<a class="pager-btn" href="../{int(target["page"])}/" title="{title}" '
+                f'aria-label="{label.strip("←→ ")}: {title}">{label}</a>')
+
+    prev_item = ordered[index - 1] if index is not None and index > 0 else None
+    next_item = ordered[index + 1] if index is not None and index + 1 < len(ordered) else None
+    parts.append(f'<nav class="pager">{pager_button(prev_item, "← 이전")}{pager_button(next_item, "다음 →")}</nav>')
     parts.append(_source_footer(item.get("detail") or {}))
     return _page(item["title"], "\n".join(parts), depth=3)
 
