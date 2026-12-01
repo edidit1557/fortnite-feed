@@ -302,19 +302,27 @@ def _source_footer(detail: dict[str, Any]) -> str:
     return '<footer class="foot">' + "".join(foot) + "</footer>"
 
 
-def render_item(item: dict[str, Any], siblings: list[dict[str, Any]]) -> str:
+def _page_order(item: dict[str, Any]) -> tuple[tuple[int, ...], int]:
+    return _version_key(str(item["version"])), int(item["page"])
+
+
+def render_item(item: dict[str, Any], pages: list[dict[str, Any]]) -> str:
+    """One item's page. `pages` is every paged item; prev/next walk them in version then page
+    order, so the last page of v43.00 leads on to the first page of v43.10."""
     version, page = item["version"], int(item["page"])
     parts = [f'<nav class="crumbs"><a href="../../../">← 전체 업데이트</a> · <a href="../">v{e(version)} 목록</a></nav>']
     parts += _item_content(item, f"<h1>{e(item['title'])}</h1>")
 
-    ordered = sorted(siblings, key=lambda i: int(i["page"]))
-    index = next((n for n, s in enumerate(ordered) if int(s["page"]) == page), None)
+    ordered = sorted(pages, key=_page_order)
+    index = next((n for n, s in enumerate(ordered) if _page_order(s) == _page_order(item)), None)
     def pager_button(target: dict[str, Any] | None, label: str) -> str:
         # Short buttons; the other page's title is the tooltip and the accessible name.
         if target is None:
             return f'<span class="pager-btn" aria-disabled="true">{label}</span>'
         title = e(target["title"])
-        return (f'<a class="pager-btn" href="../{int(target["page"])}/" title="{title}" '
+        same = str(target["version"]) == str(version)
+        href = f'../{int(target["page"])}/' if same else f'../../v{e(str(target["version"]))}/{int(target["page"])}/'
+        return (f'<a class="pager-btn" href="{href}" title="{title}" '
                 f'aria-label="{label.strip("←→ ")}: {title}">{label}</a>')
 
     prev_item = ordered[index - 1] if index is not None and index > 0 else None
@@ -434,7 +442,7 @@ def write_site(root: Path, items: list[dict[str, Any]], base_url: str = "") -> i
     for version, version_items in by_version.items():
         for item in version_items:
             _write_if_changed(root / UPDATES_DIR / f"v{version}" / str(int(item["page"])) / "index.html",
-                              render_item(item, version_items))
+                              render_item(item, paged))
         _write_if_changed(root / UPDATES_DIR / f"v{version}" / "index.html", render_version(version, version_items))
     _write_if_changed(root / "index.html", render_home(items))
     return len(paged)

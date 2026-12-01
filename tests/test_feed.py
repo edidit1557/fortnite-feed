@@ -483,6 +483,23 @@ class SiteTests(unittest.TestCase):
             self.assertEqual((root / "updates" / "v43.10" / "2" / "index.html").stat().st_mtime_ns, stamp, "unchanged pages are not rewritten")
 
 
+class PagerTests(unittest.TestCase):
+    def test_prev_next_cross_into_the_neighbouring_version(self):
+        from scripts.site import render_item
+
+        def item(version, page):
+            return {"guid": f"{version}-{page}", "title": f"v{version} #{page}", "version": version,
+                    "page": page, "published": "2026-11-01T00:00:00Z", "description": ""}
+
+        pages = [item("43.10", 1), item("43.00", 4), item("43.00", 3), item("43.9", 1)]
+        last_of_4300 = render_item(pages[1], pages)
+        self.assertIn('href="../3/"', last_of_4300, "previous stays in the version")
+        self.assertIn('href="../../v43.9/1/" title="v43.9 #1"', last_of_4300, "next goes on to the next version (43.9 < 43.10)")
+        first_of_4310 = render_item(pages[0], pages)
+        self.assertIn('href="../../v43.9/1/" title="v43.9 #1" aria-label="이전', first_of_4310)
+        self.assertIn('<span class="pager-btn" aria-disabled="true">다음 →</span>', first_of_4310, "newest page has no next")
+
+
 class VersionPickerTests(unittest.TestCase):
     def test_versions_grouped_by_major_and_sorted_by_number(self):
         from scripts.site import _render_versions
