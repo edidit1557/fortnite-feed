@@ -409,6 +409,31 @@
     "ko": "프렌지 자동 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Shotgun_Auto_Paprika_HS_Athena_C": {
+    "en": "Frenzy Auto Shotgun",
+    "ko": "프렌지 자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Auto_Paprika_HS_Athena_R": {
+    "en": "Frenzy Auto Shotgun",
+    "ko": "프렌지 자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Auto_Paprika_HS_Athena_SR": {
+    "en": "Frenzy Auto Shotgun",
+    "ko": "프렌지 자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Auto_Paprika_HS_Athena_UC": {
+    "en": "Frenzy Auto Shotgun",
+    "ko": "프렌지 자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Auto_Paprika_HS_Athena_VR": {
+    "en": "Frenzy Auto Shotgun",
+    "ko": "프렌지 자동 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
   "WID_Shotgun_Break_Flintlock_Athena_UR": {
     "en": "Headhunter Gilded Dragoon Shotgun",
     "ko": "헤드헌터 도금 드라군 산탄총",
@@ -445,6 +470,11 @@
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
   "WID_Shotgun_Pump_FirePetal_Athena_C": {
+    "en": "Sentinel Pump Shotgun",
+    "ko": "센티널 펌프 액션 산탄총",
+    "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Pump_FirePetal_Athena_SR": {
     "en": "Sentinel Pump Shotgun",
     "ko": "센티널 펌프 액션 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"

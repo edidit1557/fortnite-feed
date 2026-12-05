@@ -1,5 +1,22 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>포트나이트 패치 피드</title><link>https://edidit1557.github.io/fortnite-feed/</link><description>배틀로얄 시즌 전리품에 무기가 추가·제외되거나 드롭 가중치·무기 스탯이 바뀌면 알려 주는 비공식 한국어 피드입니다. 스킨, 아이템 상점 등 외형 변경은 다루지 않습니다.</description><language>ko-kr</language><generator>Fortnite Gameplay Feed (GitHub Actions)</generator><lastBuildDate>Sat, 05 Dec 2026 03:00:00 +0000</lastBuildDate><item><title>포트나이트 인피니트: 승리는 시작일 뿐입니다</title><link>https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=ko</link><guid isPermaLink="false">fortnite-news-fortnite-infinite-victory-is-only-the-beginning</guid><pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate><description>배틀로얄의 다음 시대가 왔습니다. 배틀로얄 매치를 승리하고 인피니트가 되세요. 이전 매치를 승리로 이끈 장비와 함께 실시간 매치의 한가운데에 뛰어드세요. 새로운 매치에 착륙하면 신규 배리어 베이 맵을 가로지르는 충격파가 발생합니다. 게임 내 가장 강력한 장비인 인피니트 등급 무기를 잠금 해제하세요. 찾는 사람이 임자입니다. 다시 승리하여 다음으로 계속하세요.
+<rss version="2.0"><channel><title>포트나이트 패치 피드</title><link>https://edidit1557.github.io/fortnite-feed/</link><description>배틀로얄 시즌 전리품에 무기가 추가·제외되거나 드롭 가중치·무기 스탯이 바뀌면 알려 주는 비공식 한국어 피드입니다. 스킨, 아이템 상점 등 외형 변경은 다루지 않습니다.</description><language>ko-kr</language><generator>Fortnite Gameplay Feed (GitHub Actions)</generator><lastBuildDate>Sat, 05 Dec 2026 20:58:27 +0000</lastBuildDate><item><title>포트나이트 v43.11 핫픽스 — 전리품 추가 1종, 전리품 제외 4종, 드롭 가중치 조정 3종</title><link>https://edidit1557.github.io/fortnite-feed/updates/v43.11/1/</link><guid isPermaLink="false">fnkr-d8d607cbed779d92b416</guid><pubDate>Sat, 05 Dec 2026 20:58:27 +0000</pubDate><description>포트나이트 v43.11 배틀로얄 게임플레이 변경 사항
+
+■ 전리품에 추가된 무기
+- 자동 산탄총 (일반·고급·희귀·영웅·전설)
+
+■ 전리품에서 제외된 무기
+- 리크캡퍼
+- 슈퍼 화승 권총 (이색)
+- 프렌지 자동 산탄총 (일반·고급·희귀·영웅·전설)
+- 플랩잭 소총 (일반·고급·희귀·영웅·전설)
+
+■ 드롭 가중치 조정
+- Lil Uzi Vert’s Lil' SMG (이색): 드롭 가중치 2.4 → 1
+- 센티널 펌프 액션 산탄총 (전설): 드롭 가중치 1 → 2
+- 에이셉 라키의 충격 로켓 (이색): 드롭 가중치 3 → 1
+
+출처: FN Api(https://fn-api.cc)가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 이전 상태와 비교해 자동으로 만든 비공식 피드입니다. Epic Games와 관련이 없으며 공식 패치 노트가 아닙니다.
+무기 이름은 게임에 들어 있는 공식 한국어 번역을 사용합니다.</description><category>배틀로얄 게임플레이</category><category>핫픽스</category><category>steam-card-type:12</category><enclosure url="https://cdn.fn-api.cc/seasons/bg/43.jpg" type="image/jpeg" length="0" /></item><item><title>포트나이트 인피니트: 승리는 시작일 뿐입니다</title><link>https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=ko</link><guid isPermaLink="false">fortnite-news-fortnite-infinite-victory-is-only-the-beginning</guid><pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate><description>배틀로얄의 다음 시대가 왔습니다. 배틀로얄 매치를 승리하고 인피니트가 되세요. 이전 매치를 승리로 이끈 장비와 함께 실시간 매치의 한가운데에 뛰어드세요. 새로운 매치에 착륙하면 신규 배리어 베이 맵을 가로지르는 충격파가 발생합니다. 게임 내 가장 강력한 장비인 인피니트 등급 무기를 잠금 해제하세요. 찾는 사람이 임자입니다. 다시 승리하여 다음으로 계속하세요.
 빌드 제로 배틀로얄 1인칭 기간 한정 모드
 사상 최초, 배틀로얄에 완전한 1인칭으로서 뛰어드세요. 배틀로얄 1인칭은 플레이어가 무기 바로 뒤에 서는 새로운 빌드 제로 게임 모드입니다. 조준하고, 엄폐물로 슬라이딩하고, 난간을 뛰어넘으며, 완전히 새로운 시점에서 인피니트가 되세요.
 배리어 베이에 오신 것을 환영합니다</description><category>배틀로얄 게임플레이</category><category>뉴스</category><category>steam-featured</category><enclosure url="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmx9b4p521rxi07o1uvultfl0" type="image/jpeg" length="0" /></item><item><title>Custom player character outfits are coming to UEFN</title><link>https://www.fortnite.com/news/custom-player-character-outfits-are-coming-to-uefn?lang=ko</link><guid isPermaLink="false">fortnite-news-custom-player-character-outfits-are-coming-to-uefn</guid><pubDate>Wed, 02 Dec 2026 02:59:59 +0000</pubDate><description>Starting December 5, you can create custom player character outfits in Unreal Editor for Fortnite (UEFN), so you can build games around your own heroes, mascots, and protagonists. Generate Fortnite-ready characters from prompts and reference images with the new Unreal Canvas, or import your own character mesh skinned to the Fortnite skeleton.
