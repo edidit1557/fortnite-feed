@@ -13,7 +13,9 @@ on:
       - "data/config.json"
       - "requirements.txt"
   schedule:
-    - cron: "17 * * * *"
+    # Every 30 minutes, off the busy top of the hour. GitHub often starts scheduled runs late;
+    # a run that finds FN Api still loading a new build skips and leaves the feed as it is.
+    - cron: "17,47 * * * *"
 
 permissions:
   contents: write
