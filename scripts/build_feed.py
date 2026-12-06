@@ -177,13 +177,17 @@ def parse_time(value: str) -> datetime:
 # --------------------------------------------------------------------------- #
 # Upstream data
 # --------------------------------------------------------------------------- #
-def current_build(api: FnApi) -> dict[str, str]:
+def current_build(api: FnApi) -> dict[str, Any]:
+    """The game build FN Api serves. While FN Api is still loading a new build (complete=False)
+    the run goes ahead with what is there ("partial"); weapon records it does not have yet are
+    left out and filled in by a later run (see weapon_infos and fill_in_update)."""
     status = api.json("status")
     dataset = status.get("dataset") or {}
-    if not status.get("ready") or dataset.get("complete") is False:
+    if not status.get("ready"):
         raise SkipRun(f"FN Api is not ready (ready={status.get('ready')}, complete={dataset.get('complete')})")
     version = api.json("version")
-    return {"build": str(version["gameVersion"]), "version": str(version.get("cleanBuild") or version["gameVersion"])}
+    return {"build": str(version["gameVersion"]), "version": str(version.get("cleanBuild") or version["gameVersion"]),
+            "partial": dataset.get("complete") is False}
 
 
 def fetch_hotfixes(api: FnApi, filename: str, previous_count: int | None):
@@ -257,7 +261,15 @@ def is_weapon(record: dict[str, Any]) -> bool:
     return record.get("type") == "FortWeaponMeleeItemDefinition"
 
 
-def weapon_infos(api: FnApi, item_ids: set[str], cached: dict[str, dict[str, Any]], build: str) -> dict[str, dict[str, Any]]:
+def weapon_infos(api: FnApi, item_ids: set[str], cached: dict[str, dict[str, Any]], build: str,
+                 partial: bool = False) -> dict[str, dict[str, Any]]:
+    """Weapon record per item, cached per build.
+
+    A record FN Api lacks is final ("not a tracked weapon") only once its dataset is complete.
+    While it is still loading (``partial``), the item keeps its previous build's record if it has
+    one, so a weapon does not look vaulted; an item never seen before is marked ``pending``:
+    left out of this run and fetched again next run. Neither is cached as final for this build.
+    """
     infos: dict[str, dict[str, Any]] = {}
     for item_id in sorted(item_ids):
         entry = cached.get(item_id)
@@ -267,8 +279,15 @@ def weapon_infos(api: FnApi, item_ids: set[str], cached: dict[str, dict[str, Any
         try:
             record = api.data(f"weapons/{quote(item_id, safe='')}")
         except FnApiError as exc:
-            log.warning("No weapon record for %s (%s); not tracked", item_id, exc)
-            infos[item_id] = {"name": item_id, "weapon": False, "icon": None, "build": build}
+            if partial and entry and "icon" in entry and not entry.get("pending"):
+                log.info("No weapon record for %s yet (FN Api still loading); using the previous build's", item_id)
+                infos[item_id] = dict(entry)  # its older "build" makes the next run fetch it again
+            elif partial:
+                log.info("No weapon record for %s yet (FN Api still loading); added once it has one", item_id)
+                infos[item_id] = {"name": item_id, "weapon": False, "pending": True, "build": build}
+            else:
+                log.warning("No weapon record for %s (%s); not tracked", item_id, exc)
+                infos[item_id] = {"name": item_id, "weapon": False, "icon": None, "build": build}
             continue
         stats = record.get("stats") or {}
         infos[item_id] = {
@@ -756,6 +775,49 @@ def merge_backfill(items: list[dict[str, str]], backfill: list[dict[str, str]]) 
     return merged + list(by_guid.values())
 
 
+def update_record(build: str, guid: str, loot_diff: dict[str, Any], stat_diff: list, sources_diff: dict[str, list[str]] | None,
+                  infos: dict[str, dict[str, Any]], names_ko: dict[str, str | None]) -> dict[str, Any]:
+    """What is needed to rewrite a build's update entry later: its diff, and the names, icons and
+    tiers of the weapons in it (their records may be gone from state by then)."""
+    ids = set(loot_diff["added"]) | set(loot_diff["removed"]) | {c[0] for c in loot_diff["weight"]} | {c[0] for c in stat_diff}
+    return {
+        "build": build, "guid": guid,
+        "loot": {"added": list(loot_diff["added"]), "removed": list(loot_diff["removed"]),
+                 "weight": [list(c) for c in loot_diff["weight"]]},
+        "stats": [list(c) for c in stat_diff],
+        "sources": sources_diff or {"added": [], "removed": []},
+        "infos": {i: infos[i] for i in sorted(ids) if i in infos},
+        "names": {i: names_ko.get(i) for i in sorted(ids)},
+    }
+
+
+def fill_in_update(state: dict[str, Any], items: list[dict[str, Any]], build: dict[str, Any], fill_ins: list[str],
+                   infos: dict[str, dict[str, Any]], names_ko: dict[str, str | None], now: str) -> str:
+    """Weapons FN Api had no record for when the build's update entry was written (it was still
+    loading the build) and that it has now: add them to that entry as additions, rather than
+    reporting them as a hotfix. With no update entry for the build yet, write one."""
+    record = state.get("update_entry") if (state.get("update_entry") or {}).get("build") == build["build"] else None
+    item = next((i for i in items if record and i.get("guid") == record["guid"]), None)
+    if record and item:
+        record["loot"]["added"] = sorted(set(record["loot"]["added"]) | set(fill_ins))
+        record["infos"].update({i: infos[i] for i in fill_ins})
+        record["names"].update({i: names_ko.get(i) for i in fill_ins})
+        args = (record["loot"], record["stats"], record["infos"], record["names"], record["sources"])
+        title, description = build_item_text(build["version"], *args, kind="update")
+        item.update(title=title, description=description, detail=build_item_detail(*args))
+        log.info("Added %s to the v%s update entry (FN Api had no record for them before)", ", ".join(fill_ins), build["version"])
+        return title
+    loot = {"added": sorted(fill_ins), "removed": [], "weight": []}
+    title, description = build_item_text(build["version"], loot, [], infos, names_ko, None, "update")
+    page = next_page(items, state["page_counters"], build["version"])
+    item = make_item(title, description, now, json.dumps([build["build"], "fill-in", loot], sort_keys=True),
+                     build["version"], page, build_item_detail(loot, [], infos, names_ko), "update")
+    items.append(item)
+    state["update_entry"] = update_record(build["build"], item["guid"], loot, [], None, infos, names_ko)
+    log.info("New feed entry (weapons FN Api had no record for before): %s", title)
+    return title
+
+
 def write_job_summary(lines: list[str]) -> None:
     """Show what this run tracked on the GitHub Actions run page."""
     path = os.getenv("GITHUB_STEP_SUMMARY")
@@ -775,7 +837,7 @@ def main() -> int:
     api = FnApi()
 
     build = current_build(api)
-    log.info("Fortnite build %s", build["build"])
+    log.info("Fortnite build %s%s", build["build"], " (FN Api still loading it: using what is there)" if build["partial"] else "")
     ops = fetch_hotfixes(api, config["hotfix_file"], state.get("hotfix_ops"))
 
     # Shipped tables only change with a build, so loot sources and shipped rows are
@@ -797,11 +859,17 @@ def main() -> int:
     log.info("Loot sources: %s", ", ".join(s["plugin"] for s in sources))
 
     loot_all = live_loot(cache["loot_rows"], ops)
-    infos = weapon_infos(api, set(loot_all) | set(state["loot"]), state["weapons"], build["build"])
+    infos = weapon_infos(api, set(loot_all) | set(state["loot"]), state["weapons"], build["build"], build["partial"])
     loot = {item: weight for item, weight in loot_all.items() if infos.get(item, {}).get("weapon")}
     log.info("Season loot: %d weapons (%d items before filtering)", len(loot), len(loot_all))
 
     same_build = state.get("build") == build["build"]
+    # Items FN Api had no record for in an earlier run of this build (it was still loading)
+    fill = state.get("fill") or {}
+    was_pending = set(fill.get("pending") or []) if same_build and fill.get("build") == build["build"] else set()
+    pending = sorted(item for item in loot_all if infos.get(item, {}).get("pending"))
+    if pending:
+        log.info("Waiting for FN Api records of: %s", ", ".join(pending))
     check_data_gap(state["loot"], loot, same_build)
     tracked = {item: infos[item] for item in loot}
     stats = weapon_stats(api, ops, tracked, cache["stat_rows"])
@@ -826,24 +894,34 @@ def main() -> int:
     else:
         loot_diff = diff_loot(state["loot"], loot)
         stat_diff = diff_stats(state["stats"], stats)
-        if any(loot_diff.values()) or stat_diff:
-            changed = set(loot_diff["added"]) | set(loot_diff["removed"])
-            changed |= {c[0] for c in loot_diff["weight"]} | {c[0] for c in stat_diff}
+        # Weapons that were only waiting for their FN Api record belong to the build's update.
+        fill_ins = sorted(set(loot_diff["added"]) & was_pending)
+        loot_diff["added"] = [item for item in loot_diff["added"] if item not in was_pending]
+        changed = set(loot_diff["added"]) | set(loot_diff["removed"]) | set(fill_ins)
+        changed |= {c[0] for c in loot_diff["weight"]} | {c[0] for c in stat_diff}
+        names_ko: dict[str, str | None] = {}
+        if changed:
             resolver = KoNameResolver(api, KO_NAMES_PATH, LOCRES_CACHE, build["build"])
             names_ko = resolver.resolve(
                 {item: {"name": infos[item]["name"], "path": infos[item].get("path")} for item in changed}
             )
             resolver.save()
+        if fill_ins:
+            entry_title = fill_in_update(state, items, build, fill_ins, infos, names_ko, now)
+        if any(loot_diff.values()) or stat_diff:
             # A change found right after a new game build is an update; on the same build, a hotfix.
             kind = "hotfix" if same_build else "update"
             title, description = build_item_text(build["version"], loot_diff, stat_diff, infos, names_ko, sources_diff, kind)
             detail = build_item_detail(loot_diff, stat_diff, infos, names_ko, sources_diff)
             digest = json.dumps([build["build"], loot_diff, stat_diff], sort_keys=True)
             page = next_page(items, state["page_counters"], build["version"])
-            items.append(make_item(title, description, now, digest, build["version"], page, detail, kind))
+            item = make_item(title, description, now, digest, build["version"], page, detail, kind)
+            items.append(item)
+            if kind == "update":
+                state["update_entry"] = update_record(build["build"], item["guid"], loot_diff, stat_diff, sources_diff, infos, names_ko)
             entry_title = title
             log.info("New feed entry: %s", title)
-        else:
+        elif not fill_ins:
             log.info("No season loot or weapon stat changes")
         if any(sources_diff.values()):
             log.info("Loot sources changed: %s", sources_diff)
@@ -860,6 +938,8 @@ def main() -> int:
         f"### Fortnite v{build['version']}",
         f"- 전리품 테이블: {plugin_list}",
         f"- 추적 무기: {len(loot)}종, 스탯: {len(stats)}종, 핫픽스 줄: {len(ops)}",
+        *([f"- FN Api가 아직 불러오는 중: 기록 없는 항목 {len(pending)}개는 나중에 채움 ({', '.join(pending)})"] if pending
+          else (["- FN Api가 아직 불러오는 중이지만 필요한 무기 기록은 모두 있음"] if build["partial"] else [])),
         f"- 결과: {entry_title or ('기준 데이터 저장' if not state['loot'] else '변경 없음')}",
         f"- 포트나이트 소식: {len(site_news)}개 (새 소식 {len(new_news)}개)",
     ])
@@ -880,6 +960,8 @@ def main() -> int:
             "weapons": {k: v for k, v in sorted(infos.items()) if k in loot_all or k in removed},
             "items": sorted(items, key=lambda item: item["published"], reverse=True)[:MAX_ITEMS],
             "site_news": site_news,
+            # Loot items with no FN Api record yet; a later run of this build adds the weapons among them.
+            "fill": {"build": build["build"], "pending": pending},
         }
     )
     feed_bytes = make_feed(state["items"] + site_news_items(site_news), cache.get("seasons"))

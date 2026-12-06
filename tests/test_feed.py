@@ -86,6 +86,78 @@ class FakeApi:
         return self.assets[params["path"]]
 
 
+class RecordApi:
+    """FN Api stand-in for status/version and weapons/<id> records."""
+
+    def __init__(self, records=None, status=None):
+        self.records = records or {}
+        self.status = status or {"ready": True, "dataset": {"complete": True}}
+
+    def json(self, endpoint, **params):
+        if endpoint == "status":
+            return self.status
+        if endpoint == "version":
+            return {"gameVersion": "++Fortnite+Release-44.00-CL-1", "cleanBuild": "44.00"}
+        raise KeyError(endpoint)
+
+    def data(self, endpoint, **params):
+        item = endpoint.split("/", 1)[1]
+        if item not in self.records:
+            raise bf.FnApiError(f"{endpoint} returned 404")
+        return self.records[item]
+
+
+class PartialDatasetTests(unittest.TestCase):
+    """FN Api still loading a new build (complete=False): use what is there, fill in the rest later."""
+
+    def test_incomplete_dataset_runs_partial_but_not_ready_still_skips(self):
+        build = bf.current_build(RecordApi(status={"ready": True, "dataset": {"complete": False}}))
+        self.assertEqual((build["version"], build["partial"]), ("44.00", True))
+        self.assertFalse(bf.current_build(RecordApi())["partial"])
+        with self.assertRaises(bf.SkipRun):
+            bf.current_build(RecordApi(status={"ready": False, "dataset": {}}))
+
+    def test_missing_records_are_not_final_while_partial(self):
+        old = {"name": "Old", "icon": "o.png", "weapon": True, "stat_table": "T", "stat_row": "R", "build": "B43"}
+        api = RecordApi({"WID_Known": {"name": "Known", "images": {"icon": "k.png"}, "category": "Rifle", "stats": {}}})
+        infos = bf.weapon_infos(api, {"WID_Known", "WID_Old", "WID_New"}, {"WID_Old": old}, "B44", partial=True)
+        self.assertTrue(infos["WID_Known"]["weapon"])
+        self.assertEqual(infos["WID_Old"]["build"], "B43", "keeps last build's record, so it is not reported as vaulted")
+        self.assertTrue(infos["WID_Old"]["weapon"])
+        self.assertTrue(infos["WID_New"]["pending"])
+        self.assertNotIn("icon", infos["WID_New"], "a pending item is fetched again next run")
+        again = bf.weapon_infos(api, {"WID_New"}, infos, "B44", partial=False)
+        self.assertEqual(again["WID_New"], {"name": "WID_New", "weapon": False, "icon": None, "build": "B44"},
+                         "once FN Api is complete, a missing record is final")
+
+    def test_fill_ins_join_the_builds_update_entry(self):
+        build = {"build": "B44", "version": "44.00", "partial": False}
+        infos = {
+            "WID_A": {"name": "A", "icon": "a.png", "rarity": "Rare", "weapon": True},
+            "WID_B": {"name": "B", "icon": "b.png", "rarity": "Epic", "weapon": True},
+        }
+        names = {"WID_A": "무기 A", "WID_B": "무기 B"}
+        loot_diff = {"added": ["WID_A"], "removed": [], "weight": []}
+        title, description = bf.build_item_text("44.00", loot_diff, [], infos, names, None, "update")
+        item = bf.make_item(title, description, "2026-12-06T00:00:00Z", "k", "44.00", 1,
+                            bf.build_item_detail(loot_diff, [], infos, names), "update")
+        state = {"page_counters": {"44.00": 1},
+                 "update_entry": bf.update_record("B44", item["guid"], loot_diff, [], None, infos, names)}
+        items = [item]
+        bf.fill_in_update(state, items, build, ["WID_B"], infos, names, "2026-12-06T01:00:00Z")
+        self.assertEqual(len(items), 1, "no separate hotfix entry")
+        self.assertIn("전리품 추가 2종", items[0]["title"])
+        self.assertEqual(items[0]["guid"], item["guid"])
+        self.assertEqual(items[0]["published"], "2026-12-06T00:00:00Z")
+        self.assertEqual({c["name"] for c in items[0]["detail"]["groups"][0]["cards"]}, {"무기 A", "무기 B"})
+
+        other = {"page_counters": {}}
+        fresh: list = []
+        bf.fill_in_update(other, fresh, build, ["WID_B"], infos, names, "2026-12-06T01:00:00Z")
+        self.assertEqual((fresh[0]["kind"], fresh[0]["page"]), ("update", 1), "no update entry yet: one is written")
+        self.assertEqual(other["update_entry"]["guid"], fresh[0]["guid"])
+
+
 class SeasonLootTests(unittest.TestCase):
     def test_live_weights_include_hotfixes_and_skip_non_weapons(self):
         asset = [{"Rows": {
