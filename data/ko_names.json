@@ -109,6 +109,21 @@
     "ko": "스트라이커 돌격소총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Assault_Flintlock_Athena_R": {
+    "en": "Bundlebuss Repeater Rifle",
+    "ko": "번들버스 리피터 소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_Flintlock_Athena_SR": {
+    "en": "Bundlebuss Repeater Rifle",
+    "ko": "번들버스 리피터 소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_Flintlock_Athena_UC": {
+    "en": "Bundlebuss Repeater Rifle",
+    "ko": "번들버스 리피터 소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Assault_Flintlock_Athena_UR": {
     "en": "Amplified Bundlebuss Repeater Rifle",
     "ko": "증폭 번들버스 리피터 소총",
@@ -134,10 +149,85 @@
     "ko": "해머 돌격소총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Assault_Heavy_Recoil_Athena_SR": {
+    "en": "Hammer Assault Rifle",
+    "ko": "해머 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_Heavy_Recoil_Athena_UC": {
+    "en": "Hammer Assault Rifle",
+    "ko": "해머 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_Heavy_Recoil_Athena_VR": {
+    "en": "Hammer Assault Rifle",
+    "ko": "해머 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Assault_Paprika_DPS_Athena_C": {
     "en": "Modular Striker AR",
     "ko": "모듈식 스트라이커 돌격소총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Assault_TurtlePecan_Crownholder_Athena_C": {
+    "en": "Crown Holder AR",
+    "ko": "크라운 홀더 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_Crownholder_Athena_R": {
+    "en": "Crown Holder AR",
+    "ko": "크라운 홀더 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_Crownholder_Athena_SR": {
+    "en": "Crown Holder AR",
+    "ko": "크라운 홀더 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_Crownholder_Athena_UC": {
+    "en": "Crown Holder AR",
+    "ko": "크라운 홀더 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_Crownholder_Athena_VR": {
+    "en": "Crown Holder AR",
+    "ko": "크라운 홀더 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark": {
+    "en": "Infinite Crown Holder AR",
+    "ko": "인피니트 크라운 홀더 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_C": {
+    "en": "Striker AR",
+    "ko": "스트라이커 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_R": {
+    "en": "Striker AR",
+    "ko": "스트라이커 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_SR": {
+    "en": "Striker AR",
+    "ko": "스트라이커 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_UC": {
+    "en": "Striker AR",
+    "ko": "스트라이커 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_VR": {
+    "en": "Striker AR",
+    "ko": "스트라이커 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X": {
+    "en": "Infinite Striker AR",
+    "ko": "인피니트 스트라이커 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
   },
   "WID_Athena_Apple": {
     "en": "Apple",
@@ -249,6 +339,51 @@
     "ko": "마녀의 빗자루",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_BloomingPledgeFerry_R": {
+    "en": "Gambit's Deck",
+    "ko": "갬빗의 덱",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_BloomingPledgeFerry_SR": {
+    "en": "Gambit's Deck",
+    "ko": "갬빗의 덱",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_BloomingPledgeFerry_UC": {
+    "en": "Gambit's Deck",
+    "ko": "갬빗의 덱",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_BloomingPledgeFerry_VR": {
+    "en": "Gambit's Deck",
+    "ko": "갬빗의 덱",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_BloomingPledgeFerry_X": {
+    "en": "Infinite Gambit's Deck",
+    "ko": "인피니트 갬빗의 덱",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Blooming_Pledge_Rumor_R": {
+    "en": "Stormbreaker",
+    "ko": "스톰브레이커",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Blooming_Pledge_Rumor_SR": {
+    "en": "Stormbreaker",
+    "ko": "스톰브레이커",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Blooming_Pledge_Rumor_UC": {
+    "en": "Stormbreaker",
+    "ko": "스톰브레이커",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Blooming_Pledge_Rumor_VR": {
+    "en": "Stormbreaker",
+    "ko": "스톰브레이커",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Consumable_MeatOnStick_Athena": {
     "en": "Meat on a Stick",
     "ko": "꼬치구이",
@@ -263,6 +398,46 @@
     "en": "Sweeper Shotgun",
     "ko": "청소 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_DMR_TurtlePecan_Thermal_Athena_R": {
+    "en": "Wall Warden DMR",
+    "ko": "벽 수호단 지정사수소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_DMR_TurtlePecan_Thermal_Athena_SR": {
+    "en": "Wall Warden DMR",
+    "ko": "벽 수호단 지정사수소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_DMR_TurtlePecan_Thermal_Athena_UC": {
+    "en": "Wall Warden DMR",
+    "ko": "벽 수호단 지정사수소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_DMR_TurtlePecan_Thermal_Athena_VR": {
+    "en": "Wall Warden DMR",
+    "ko": "벽 수호단 지정사수소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_DMR_TurtlePecan_Thermal_Athena_X": {
+    "en": "Infinite Wall Warden DMR",
+    "ko": "인피니트 벽 수호자 지정사수소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Delilah_Slingshot_HarmlessThrift_Athena_R": {
+    "en": "Usopp's Slingshot",
+    "ko": "우솝의 새총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Delilah_Slingshot_HarmlessThrift_Athena_SR": {
+    "en": "Usopp's Slingshot",
+    "ko": "우솝의 새총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Delilah_Slingshot_HarmlessThrift_Athena_UC": {
+    "en": "Usopp's Slingshot",
+    "ko": "우솝의 새총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
   },
   "WID_Delilah_Slingshot_HarmlessThrift_Athena_UR": {
     "en": "Usopp's Galaxy Slingshot",
@@ -354,6 +529,46 @@
     "ko": "휴대용 권총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Pistol_CorePistol_Athena_R": {
+    "en": "Sidearm Pistol",
+    "ko": "휴대용 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_CorePistol_Athena_SR": {
+    "en": "Sidearm Pistol",
+    "ko": "휴대용 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_CorePistol_Athena_UC": {
+    "en": "Sidearm Pistol",
+    "ko": "휴대용 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_CorePistol_Athena_VR": {
+    "en": "Sidearm Pistol",
+    "ko": "휴대용 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_Flintlock_Athena_C": {
+    "en": "Flint-Knock Pistol",
+    "ko": "화승 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_Flintlock_Athena_R": {
+    "en": "Flint-Knock Pistol",
+    "ko": "화승 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_Flintlock_Athena_UC": {
+    "en": "Flint-Knock Pistol",
+    "ko": "화승 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_Flintlock_Athena_VR": {
+    "en": "Flint-Knock Pistol",
+    "ko": "화승 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Pistol_Flintlock_Athena_X": {
     "en": "Super Flint-Knock Pistol",
     "ko": "슈퍼 화승 권총",
@@ -369,15 +584,55 @@
     "ko": "기관권총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Pistol_Machine_Athena_R": {
+    "en": "Machine SMG",
+    "ko": "기관권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_Machine_Athena_SR": {
+    "en": "Machine SMG",
+    "ko": "기관권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_Machine_Athena_UC": {
+    "en": "Machine SMG",
+    "ko": "기관권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_Machine_Athena_VR": {
+    "en": "Machine SMG",
+    "ko": "기관권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Pistol_Muster_Athena_C": {
     "en": "Tactical Pistol",
     "ko": "전술용 권총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Pistol_Scavenger_Athena_R_Ore_T03": {
+    "en": "Tactical Submachine Gun",
+    "ko": "전술 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_Scavenger_Athena_SR_Ore_T03": {
+    "en": "Tactical Submachine Gun",
+    "ko": "전술 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Pistol_Scavenger_Athena_UC_Ore_T03": {
+    "en": "Tactical Submachine Gun",
+    "ko": "전술 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Pistol_Scavenger_Athena_UR_Ore_T03": {
     "en": "Throttled Tactical Submachine Gun",
     "ko": "스로틀 전술 기관단총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Pistol_Scavenger_Athena_VR_Ore_T03": {
+    "en": "Tactical Submachine Gun",
+    "ko": "전술 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
   },
   "WID_PurpleDrool_Athena_M_BossVersion": {
     "en": "Special Buggy Ball",
@@ -404,6 +659,36 @@
     "ko": "표식 본래틀러 기관단총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_SMG_FirePetal_Athena_C": {
+    "en": "Veiled Precision SMG",
+    "ko": "베일의 정밀 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_SMG_FirePetal_Athena_IX": {
+    "en": "Infinite Veiled Precision SMG",
+    "ko": "인피니트 베일의 정밀 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_SMG_FirePetal_Athena_R": {
+    "en": "Veiled Precision SMG",
+    "ko": "베일의 정밀 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_SMG_FirePetal_Athena_SR": {
+    "en": "Veiled Precision SMG",
+    "ko": "베일의 정밀 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_SMG_FirePetal_Athena_UC": {
+    "en": "Veiled Precision SMG",
+    "ko": "베일의 정밀 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_SMG_FirePetal_Athena_VR": {
+    "en": "Veiled Precision SMG",
+    "ko": "베일의 정밀 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Shotgun_Auto_FeralCorgiPap_Athena_R": {
     "en": "Frenzy Auto Shotgun",
     "ko": "프렌지 자동 산탄총",
@@ -429,10 +714,30 @@
     "ko": "프렌지 자동 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Shotgun_Auto_Paprika_HS_Athena_UR_Boss": {
+    "en": "Oscar's Frenzy Auto Shotgun",
+    "ko": "오스카의 프렌지 자동 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Shotgun_Auto_Paprika_HS_Athena_VR": {
     "en": "Frenzy Auto Shotgun",
     "ko": "프렌지 자동 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Break_Flintlock_Athena_R": {
+    "en": "Gilded Dragoon Shotgun",
+    "ko": "도금 드라군 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_Break_Flintlock_Athena_SR": {
+    "en": "Gilded Dragoon Shotgun",
+    "ko": "도금 드라군 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_Break_Flintlock_Athena_UC": {
+    "en": "Gilded Dragoon Shotgun",
+    "ko": "도금 드라군 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
   },
   "WID_Shotgun_Break_Flintlock_Athena_UR": {
     "en": "Headhunter Gilded Dragoon Shotgun",
@@ -469,15 +774,60 @@
     "ko": "자동 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Shotgun_LoopSiphon_Athena_C": {
+    "en": "Knock Tally Shotgun",
+    "ko": "녹 탤리 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_LoopSiphon_Athena_R": {
+    "en": "Knock Tally Shotgun",
+    "ko": "녹 탤리 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_LoopSiphon_Athena_SR": {
+    "en": "Knock Tally Shotgun",
+    "ko": "녹 탤리 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_LoopSiphon_Athena_UC": {
+    "en": "Knock Tally Shotgun",
+    "ko": "녹 탤리 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_LoopSiphon_Athena_VR": {
+    "en": "Knock Tally Shotgun",
+    "ko": "녹 탤리 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_LoopSiphon_Athena_X": {
+    "en": "Infinite Knock Tally Shotgun",
+    "ko": "인피니트 녹 탤리 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Shotgun_Pump_FirePetal_Athena_C": {
     "en": "Sentinel Pump Shotgun",
     "ko": "센티널 펌프 액션 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Shotgun_Pump_FirePetal_Athena_R": {
+    "en": "Sentinel Pump Shotgun",
+    "ko": "센티널 펌프 액션 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_Shotgun_Pump_FirePetal_Athena_SR": {
     "en": "Sentinel Pump Shotgun",
     "ko": "센티널 펌프 액션 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_Shotgun_Pump_FirePetal_Athena_UC": {
+    "en": "Sentinel Pump Shotgun",
+    "ko": "센티널 펌프 액션 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_Pump_FirePetal_Athena_VR": {
+    "en": "Sentinel Pump Shotgun",
+    "ko": "센티널 펌프 액션 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
   },
   "WID_Shotgun_Standard_Athena_X": {
     "en": "Overpowered Pump Shotgun",
@@ -509,6 +859,36 @@
     "ko": "레버 액션 산탄총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_C": {
+    "en": "Thunder Shotgun",
+    "ko": "천둥 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_R": {
+    "en": "Thunder Shotgun",
+    "ko": "천둥 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_SR": {
+    "en": "Thunder Shotgun",
+    "ko": "천둥 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_UC": {
+    "en": "Thunder Shotgun",
+    "ko": "천둥 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_VR": {
+    "en": "Thunder Shotgun",
+    "ko": "천둥 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_X": {
+    "en": "Infinite Thunder Shotgun",
+    "ko": "인피니트 천둥 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
   "WID_ShowmanZap_GumboGroove": {
     "en": "Freddy's Nightmare",
     "ko": "프레디의 악몽",
@@ -523,6 +903,156 @@
     "en": "Smoke Cloud",
     "ko": "연기구름 ",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_TurtlePecan_Fang_Pistol_C": {
+    "en": "Lancehead Pistol",
+    "ko": "랜스헤드 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_Fang_Pistol_R": {
+    "en": "Lancehead Pistol",
+    "ko": "랜스헤드 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_Fang_Pistol_SR": {
+    "en": "Lancehead Pistol",
+    "ko": "랜스헤드 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_Fang_Pistol_UC": {
+    "en": "Lancehead Pistol",
+    "ko": "랜스헤드 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_Fang_Pistol_VR": {
+    "en": "Lancehead Pistol",
+    "ko": "랜스헤드 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_Fang_Pistol_X": {
+    "en": "Infinite Lancehead Pistol",
+    "ko": "인피니트 랜스헤드 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_FastAR_C": {
+    "en": "Shield Breaker AR",
+    "ko": "보호막 파괴 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_FastAR_R": {
+    "en": "Shield Breaker AR",
+    "ko": "보호막 파괴 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_FastAR_SR": {
+    "en": "Shield Breaker AR",
+    "ko": "보호막 파괴 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_FastAR_UC": {
+    "en": "Shield Breaker AR",
+    "ko": "보호막 파괴 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_FastAR_VR": {
+    "en": "Shield Breaker AR",
+    "ko": "보호막 파괴 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_FastAR_X_EMP": {
+    "en": "Infinite Shield Breaker AR",
+    "ko": "인피니트 보호막 파괴 돌격소총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_HammerDownSMG_Athena_C": {
+    "en": "Stampede SMG",
+    "ko": "스탬피드 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_HammerDownSMG_Athena_R": {
+    "en": "Stampede SMG",
+    "ko": "스탬피드 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_HammerDownSMG_Athena_SR": {
+    "en": "Stampede SMG",
+    "ko": "스탬피드 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_HammerDownSMG_Athena_UC": {
+    "en": "Stampede SMG",
+    "ko": "스탬피드 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_HammerDownSMG_Athena_VR": {
+    "en": "Stampede SMG",
+    "ko": "스탬피드 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_HammerDownSMG_Athena_X": {
+    "en": "Infinite Stampede SMG",
+    "ko": "인피니트 스탬피드 기관단총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_LastGaspPistol_C": {
+    "en": "Last Gasp Pistol",
+    "ko": "마지막 숨결 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_LastGaspPistol_EX": {
+    "en": "Infinite Last Gasp Pistol",
+    "ko": "인피니트 마지막 숨결 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_LastGaspPistol_R": {
+    "en": "Last Gasp Pistol",
+    "ko": "마지막 숨결 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_LastGaspPistol_SR": {
+    "en": "Last Gasp Pistol",
+    "ko": "마지막 숨결 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_LastGaspPistol_UC": {
+    "en": "Last Gasp Pistol",
+    "ko": "마지막 숨결 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_LastGaspPistol_VR": {
+    "en": "Last Gasp Pistol",
+    "ko": "마지막 숨결 권총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_RicochetSlugShotgun_Athena_C": {
+    "en": "Shatterpoint Shotgun",
+    "ko": "섀터포인트 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_RicochetSlugShotgun_Athena_R": {
+    "en": "Shatterpoint Shotgun",
+    "ko": "섀터포인트 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_RicochetSlugShotgun_Athena_SR": {
+    "en": "Shatterpoint Shotgun",
+    "ko": "섀터포인트 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_RicochetSlugShotgun_Athena_UC": {
+    "en": "Shatterpoint Shotgun",
+    "ko": "섀터포인트 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_RicochetSlugShotgun_Athena_VR": {
+    "en": "Shatterpoint Shotgun",
+    "ko": "섀터포인트 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
+  },
+  "WID_TurtlePecan_RicochetSlugShotgun_Athena_X": {
+    "en": "Infinite Shatterpoint Shotgun",
+    "ko": "인피니트 섀터포인트 산탄총",
+    "checked": "++Fortnite+Release-44.00-CL-61084164"
   },
   "WID_VampireStake_Shotgun_R": {
     "en": "Wood Stake Shotgun",
