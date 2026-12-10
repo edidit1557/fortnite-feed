@@ -21085,8 +21085,1255 @@
   "build": "++Fortnite+Release-44.00-CL-61084164",
   "pending": []
  },
- "hotfix_ops": 385,
+ "hotfix_ops": 734,
  "items": [
+  {
+   "description": "포트나이트 v44.00 배틀로얄 게임플레이 변경 사항\n\n■ 무기 스탯 변경\n- 랜스헤드 권총 [고급]: 근거리 피해량 17 → 18, 중거리 피해량 15.3 → 16.2, 원거리 피해량 12.75 → 13.5, 최대 사거리 피해량 8.5 → 9, 근거리 건축물 피해량 13 → 14, 중거리 건축물 피해량 13 → 14, 원거리 건축물 피해량 13 → 14, 최대 사거리 건축물 피해량 13 → 14\n- 랜스헤드 권총 [영웅]: 근거리 피해량 19 → 20, 중거리 피해량 17.1 → 18, 원거리 피해량 14.25 → 15, 최대 사거리 피해량 9.5 → 10, 근거리 건축물 피해량 15 → 16, 중거리 건축물 피해량 15 → 16, 원거리 건축물 피해량 15 → 16, 최대 사거리 건축물 피해량 15 → 16\n- 랜스헤드 권총 [일반]: 근거리 피해량 16 → 17, 중거리 피해량 14.4 → 15.3, 원거리 피해량 12 → 12.75, 최대 사거리 피해량 8 → 8.5, 근거리 건축물 피해량 13 → 14, 중거리 건축물 피해량 13 → 14, 원거리 건축물 피해량 13 → 14, 최대 사거리 건축물 피해량 13 → 14\n- 랜스헤드 권총 [전설]: 근거리 피해량 20 → 21, 중거리 피해량 18 → 18.9, 원거리 피해량 15 → 15.75, 최대 사거리 피해량 10 → 10.5, 근거리 건축물 피해량 15 → 17, 중거리 건축물 피해량 15 → 17, 원거리 건축물 피해량 15 → 17, 최대 사거리 건축물 피해량 15 → 17\n- 랜스헤드 권총 [희귀]: 근거리 피해량 18 → 19, 중거리 피해량 16.2 → 17.1, 원거리 피해량 13.5 → 14.25, 최대 사거리 피해량 9 → 9.5, 근거리 건축물 피해량 14 → 15, 중거리 건축물 피해량 14 → 15, 원거리 건축물 피해량 14 → 15, 최대 사거리 건축물 피해량 14 → 15\n- 벽 수호단 지정사수소총 [고급]: 근거리 피해량 55 → 53, 중거리 피해량 52.25 → 50.88, 원거리 피해량 49.5 → 48.76, 최대 사거리 피해량 46.75 → 46.64\n- 벽 수호단 지정사수소총 [영웅]: 근거리 피해량 61 → 59, 중거리 피해량 57.95 → 56.64, 원거리 피해량 54.9 → 54.28, 최대 사거리 피해량 51.85 → 51.92\n- 벽 수호단 지정사수소총 [전설]: 근거리 피해량 64 → 62, 중거리 피해량 60.8 → 59.52, 원거리 피해량 57.6 → 57.04, 최대 사거리 피해량 54.4 → 54.56\n- 벽 수호단 지정사수소총 [희귀]: 근거리 피해량 58 → 56, 중거리 피해량 55.1 → 53.76, 원거리 피해량 52.2 → 51.52, 최대 사거리 피해량 49.3 → 49.28\n- 보호막 파괴 돌격소총 [고급]: 근거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11\n- 보호막 파괴 돌격소총 [영웅]: 근거리 건축물 피해량 11 → 13, 중거리 건축물 피해량 11 → 13, 원거리 건축물 피해량 11 → 13, 최대 사거리 건축물 피해량 11 → 13\n- 보호막 파괴 돌격소총 [일반]: 근거리 건축물 피해량 9 → 10, 중거리 건축물 피해량 9 → 10, 원거리 건축물 피해량 9 → 10, 최대 사거리 건축물 피해량 9 → 10\n- 보호막 파괴 돌격소총 [전설]: 근거리 건축물 피해량 11 → 13, 중거리 건축물 피해량 11 → 13, 원거리 건축물 피해량 11 → 13, 최대 사거리 건축물 피해량 11 → 13\n- 보호막 파괴 돌격소총 [희귀]: 근거리 건축물 피해량 10 → 12, 중거리 건축물 피해량 10 → 12, 원거리 건축물 피해량 10 → 12, 최대 사거리 건축물 피해량 10 → 12\n- 스탬피드 기관단총 [영웅]: 근거리 피해량 14 → 15, 중거리 피해량 9.8 → 10.5, 원거리 피해량 7.7 → 8.25, 최대 사거리 피해량 7 → 7.5, 근거리 건축물 피해량 11 → 12, 중거리 건축물 피해량 11 → 12, 원거리 건축물 피해량 11 → 12, 최대 사거리 건축물 피해량 11 → 12\n- 스탬피드 기관단총 [일반]: 근거리 피해량 12 → 13, 중거리 피해량 8.4 → 9.1, 원거리 피해량 6.6 → 7.15, 최대 사거리 피해량 6 → 6.5, 근거리 건축물 피해량 9 → 10, 중거리 건축물 피해량 9 → 10, 원거리 건축물 피해량 9 → 10, 최대 사거리 건축물 피해량 9 → 10\n- 스탬피드 기관단총 [전설]: 근거리 건축물 피해량 11 → 12, 중거리 건축물 피해량 11 → 12, 원거리 건축물 피해량 11 → 12, 최대 사거리 건축물 피해량 11 → 12\n- 스탬피드 기관단총 [희귀]: 근거리 피해량 13 → 14, 중거리 피해량 9.1 → 9.8, 원거리 피해량 7.15 → 7.7, 최대 사거리 피해량 6.5 → 7, 근거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11\n- 인피니트 랜스헤드 권총 [이색]: 근거리 건축물 피해량 450 → 280, 중거리 건축물 피해량 250 → 140, 원거리 건축물 피해량 75 → 70, 최대 사거리 건축물 피해량 50 → 70\n- 인피니트 마지막 숨결 권총: 근거리 피해량 14 → 13, 중거리 피해량 14 → 13, 원거리 피해량 13 → 12, 최대 사거리 피해량 12 → 11, 헤드샷 배율 1.85 → 1.75, 취약 부위 배율 1.85 → 1.75\n- 외 9건\n\n출처: FN Api(https://fn-api.cc)가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 이전 상태와 비교해 자동으로 만든 비공식 피드입니다. Epic Games와 관련이 없으며 공식 패치 노트가 아닙니다.\n무기 이름은 게임에 들어 있는 공식 한국어 번역을 사용합니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "17",
+          "before": "16",
+          "effect": "buff",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "15.3",
+          "before": "14.4",
+          "effect": "buff",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "12.75",
+          "before": "12",
+          "effect": "buff",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "8.5",
+          "before": "8",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "14",
+          "before": "13",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "14",
+          "before": "13",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "14",
+          "before": "13",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "14",
+          "before": "13",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_c/icon.png",
+        "name": "랜스헤드 권총",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "18",
+          "before": "17",
+          "effect": "buff",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "16.2",
+          "before": "15.3",
+          "effect": "buff",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "13.5",
+          "before": "12.75",
+          "effect": "buff",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "9",
+          "before": "8.5",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "14",
+          "before": "13",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "14",
+          "before": "13",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "14",
+          "before": "13",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "14",
+          "before": "13",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_uc/icon.png",
+        "name": "랜스헤드 권총",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "19",
+          "before": "18",
+          "effect": "buff",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "17.1",
+          "before": "16.2",
+          "effect": "buff",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "14.25",
+          "before": "13.5",
+          "effect": "buff",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "9.5",
+          "before": "9",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "15",
+          "before": "14",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "15",
+          "before": "14",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "15",
+          "before": "14",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "15",
+          "before": "14",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_r/icon.png",
+        "name": "랜스헤드 권총",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "20",
+          "before": "19",
+          "effect": "buff",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "18",
+          "before": "17.1",
+          "effect": "buff",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "15",
+          "before": "14.25",
+          "effect": "buff",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "10",
+          "before": "9.5",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "16",
+          "before": "15",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "16",
+          "before": "15",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "16",
+          "before": "15",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "16",
+          "before": "15",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_vr/icon.png",
+        "name": "랜스헤드 권총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "21",
+          "before": "20",
+          "effect": "buff",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "18.9",
+          "before": "18",
+          "effect": "buff",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "15.75",
+          "before": "15",
+          "effect": "buff",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "10.5",
+          "before": "10",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "17",
+          "before": "15",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "17",
+          "before": "15",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "17",
+          "before": "15",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "17",
+          "before": "15",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_sr/icon.png",
+        "name": "랜스헤드 권총",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "53",
+          "before": "55",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "50.88",
+          "before": "52.25",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "48.76",
+          "before": "49.5",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "46.64",
+          "before": "46.75",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_dmr_turtlepecan_thermal_athena_uc/icon.png",
+        "name": "벽 수호단 지정사수소총",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "56",
+          "before": "58",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "53.76",
+          "before": "55.1",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "51.52",
+          "before": "52.2",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "49.28",
+          "before": "49.3",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_dmr_turtlepecan_thermal_athena_r/icon.png",
+        "name": "벽 수호단 지정사수소총",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "59",
+          "before": "61",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "56.64",
+          "before": "57.95",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "54.28",
+          "before": "54.9",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "51.92",
+          "before": "51.85",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_dmr_turtlepecan_thermal_athena_vr/icon.png",
+        "name": "벽 수호단 지정사수소총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "62",
+          "before": "64",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "59.52",
+          "before": "60.8",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "57.04",
+          "before": "57.6",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "54.56",
+          "before": "54.4",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_dmr_turtlepecan_thermal_athena_sr/icon.png",
+        "name": "벽 수호단 지정사수소총",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "10",
+          "before": "9",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "10",
+          "before": "9",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "10",
+          "before": "9",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "10",
+          "before": "9",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_c/icon.png",
+        "name": "보호막 파괴 돌격소총",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "11",
+          "before": "10",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "11",
+          "before": "10",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "11",
+          "before": "10",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "11",
+          "before": "10",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_uc/icon.png",
+        "name": "보호막 파괴 돌격소총",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "12",
+          "before": "10",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "10",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "10",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "10",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_r/icon.png",
+        "name": "보호막 파괴 돌격소총",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "13",
+          "before": "11",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "13",
+          "before": "11",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "13",
+          "before": "11",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "13",
+          "before": "11",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_vr/icon.png",
+        "name": "보호막 파괴 돌격소총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "13",
+          "before": "11",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "13",
+          "before": "11",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "13",
+          "before": "11",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "13",
+          "before": "11",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_sr/icon.png",
+        "name": "보호막 파괴 돌격소총",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "13",
+          "before": "12",
+          "effect": "buff",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "9.1",
+          "before": "8.4",
+          "effect": "buff",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "7.15",
+          "before": "6.6",
+          "effect": "buff",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "6.5",
+          "before": "6",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "10",
+          "before": "9",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "10",
+          "before": "9",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "10",
+          "before": "9",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "10",
+          "before": "9",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_hammerdownsmg_athena_c/icon.png",
+        "name": "스탬피드 기관단총",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "14",
+          "before": "13",
+          "effect": "buff",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "9.8",
+          "before": "9.1",
+          "effect": "buff",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "7.7",
+          "before": "7.15",
+          "effect": "buff",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "7",
+          "before": "6.5",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "11",
+          "before": "10",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "11",
+          "before": "10",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "11",
+          "before": "10",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "11",
+          "before": "10",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_hammerdownsmg_athena_r/icon.png",
+        "name": "스탬피드 기관단총",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "15",
+          "before": "14",
+          "effect": "buff",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "10.5",
+          "before": "9.8",
+          "effect": "buff",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "8.25",
+          "before": "7.7",
+          "effect": "buff",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "7.5",
+          "before": "7",
+          "effect": "buff",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_hammerdownsmg_athena_vr/icon.png",
+        "name": "스탬피드 기관단총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_hammerdownsmg_athena_sr/icon.png",
+        "name": "스탬피드 기관단총",
+        "rarities": [
+         "Legendary"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "280",
+          "before": "450",
+          "effect": "nerf",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "140",
+          "before": "250",
+          "effect": "nerf",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "70",
+          "before": "75",
+          "effect": "nerf",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "70",
+          "before": "50",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_x/icon.png",
+        "name": "인피니트 랜스헤드 권총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "13",
+          "before": "14",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "13",
+          "before": "14",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "12",
+          "before": "13",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "11",
+          "before": "12",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "헤드샷 배율"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "취약 부위 배율"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_lastgasppistol_ex/icon.png",
+        "name": "인피니트 마지막 숨결 권총",
+        "rarities": []
+       },
+       {
+        "changes": [
+         {
+          "after": "64",
+          "before": "67",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "61.44",
+          "before": "63.65",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "58.88",
+          "before": "60.3",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "56.32",
+          "before": "56.95",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_dmr_turtlepecan_thermal_athena_x/icon.png",
+        "name": "인피니트 벽 수호자 지정사수소총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "14",
+          "before": "9",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "14",
+          "before": "9",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "14",
+          "before": "9",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "14",
+          "before": "9",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_x_emp/icon.png",
+        "name": "인피니트 보호막 파괴 돌격소총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "근거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "중거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "원거리 건축물 피해량"
+         },
+         {
+          "after": "12",
+          "before": "11",
+          "effect": "buff",
+          "label": "최대 사거리 건축물 피해량"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_hammerdownsmg_athena_x/icon.png",
+        "name": "인피니트 스탬피드 기관단총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "39.6",
+          "before": "40.48",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "35.2",
+          "before": "36.96",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "33",
+          "before": "34.76",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "1.85",
+          "before": "2",
+          "effect": "nerf",
+          "label": "헤드샷 배율"
+         },
+         {
+          "after": "1.85",
+          "before": "2",
+          "effect": "nerf",
+          "label": "취약 부위 배율"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_crownholder_athena_x_mark/icon.png",
+        "name": "인피니트 크라운 홀더 돌격소총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "32",
+          "before": "34",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "28.8",
+          "before": "31.28",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "25.6",
+          "before": "28.56",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "24",
+          "before": "26.86",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "헤드샷 배율"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "취약 부위 배율"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_crownholder_athena_c/icon.png",
+        "name": "크라운 홀더 돌격소총",
+        "rarities": [
+         "Common"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "34",
+          "before": "36",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "30.6",
+          "before": "33.12",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "27.2",
+          "before": "30.24",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "25.5",
+          "before": "28.44",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "헤드샷 배율"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "취약 부위 배율"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_crownholder_athena_uc/icon.png",
+        "name": "크라운 홀더 돌격소총",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "36",
+          "before": "38",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "32.4",
+          "before": "34.96",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "28.8",
+          "before": "31.92",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "27",
+          "before": "30.02",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "헤드샷 배율"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "취약 부위 배율"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_crownholder_athena_r/icon.png",
+        "name": "크라운 홀더 돌격소총",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "38",
+          "before": "40",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "34.2",
+          "before": "36.8",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "30.4",
+          "before": "33.6",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "28.5",
+          "before": "31.6",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "헤드샷 배율"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "취약 부위 배율"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_crownholder_athena_vr/icon.png",
+        "name": "크라운 홀더 돌격소총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "40",
+          "before": "42",
+          "effect": "nerf",
+          "label": "근거리 피해량"
+         },
+         {
+          "after": "36",
+          "before": "38.64",
+          "effect": "nerf",
+          "label": "중거리 피해량"
+         },
+         {
+          "after": "32",
+          "before": "35.28",
+          "effect": "nerf",
+          "label": "원거리 피해량"
+         },
+         {
+          "after": "30",
+          "before": "33.18",
+          "effect": "nerf",
+          "label": "최대 사거리 피해량"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "헤드샷 배율"
+         },
+         {
+          "after": "1.75",
+          "before": "1.85",
+          "effect": "nerf",
+          "label": "취약 부위 배율"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_crownholder_athena_sr/icon.png",
+        "name": "크라운 홀더 돌격소총",
+        "rarities": [
+         "Legendary"
+        ]
+       }
+      ],
+      "kind": "stats",
+      "title": "무기 스탯 변경"
+     }
+    ],
+    "notes": [],
+    "source": "auto"
+   },
+   "guid": "fnkr-0fe26c3bdfde1bdc9f35",
+   "kind": "hotfix",
+   "link": "https://edidit1557.github.io/fortnite-feed/updates/v44.00/2/",
+   "page": 2,
+   "published": "2026-12-10T19:30:46Z",
+   "title": "포트나이트 v44.00 핫픽스 — 스탯 변경 11종",
+   "version": "44.00"
+  },
   {
    "description": "포트나이트 v44.00 배틀로얄 게임플레이 변경 사항\n\n■ 전리품 구성 변경 (새 시즌 또는 시즌 중 전리품 교체)\n- 새로 적용: BrightCalm\n- 새로 적용: SpriteLibrary_Ch8S1\n- 새로 적용: TurtlePecanLoot\n- 적용 종료: DelilahLoot\n- 적용 종료: DelilahTreasureHuntGameplay\n- 적용 종료: SpriteLibrary_Ch7MS\n- 이번 항목의 추가·제외 목록은 바뀐 전리품 구성 전체를 기준으로 합니다.\n\n■ 전리품에 추가된 무기\n- 갬빗의 덱 (고급·희귀·영웅·전설)\n- 녹 탤리 산탄총 (일반·고급·희귀·영웅·전설)\n- 랜스헤드 권총 (일반·고급·희귀·영웅·전설)\n- 마지막 숨결 권총 (일반·고급·희귀·영웅·전설)\n- 베일의 정밀 기관단총 (일반·고급·희귀·영웅·전설)\n- 벽 수호단 지정사수소총 (고급·희귀·영웅·전설)\n- 보호막 파괴 돌격소총 (일반·고급·희귀·영웅·전설)\n- 섀터포인트 산탄총 (일반·고급·희귀·영웅·전설)\n- 스탬피드 기관단총 (일반·고급·희귀·영웅·전설)\n- 스톰브레이커 (고급·희귀·영웅·전설)\n- 스트라이커 돌격소총 (일반·고급·희귀·영웅·전설)\n- 인피니트 갬빗의 덱 (이색)\n- 인피니트 녹 탤리 산탄총 (이색)\n- 인피니트 랜스헤드 권총 (이색)\n- 인피니트 마지막 숨결 권총\n- 인피니트 베일의 정밀 기관단총\n- 인피니트 벽 수호자 지정사수소총 (이색)\n- 인피니트 보호막 파괴 돌격소총 (이색)\n- 인피니트 섀터포인트 산탄총 (이색)\n- 인피니트 스탬피드 기관단총 (이색)\n- 외 5건\n\n■ 전리품에서 제외된 무기\n- Lil Uzi Vert’s Lil' SMG (이색)\n- 기관권총 (일반·고급·희귀·영웅·전설)\n- 도금 드라군 산탄총 (고급·희귀·영웅·전설)\n- 레버 액션 산탄총 (일반·고급·희귀·영웅·전설)\n- 번들버스 리피터 소총 (고급·희귀·영웅·전설)\n- 센티널 펌프 액션 산탄총 (일반·고급·희귀·영웅·전설)\n- 스로틀 전술 기관단총 (신화)\n- 에이셉 라키의 충격 로켓 (이색)\n- 오스카의 프렌지 자동 산탄총 (신화)\n- 우솝의 갤럭시 새총 (신화)\n- 우솝의 새총 (고급·희귀·영웅·전설)\n- 자동 산탄총 (일반·고급·희귀·영웅·전설)\n- 전술 기관단총 (고급·희귀·영웅·전설)\n- 조로의 삼도류\n- 증폭 번들버스 리피터 소총 (신화)\n- 해머 돌격소총 (일반·고급·희귀·영웅·전설)\n- 헤드헌터 도금 드라군 산탄총 (신화)\n- 화승 권총 (일반·고급·희귀·영웅)\n- 휴대용 권총 (일반·고급·희귀·영웅·전설)\n\n출처: FN Api(https://fn-api.cc)가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 이전 상태와 비교해 자동으로 만든 비공식 피드입니다. Epic Games와 관련이 없으며 공식 패치 노트가 아닙니다.\n무기 이름은 게임에 들어 있는 공식 한국어 번역을 사용합니다.",
    "detail": {
@@ -27512,7 +28759,7 @@
  ],
  "page_counters": {
   "43.11": 1,
-  "44.00": 1
+  "44.00": 2
  },
  "schema_version": 4,
  "site_news": {
@@ -27710,18 +28957,21 @@
    "BulletsPerCartridge": 1.0,
    "BurstFiringRate": 5.0,
    "ClipSize": 27.0,
-   "DamageZone_Critical": 1.85,
-   "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 28.56,
-   "DmgMaxRange": 26.86,
-   "DmgMid": 31.28,
-   "DmgPB": 34.0,
+   "DamageZone_Critical": 1.75,
+   "DamageZone_Vulnerability": 1.75,
+   "DmgLong": 25.6,
+   "DmgMaxRange": 24.0,
+   "DmgMid": 28.799999,
+   "DmgPB": 32.0,
    "EnvDmgLong": 22.0,
    "EnvDmgMaxRange": 22.0,
    "EnvDmgMid": 22.0,
    "EnvDmgPB": 22.0,
    "EquipAnimRate": 1.15,
    "FiringRate": 4.0,
+   "ImpactDmgLong": 36.0,
+   "ImpactDmgMaxRange": 33.75,
+   "ImpactDmgMid": 40.5,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 0.0,
@@ -27732,25 +28982,29 @@
    "RngMid": 7500.0,
    "RngPB": 5000.0,
    "Spread": 1.15,
-   "SpreadDownsights": 0.05
+   "SpreadDownsights": 0.05,
+   "SweepRadius": 0.5
   },
   "WID_Assault_TurtlePecan_Crownholder_Athena_R": {
    "AmmoCostPerFire": 1.0,
    "BulletsPerCartridge": 1.0,
    "BurstFiringRate": 5.0,
    "ClipSize": 27.0,
-   "DamageZone_Critical": 1.85,
-   "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 31.92,
-   "DmgMaxRange": 30.02,
-   "DmgMid": 34.96,
-   "DmgPB": 38.0,
+   "DamageZone_Critical": 1.75,
+   "DamageZone_Vulnerability": 1.75,
+   "DmgLong": 28.799999,
+   "DmgMaxRange": 27.0,
+   "DmgMid": 32.400002,
+   "DmgPB": 36.0,
    "EnvDmgLong": 24.0,
    "EnvDmgMaxRange": 24.0,
    "EnvDmgMid": 24.0,
    "EnvDmgPB": 24.0,
    "EquipAnimRate": 1.15,
    "FiringRate": 4.0,
+   "ImpactDmgLong": 40.0,
+   "ImpactDmgMaxRange": 37.5,
+   "ImpactDmgMid": 45.0,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 0.0,
@@ -27761,25 +29015,29 @@
    "RngMid": 7500.0,
    "RngPB": 5000.0,
    "Spread": 1.15,
-   "SpreadDownsights": 0.05
+   "SpreadDownsights": 0.05,
+   "SweepRadius": 0.5
   },
   "WID_Assault_TurtlePecan_Crownholder_Athena_SR": {
    "AmmoCostPerFire": 1.0,
    "BulletsPerCartridge": 1.0,
    "BurstFiringRate": 5.0,
    "ClipSize": 27.0,
-   "DamageZone_Critical": 1.85,
-   "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 35.28,
-   "DmgMaxRange": 33.18,
-   "DmgMid": 38.64,
-   "DmgPB": 42.0,
+   "DamageZone_Critical": 1.75,
+   "DamageZone_Vulnerability": 1.75,
+   "DmgLong": 32.0,
+   "DmgMaxRange": 30.0,
+   "DmgMid": 36.0,
+   "DmgPB": 40.0,
    "EnvDmgLong": 26.0,
    "EnvDmgMaxRange": 26.0,
    "EnvDmgMid": 26.0,
    "EnvDmgPB": 26.0,
    "EquipAnimRate": 1.15,
    "FiringRate": 4.0,
+   "ImpactDmgLong": 44.0,
+   "ImpactDmgMaxRange": 41.25,
+   "ImpactDmgMid": 49.5,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 0.0,
@@ -27790,25 +29048,29 @@
    "RngMid": 7500.0,
    "RngPB": 5000.0,
    "Spread": 1.15,
-   "SpreadDownsights": 0.05
+   "SpreadDownsights": 0.05,
+   "SweepRadius": 0.5
   },
   "WID_Assault_TurtlePecan_Crownholder_Athena_UC": {
    "AmmoCostPerFire": 1.0,
    "BulletsPerCartridge": 1.0,
    "BurstFiringRate": 5.0,
    "ClipSize": 27.0,
-   "DamageZone_Critical": 1.85,
-   "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 30.24,
-   "DmgMaxRange": 28.44,
-   "DmgMid": 33.12,
-   "DmgPB": 36.0,
+   "DamageZone_Critical": 1.75,
+   "DamageZone_Vulnerability": 1.75,
+   "DmgLong": 27.200001,
+   "DmgMaxRange": 25.5,
+   "DmgMid": 30.6,
+   "DmgPB": 34.0,
    "EnvDmgLong": 23.0,
    "EnvDmgMaxRange": 23.0,
    "EnvDmgMid": 23.0,
    "EnvDmgPB": 23.0,
    "EquipAnimRate": 1.15,
    "FiringRate": 4.0,
+   "ImpactDmgLong": 38.400002,
+   "ImpactDmgMaxRange": 36.0,
+   "ImpactDmgMid": 43.200001,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 0.0,
@@ -27819,25 +29081,29 @@
    "RngMid": 7500.0,
    "RngPB": 5000.0,
    "Spread": 1.15,
-   "SpreadDownsights": 0.05
+   "SpreadDownsights": 0.05,
+   "SweepRadius": 0.5
   },
   "WID_Assault_TurtlePecan_Crownholder_Athena_VR": {
    "AmmoCostPerFire": 1.0,
    "BulletsPerCartridge": 1.0,
    "BurstFiringRate": 5.0,
    "ClipSize": 27.0,
-   "DamageZone_Critical": 1.85,
-   "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 33.6,
-   "DmgMaxRange": 31.6,
-   "DmgMid": 36.8,
-   "DmgPB": 40.0,
+   "DamageZone_Critical": 1.75,
+   "DamageZone_Vulnerability": 1.75,
+   "DmgLong": 30.4,
+   "DmgMaxRange": 28.5,
+   "DmgMid": 34.200001,
+   "DmgPB": 38.0,
    "EnvDmgLong": 25.0,
    "EnvDmgMaxRange": 25.0,
    "EnvDmgMid": 25.0,
    "EnvDmgPB": 25.0,
    "EquipAnimRate": 1.15,
    "FiringRate": 4.0,
+   "ImpactDmgLong": 42.400002,
+   "ImpactDmgMaxRange": 39.75,
+   "ImpactDmgMid": 47.700001,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 0.0,
@@ -27848,18 +29114,19 @@
    "RngMid": 7500.0,
    "RngPB": 5000.0,
    "Spread": 1.15,
-   "SpreadDownsights": 0.05
+   "SpreadDownsights": 0.05,
+   "SweepRadius": 0.5
   },
   "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark": {
    "AmmoCostPerFire": 1.0,
    "BulletsPerCartridge": 1.0,
    "BurstFiringRate": 5.0,
    "ClipSize": 27.0,
-   "DamageZone_Critical": 2.0,
-   "DamageZone_Vulnerability": 2.0,
-   "DmgLong": 36.96,
-   "DmgMaxRange": 34.76,
-   "DmgMid": 40.48,
+   "DamageZone_Critical": 1.85,
+   "DamageZone_Vulnerability": 1.85,
+   "DmgLong": 35.200001,
+   "DmgMaxRange": 33.0,
+   "DmgMid": 39.599998,
    "DmgPB": 44.0,
    "EnvDmgLong": 28.0,
    "EnvDmgMaxRange": 28.0,
@@ -27867,6 +29134,9 @@
    "EnvDmgPB": 28.0,
    "EquipAnimRate": 1.15,
    "FiringRate": 4.4,
+   "ImpactDmgLong": 46.400002,
+   "ImpactDmgMaxRange": 43.5,
+   "ImpactDmgMid": 52.200001,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 0.0,
@@ -27877,7 +29147,8 @@
    "RngMid": 7500.0,
    "RngPB": 5000.0,
    "Spread": 1.15,
-   "SpreadDownsights": 0.05
+   "SpreadDownsights": 0.05,
+   "SweepRadius": 0.5
   },
   "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_C": {
    "AmmoCostPerFire": 1.0,
@@ -28293,16 +29564,19 @@
    "ClipSize": 10.0,
    "DamageZone_Critical": 1.85,
    "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 52.2,
-   "DmgMaxRange": 49.3,
-   "DmgMid": 55.1,
-   "DmgPB": 58.0,
+   "DmgLong": 51.52,
+   "DmgMaxRange": 49.279999,
+   "DmgMid": 53.759998,
+   "DmgPB": 56.0,
    "EnvDmgLong": 45.0,
    "EnvDmgMaxRange": 45.0,
    "EnvDmgMid": 45.0,
    "EnvDmgPB": 45.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 2.0,
+   "ImpactDmgLong": 92.0,
+   "ImpactDmgMaxRange": 88.0,
+   "ImpactDmgMid": 96.0,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 1.0,
@@ -28322,16 +29596,19 @@
    "ClipSize": 10.0,
    "DamageZone_Critical": 1.85,
    "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 57.6,
-   "DmgMaxRange": 54.4,
-   "DmgMid": 60.8,
-   "DmgPB": 64.0,
+   "DmgLong": 57.040001,
+   "DmgMaxRange": 54.560001,
+   "DmgMid": 59.52,
+   "DmgPB": 62.0,
    "EnvDmgLong": 50.0,
    "EnvDmgMaxRange": 50.0,
    "EnvDmgMid": 50.0,
    "EnvDmgPB": 50.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 2.0,
+   "ImpactDmgLong": 101.199997,
+   "ImpactDmgMaxRange": 96.800003,
+   "ImpactDmgMid": 105.599998,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 1.0,
@@ -28351,16 +29628,19 @@
    "ClipSize": 10.0,
    "DamageZone_Critical": 1.85,
    "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 49.5,
-   "DmgMaxRange": 46.75,
-   "DmgMid": 52.25,
-   "DmgPB": 55.0,
+   "DmgLong": 48.759998,
+   "DmgMaxRange": 46.639999,
+   "DmgMid": 50.880001,
+   "DmgPB": 53.0,
    "EnvDmgLong": 43.0,
    "EnvDmgMaxRange": 43.0,
    "EnvDmgMid": 43.0,
    "EnvDmgPB": 43.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 2.0,
+   "ImpactDmgLong": 87.400002,
+   "ImpactDmgMaxRange": 83.599998,
+   "ImpactDmgMid": 91.199997,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 1.0,
@@ -28380,16 +29660,19 @@
    "ClipSize": 10.0,
    "DamageZone_Critical": 1.85,
    "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 54.9,
-   "DmgMaxRange": 51.85,
-   "DmgMid": 57.95,
-   "DmgPB": 61.0,
+   "DmgLong": 54.279999,
+   "DmgMaxRange": 51.919998,
+   "DmgMid": 56.639999,
+   "DmgPB": 59.0,
    "EnvDmgLong": 47.0,
    "EnvDmgMaxRange": 47.0,
    "EnvDmgMid": 47.0,
    "EnvDmgPB": 47.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 2.0,
+   "ImpactDmgLong": 96.599998,
+   "ImpactDmgMaxRange": 92.400002,
+   "ImpactDmgMid": 100.800003,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 1.0,
@@ -28409,16 +29692,19 @@
    "ClipSize": 10.0,
    "DamageZone_Critical": 1.85,
    "DamageZone_Vulnerability": 1.65,
-   "DmgLong": 60.3,
-   "DmgMaxRange": 56.95,
-   "DmgMid": 63.65,
-   "DmgPB": 67.0,
+   "DmgLong": 58.880001,
+   "DmgMaxRange": 56.32,
+   "DmgMid": 61.439999,
+   "DmgPB": 64.0,
    "EnvDmgLong": 115.0,
    "EnvDmgMaxRange": 115.0,
    "EnvDmgMid": 115.0,
    "EnvDmgPB": 115.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 1.8,
+   "ImpactDmgLong": 105.800003,
+   "ImpactDmgMaxRange": 101.199997,
+   "ImpactDmgMid": 110.400002,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
    "RecoilHoriz": 1.0,
@@ -28624,6 +29910,7 @@
    "FiringRate": 6.0,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
+   "QuickBarSlotCooldownDuration": 2.25,
    "RecoilHoriz": 0.4,
    "RecoilVert": 3.3,
    "ReloadTime": 2.86,
@@ -28653,6 +29940,7 @@
    "FiringRate": 6.0,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
+   "QuickBarSlotCooldownDuration": 2.25,
    "RecoilHoriz": 0.4,
    "RecoilVert": 3.0,
    "ReloadTime": 2.6,
@@ -28682,6 +29970,7 @@
    "FiringRate": 6.0,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
+   "QuickBarSlotCooldownDuration": 2.25,
    "RecoilHoriz": 0.4,
    "RecoilVert": 2.55,
    "ReloadTime": 2.21,
@@ -28711,6 +30000,7 @@
    "FiringRate": 6.0,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
+   "QuickBarSlotCooldownDuration": 2.25,
    "RecoilHoriz": 0.4,
    "RecoilVert": 3.15,
    "ReloadTime": 2.73,
@@ -28740,6 +30030,7 @@
    "FiringRate": 6.0,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
+   "QuickBarSlotCooldownDuration": 2.25,
    "RecoilHoriz": 0.4,
    "RecoilVert": 2.76,
    "ReloadTime": 2.392,
@@ -28769,6 +30060,7 @@
    "FiringRate": 6.0,
    "MaxChargeTime": 0.0,
    "MinChargeTime": 0.0,
+   "QuickBarSlotCooldownDuration": 2.25,
    "RecoilHoriz": 0.4,
    "RecoilVert": 2.4,
    "ReloadTime": 2.08,
@@ -28960,14 +30252,14 @@
    "ClipSize": 21.0,
    "DamageZone_Critical": 1.5,
    "DamageZone_Vulnerability": 1.5,
-   "DmgLong": 12.0,
-   "DmgMaxRange": 8.0,
-   "DmgMid": 14.4,
-   "DmgPB": 16.0,
-   "EnvDmgLong": 13.0,
-   "EnvDmgMaxRange": 13.0,
-   "EnvDmgMid": 13.0,
-   "EnvDmgPB": 13.0,
+   "DmgLong": 12.75,
+   "DmgMaxRange": 8.5,
+   "DmgMid": 15.3,
+   "DmgPB": 17.0,
+   "EnvDmgLong": 14.0,
+   "EnvDmgMaxRange": 14.0,
+   "EnvDmgMid": 14.0,
+   "EnvDmgPB": 14.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 7.7,
    "MaxChargeTime": 0.0,
@@ -28989,14 +30281,14 @@
    "ClipSize": 21.0,
    "DamageZone_Critical": 1.5,
    "DamageZone_Vulnerability": 1.5,
-   "DmgLong": 13.5,
-   "DmgMaxRange": 9.0,
-   "DmgMid": 16.2,
-   "DmgPB": 18.0,
-   "EnvDmgLong": 14.0,
-   "EnvDmgMaxRange": 14.0,
-   "EnvDmgMid": 14.0,
-   "EnvDmgPB": 14.0,
+   "DmgLong": 14.25,
+   "DmgMaxRange": 9.5,
+   "DmgMid": 17.1,
+   "DmgPB": 19.0,
+   "EnvDmgLong": 15.0,
+   "EnvDmgMaxRange": 15.0,
+   "EnvDmgMid": 15.0,
+   "EnvDmgPB": 15.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 7.7,
    "MaxChargeTime": 0.0,
@@ -29018,14 +30310,14 @@
    "ClipSize": 21.0,
    "DamageZone_Critical": 1.5,
    "DamageZone_Vulnerability": 1.5,
-   "DmgLong": 15.0,
-   "DmgMaxRange": 10.0,
-   "DmgMid": 18.0,
-   "DmgPB": 20.0,
-   "EnvDmgLong": 15.0,
-   "EnvDmgMaxRange": 15.0,
-   "EnvDmgMid": 15.0,
-   "EnvDmgPB": 15.0,
+   "DmgLong": 15.75,
+   "DmgMaxRange": 10.5,
+   "DmgMid": 18.9,
+   "DmgPB": 21.0,
+   "EnvDmgLong": 17.0,
+   "EnvDmgMaxRange": 17.0,
+   "EnvDmgMid": 17.0,
+   "EnvDmgPB": 17.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 7.7,
    "MaxChargeTime": 0.0,
@@ -29047,14 +30339,14 @@
    "ClipSize": 21.0,
    "DamageZone_Critical": 1.5,
    "DamageZone_Vulnerability": 1.5,
-   "DmgLong": 12.75,
-   "DmgMaxRange": 8.5,
-   "DmgMid": 15.3,
-   "DmgPB": 17.0,
-   "EnvDmgLong": 13.0,
-   "EnvDmgMaxRange": 13.0,
-   "EnvDmgMid": 13.0,
-   "EnvDmgPB": 13.0,
+   "DmgLong": 13.5,
+   "DmgMaxRange": 9.0,
+   "DmgMid": 16.200001,
+   "DmgPB": 18.0,
+   "EnvDmgLong": 14.0,
+   "EnvDmgMaxRange": 14.0,
+   "EnvDmgMid": 14.0,
+   "EnvDmgPB": 14.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 7.7,
    "MaxChargeTime": 0.0,
@@ -29076,14 +30368,14 @@
    "ClipSize": 21.0,
    "DamageZone_Critical": 1.5,
    "DamageZone_Vulnerability": 1.5,
-   "DmgLong": 14.25,
-   "DmgMaxRange": 9.5,
-   "DmgMid": 17.1,
-   "DmgPB": 19.0,
-   "EnvDmgLong": 15.0,
-   "EnvDmgMaxRange": 15.0,
-   "EnvDmgMid": 15.0,
-   "EnvDmgPB": 15.0,
+   "DmgLong": 15.0,
+   "DmgMaxRange": 10.0,
+   "DmgMid": 18.0,
+   "DmgPB": 20.0,
+   "EnvDmgLong": 16.0,
+   "EnvDmgMaxRange": 16.0,
+   "EnvDmgMid": 16.0,
+   "EnvDmgPB": 16.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 7.7,
    "MaxChargeTime": 0.0,
@@ -29109,10 +30401,10 @@
    "DmgMaxRange": 30.0,
    "DmgMid": 40.0,
    "DmgPB": 42.0,
-   "EnvDmgLong": 75.0,
-   "EnvDmgMaxRange": 50.0,
-   "EnvDmgMid": 250.0,
-   "EnvDmgPB": 450.0,
+   "EnvDmgLong": 70.0,
+   "EnvDmgMaxRange": 70.0,
+   "EnvDmgMid": 140.0,
+   "EnvDmgPB": 280.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 3.9,
    "MaxChargeTime": 0.0,
@@ -29138,10 +30430,10 @@
    "DmgMaxRange": 9.6,
    "DmgMid": 11.4,
    "DmgPB": 12.0,
-   "EnvDmgLong": 9.0,
-   "EnvDmgMaxRange": 9.0,
-   "EnvDmgMid": 9.0,
-   "EnvDmgPB": 9.0,
+   "EnvDmgLong": 10.0,
+   "EnvDmgMaxRange": 10.0,
+   "EnvDmgMid": 10.0,
+   "EnvDmgPB": 10.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 12.25,
    "MaxChargeTime": 0.0,
@@ -29167,10 +30459,10 @@
    "DmgMaxRange": 10.4,
    "DmgMid": 12.35,
    "DmgPB": 13.0,
-   "EnvDmgLong": 10.0,
-   "EnvDmgMaxRange": 10.0,
-   "EnvDmgMid": 10.0,
-   "EnvDmgPB": 10.0,
+   "EnvDmgLong": 12.0,
+   "EnvDmgMaxRange": 12.0,
+   "EnvDmgMid": 12.0,
+   "EnvDmgPB": 12.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 12.25,
    "MaxChargeTime": 0.0,
@@ -29196,10 +30488,10 @@
    "DmgMaxRange": 12.0,
    "DmgMid": 14.25,
    "DmgPB": 15.0,
-   "EnvDmgLong": 11.0,
-   "EnvDmgMaxRange": 11.0,
-   "EnvDmgMid": 11.0,
-   "EnvDmgPB": 11.0,
+   "EnvDmgLong": 13.0,
+   "EnvDmgMaxRange": 13.0,
+   "EnvDmgMid": 13.0,
+   "EnvDmgPB": 13.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 12.25,
    "MaxChargeTime": 0.0,
@@ -29225,10 +30517,10 @@
    "DmgMaxRange": 10.4,
    "DmgMid": 12.35,
    "DmgPB": 13.0,
-   "EnvDmgLong": 10.0,
-   "EnvDmgMaxRange": 10.0,
-   "EnvDmgMid": 10.0,
-   "EnvDmgPB": 10.0,
+   "EnvDmgLong": 11.0,
+   "EnvDmgMaxRange": 11.0,
+   "EnvDmgMid": 11.0,
+   "EnvDmgPB": 11.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 12.25,
    "MaxChargeTime": 0.0,
@@ -29254,10 +30546,10 @@
    "DmgMaxRange": 11.2,
    "DmgMid": 13.3,
    "DmgPB": 14.0,
-   "EnvDmgLong": 11.0,
-   "EnvDmgMaxRange": 11.0,
-   "EnvDmgMid": 11.0,
-   "EnvDmgPB": 11.0,
+   "EnvDmgLong": 13.0,
+   "EnvDmgMaxRange": 13.0,
+   "EnvDmgMid": 13.0,
+   "EnvDmgPB": 13.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 12.25,
    "MaxChargeTime": 0.0,
@@ -29283,10 +30575,10 @@
    "DmgMaxRange": 12.0,
    "DmgMid": 14.25,
    "DmgPB": 15.0,
-   "EnvDmgLong": 9.0,
-   "EnvDmgMaxRange": 9.0,
-   "EnvDmgMid": 9.0,
-   "EnvDmgPB": 9.0,
+   "EnvDmgLong": 14.0,
+   "EnvDmgMaxRange": 14.0,
+   "EnvDmgMid": 14.0,
+   "EnvDmgPB": 14.0,
    "EquipAnimRate": 1.0,
    "FiringRate": 12.0,
    "MaxChargeTime": 0.0,
@@ -29308,14 +30600,14 @@
    "ClipSize": 40.0,
    "DamageZone_Critical": 1.65,
    "DamageZone_Vulnerability": 1.65,
-   "DmgLong": 6.6,
-   "DmgMaxRange": 6.0,
-   "DmgMid": 8.4,
-   "DmgPB": 12.0,
-   "EnvDmgLong": 9.0,
-   "EnvDmgMaxRange": 9.0,
-   "EnvDmgMid": 9.0,
-   "EnvDmgPB": 9.0,
+   "DmgLong": 7.15,
+   "DmgMaxRange": 6.5,
+   "DmgMid": 9.1,
+   "DmgPB": 13.0,
+   "EnvDmgLong": 10.0,
+   "EnvDmgMaxRange": 10.0,
+   "EnvDmgMid": 10.0,
+   "EnvDmgPB": 10.0,
    "EquipAnimRate": 1.1,
    "FiringRate": 13.0,
    "MaxChargeTime": 0.0,
@@ -29337,14 +30629,14 @@
    "ClipSize": 40.0,
    "DamageZone_Critical": 1.65,
    "DamageZone_Vulnerability": 1.65,
-   "DmgLong": 7.15,
-   "DmgMaxRange": 6.5,
-   "DmgMid": 9.1,
-   "DmgPB": 13.0,
-   "EnvDmgLong": 10.0,
-   "EnvDmgMaxRange": 10.0,
-   "EnvDmgMid": 10.0,
-   "EnvDmgPB": 10.0,
+   "DmgLong": 7.7,
+   "DmgMaxRange": 7.0,
+   "DmgMid": 9.8,
+   "DmgPB": 14.0,
+   "EnvDmgLong": 11.0,
+   "EnvDmgMaxRange": 11.0,
+   "EnvDmgMid": 11.0,
+   "EnvDmgPB": 11.0,
    "EquipAnimRate": 1.1,
    "FiringRate": 13.0,
    "MaxChargeTime": 0.0,
@@ -29370,10 +30662,10 @@
    "DmgMaxRange": 7.5,
    "DmgMid": 10.5,
    "DmgPB": 15.0,
-   "EnvDmgLong": 11.0,
-   "EnvDmgMaxRange": 11.0,
-   "EnvDmgMid": 11.0,
-   "EnvDmgPB": 11.0,
+   "EnvDmgLong": 12.0,
+   "EnvDmgMaxRange": 12.0,
+   "EnvDmgMid": 12.0,
+   "EnvDmgPB": 12.0,
    "EquipAnimRate": 1.1,
    "FiringRate": 13.0,
    "MaxChargeTime": 0.0,
@@ -29424,14 +30716,14 @@
    "ClipSize": 40.0,
    "DamageZone_Critical": 1.65,
    "DamageZone_Vulnerability": 1.65,
-   "DmgLong": 7.7,
-   "DmgMaxRange": 7.0,
-   "DmgMid": 9.8,
-   "DmgPB": 14.0,
-   "EnvDmgLong": 11.0,
-   "EnvDmgMaxRange": 11.0,
-   "EnvDmgMid": 11.0,
-   "EnvDmgPB": 11.0,
+   "DmgLong": 8.25,
+   "DmgMaxRange": 7.5,
+   "DmgMid": 10.5,
+   "DmgPB": 15.0,
+   "EnvDmgLong": 12.0,
+   "EnvDmgMaxRange": 12.0,
+   "EnvDmgMid": 12.0,
+   "EnvDmgPB": 12.0,
    "EquipAnimRate": 1.1,
    "FiringRate": 13.0,
    "MaxChargeTime": 0.0,
@@ -29457,10 +30749,10 @@
    "DmgMaxRange": 7.5,
    "DmgMid": 10.5,
    "DmgPB": 15.0,
-   "EnvDmgLong": 11.0,
-   "EnvDmgMaxRange": 11.0,
-   "EnvDmgMid": 11.0,
-   "EnvDmgPB": 11.0,
+   "EnvDmgLong": 12.0,
+   "EnvDmgMaxRange": 12.0,
+   "EnvDmgMid": 12.0,
+   "EnvDmgPB": 12.0,
    "EquipAnimRate": 1.1,
    "FiringRate": 13.0,
    "MaxChargeTime": 0.0,
@@ -29509,12 +30801,12 @@
    "BulletsPerCartridge": 5.0,
    "BurstFiringRate": 3.0,
    "ClipSize": 5.0,
-   "DamageZone_Critical": 1.85,
-   "DamageZone_Vulnerability": 1.85,
-   "DmgLong": 13.0,
-   "DmgMaxRange": 12.0,
-   "DmgMid": 14.0,
-   "DmgPB": 14.0,
+   "DamageZone_Critical": 1.75,
+   "DamageZone_Vulnerability": 1.75,
+   "DmgLong": 12.0,
+   "DmgMaxRange": 11.0,
+   "DmgMid": 13.0,
+   "DmgPB": 13.0,
    "EnvDmgLong": 13.8,
    "EnvDmgMaxRange": 13.8,
    "EnvDmgMid": 13.8,
