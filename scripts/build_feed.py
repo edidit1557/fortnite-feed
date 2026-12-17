@@ -180,7 +180,7 @@ def parse_time(value: str) -> datetime:
 def current_build(api: FnApi) -> dict[str, Any]:
     """The game build FN Api serves. While FN Api is still loading a new build (complete=False)
     the run goes ahead with what is there ("partial"); weapon records it does not have yet are
-    left out and filled in by a later run (see weapon_infos and fill_in_update)."""
+    left out and filled in by a later run (see weapon_infos and merge_into_update)."""
     status = api.json("status")
     dataset = status.get("dataset") or {}
     if not status.get("ready"):
@@ -188,6 +188,41 @@ def current_build(api: FnApi) -> dict[str, Any]:
     version = api.json("version")
     return {"build": str(version["gameVersion"]), "version": str(version.get("cleanBuild") or version["gameVersion"]),
             "partial": dataset.get("complete") is False}
+
+
+EPIC_VERSION_URL = "https://fortnite-public-service-prod11.ol.epicgames.com/fortnite/api/version"
+
+
+def _version_key(version: str | None) -> tuple[int, ...]:
+    """'44.10' -> (44, 10); anything unparsable sorts first."""
+    try:
+        return tuple(int(part) for part in str(version).split("."))
+    except ValueError:
+        return ()
+
+
+def live_version(session=None) -> str | None:
+    """The game version Epic's servers run now ("44.10"), from Epic's public version endpoint.
+    FN Api's game files can lag a release by hours or days; None when Epic cannot be reached."""
+    import requests
+
+    try:
+        resp = (session or requests).get(EPIC_VERSION_URL, timeout=20,
+                                         headers={"User-Agent": "FortniteGameplayFeed/3.0 (GitHub Actions; gameplay RSS)"})
+        resp.raise_for_status()
+        version = str(resp.json().get("version") or "")
+    except Exception as exc:  # the feed still works from FN Api's version
+        log.warning("Could not read Epic's live version: %s", exc)
+        return None
+    return version if _version_key(version) else None
+
+
+def entry_version(files_version: str, live: str | None, previous: str | None) -> str:
+    """The version new entries are filed under: Epic's live version when it is ahead of FN Api's
+    game files (a release FN Api has not caught up with), else the files' version. Never goes
+    back below the version already used, in case Epic's endpoint briefly reports an older one."""
+    candidates = [v for v in (files_version, live, previous) if v and _version_key(v)]
+    return max(candidates, key=_version_key) if candidates else files_version
 
 
 def fetch_hotfixes(api: FnApi, filename: str, previous_count: int | None):
@@ -775,14 +810,14 @@ def merge_backfill(items: list[dict[str, str]], backfill: list[dict[str, str]]) 
     return merged + list(by_guid.values())
 
 
-def update_record(build: str, guid: str, loot_diff: dict[str, Any], stat_diff: list, sources_diff: dict[str, list[str]] | None,
+def update_record(version: str, guid: str, loot_diff: dict[str, Any], stat_diff: list, sources_diff: dict[str, list[str]] | None,
                   infos: dict[str, dict[str, Any]], names_ko: dict[str, str | None]) -> dict[str, Any]:
-    """What is needed to rewrite a build's update entry later: its diff, and the names, icons and
+    """What is needed to rewrite a version's update entry later: its diff, and the names, icons and
     tiers of the weapons in it (their records may be gone from state by then)."""
     ids = set(loot_diff["added"]) | set(loot_diff["removed"]) | {c[0] for c in loot_diff["weight"]} | {c[0] for c in stat_diff}
     return {
-        "build": build, "guid": guid,
-        "loot": {"added": list(loot_diff["added"]), "removed": list(loot_diff["removed"]),
+        "version": version, "guid": guid,
+        "loot": {"added": sorted(loot_diff["added"]), "removed": sorted(loot_diff["removed"]),
                  "weight": [list(c) for c in loot_diff["weight"]]},
         "stats": [list(c) for c in stat_diff],
         "sources": sources_diff or {"added": [], "removed": []},
@@ -791,30 +826,57 @@ def update_record(build: str, guid: str, loot_diff: dict[str, Any], stat_diff: l
     }
 
 
-def fill_in_update(state: dict[str, Any], items: list[dict[str, Any]], build: dict[str, Any], fill_ins: list[str],
-                   infos: dict[str, dict[str, Any]], names_ko: dict[str, str | None], now: str) -> str:
-    """Weapons FN Api had no record for when the build's update entry was written (it was still
-    loading the build) and that it has now: add them to that entry as additions, rather than
-    reporting them as a hotfix. With no update entry for the build yet, write one."""
-    record = state.get("update_entry") if (state.get("update_entry") or {}).get("build") == build["build"] else None
+def merge_diffs(record: dict[str, Any], loot_diff: dict[str, Any], stat_diff: list,
+                sources_diff: dict[str, list[str]] | None) -> None:
+    """Fold a later diff into an update record, as if both had been one change: an item added
+    then removed drops out, a value changed twice keeps its first "before" and last "after"."""
+    loot = record["loot"]
+    added, removed = set(loot["added"]), set(loot["removed"])
+    for item in loot_diff["added"]:
+        removed.discard(item) if item in removed else added.add(item)
+    for item in loot_diff["removed"]:
+        added.discard(item) if item in added else removed.add(item)
+    weights = {c[0]: [c[1], c[2]] for c in loot["weight"]}
+    for item, before, after in loot_diff["weight"]:
+        weights[item] = [weights[item][0] if item in weights else before, after]
+    stats = {(c[0], c[1]): [c[2], c[3]] for c in record["stats"]}
+    for item, field, before, after in stat_diff:
+        stats[(item, field)] = [stats[(item, field)][0] if (item, field) in stats else before, after]
+    loot.update(added=sorted(added), removed=sorted(removed),
+                weight=[[i, b, a] for i, (b, a) in sorted(weights.items()) if abs(b - a) > 1e-6 and i not in added | removed])
+    record["stats"] = [[i, f, b, a] for (i, f), (b, a) in sorted(stats.items()) if abs(b - a) > 1e-6]
+    for key in ("added", "removed"):
+        record["sources"][key] = sorted(set(record["sources"].get(key) or []) | set((sources_diff or {}).get(key) or []))
+
+
+def merge_into_update(state: dict[str, Any], items: list[dict[str, Any]], build: dict[str, Any], loot_diff: dict[str, Any],
+                      stat_diff: list, sources_diff: dict[str, list[str]] | None, infos: dict[str, dict[str, Any]],
+                      names_ko: dict[str, str | None], now: str) -> str:
+    """Changes that belong to the current version's update rather than to a hotfix: weapons FN Api
+    had no record for when the entry was written, or FN Api catching up with a game version Epic
+    had already released. They are folded into that version's update entry (same guid, date and
+    page); with no update entry for the version yet, one is written."""
+    record = state.get("update_entry")
+    record = record if (record or {}).get("version") == build["label"] else None
     item = next((i for i in items if record and i.get("guid") == record["guid"]), None)
     if record and item:
-        record["loot"]["added"] = sorted(set(record["loot"]["added"]) | set(fill_ins))
-        record["infos"].update({i: infos[i] for i in fill_ins})
-        record["names"].update({i: names_ko.get(i) for i in fill_ins})
+        merge_diffs(record, loot_diff, stat_diff, sources_diff)
+        ids = set(loot_diff["added"]) | set(loot_diff["removed"]) | {c[0] for c in loot_diff["weight"]} | {c[0] for c in stat_diff}
+        record["infos"].update({i: infos[i] for i in ids if i in infos})
+        record["names"].update({i: names_ko.get(i) for i in ids})
         args = (record["loot"], record["stats"], record["infos"], record["names"], record["sources"])
-        title, description = build_item_text(build["version"], *args, kind="update")
+        title, description = build_item_text(build["label"], *args, kind="update")
         item.update(title=title, description=description, detail=build_item_detail(*args))
-        log.info("Added %s to the v%s update entry (FN Api had no record for them before)", ", ".join(fill_ins), build["version"])
+        log.info("Folded later changes into the v%s update entry: %s", build["label"], title)
         return title
-    loot = {"added": sorted(fill_ins), "removed": [], "weight": []}
-    title, description = build_item_text(build["version"], loot, [], infos, names_ko, None, "update")
-    page = next_page(items, state["page_counters"], build["version"])
-    item = make_item(title, description, now, json.dumps([build["build"], "fill-in", loot], sort_keys=True),
-                     build["version"], page, build_item_detail(loot, [], infos, names_ko), "update")
+    title, description = build_item_text(build["label"], loot_diff, stat_diff, infos, names_ko, sources_diff, "update")
+    page = next_page(items, state["page_counters"], build["label"])
+    digest = json.dumps([build["build"], build["label"], loot_diff, stat_diff], sort_keys=True)
+    item = make_item(title, description, now, digest, build["label"], page,
+                     build_item_detail(loot_diff, stat_diff, infos, names_ko, sources_diff), "update")
     items.append(item)
-    state["update_entry"] = update_record(build["build"], item["guid"], loot, [], None, infos, names_ko)
-    log.info("New feed entry (weapons FN Api had no record for before): %s", title)
+    state["update_entry"] = update_record(build["label"], item["guid"], loot_diff, stat_diff, sources_diff, infos, names_ko)
+    log.info("New feed entry: %s", title)
     return title
 
 
@@ -838,6 +900,10 @@ def main() -> int:
 
     build = current_build(api)
     log.info("Fortnite build %s%s", build["build"], " (FN Api still loading it: using what is there)" if build["partial"] else "")
+    build["label"] = entry_version(build["version"], live_version(), state.get("version"))
+    if build["label"] != build["version"]:
+        log.info("Epic is on v%s, FN Api's game files are still v%s: changes are filed under v%s",
+                 build["label"], build["version"], build["label"])
     ops = fetch_hotfixes(api, config["hotfix_file"], state.get("hotfix_ops"))
 
     # Shipped tables only change with a build, so loot sources and shipped rows are
@@ -864,6 +930,7 @@ def main() -> int:
     log.info("Season loot: %d weapons (%d items before filtering)", len(loot), len(loot_all))
 
     same_build = state.get("build") == build["build"]
+    new_version = state.get("version") != build["label"]
     # Items FN Api had no record for in an earlier run of this build (it was still loading)
     fill = state.get("fill") or {}
     was_pending = set(fill.get("pending") or []) if same_build and fill.get("build") == build["build"] else set()
@@ -907,20 +974,22 @@ def main() -> int:
             )
             resolver.save()
         if fill_ins:
-            entry_title = fill_in_update(state, items, build, fill_ins, infos, names_ko, now)
+            entry_title = merge_into_update(state, items, build, {"added": fill_ins, "removed": [], "weight": []},
+                                            [], None, infos, names_ko, now)
         if any(loot_diff.values()) or stat_diff:
-            # A change found right after a new game build is an update; on the same build, a hotfix.
-            kind = "hotfix" if same_build else "update"
-            title, description = build_item_text(build["version"], loot_diff, stat_diff, infos, names_ko, sources_diff, kind)
-            detail = build_item_detail(loot_diff, stat_diff, infos, names_ko, sources_diff)
-            digest = json.dumps([build["build"], loot_diff, stat_diff], sort_keys=True)
-            page = next_page(items, state["page_counters"], build["version"])
-            item = make_item(title, description, now, digest, build["version"], page, detail, kind)
-            items.append(item)
-            if kind == "update":
-                state["update_entry"] = update_record(build["build"], item["guid"], loot_diff, stat_diff, sources_diff, infos, names_ko)
-            entry_title = title
-            log.info("New feed entry: %s", title)
+            if new_version or not same_build:
+                # The first changes of a game version Epic released, or FN Api catching up with its
+                # files: the version's update (one entry per version, later parts folded in).
+                entry_title = merge_into_update(state, items, build, loot_diff, stat_diff, sources_diff, infos, names_ko, now)
+            else:
+                # Same version, same game files: a hotfix.
+                title, description = build_item_text(build["label"], loot_diff, stat_diff, infos, names_ko, sources_diff, "hotfix")
+                detail = build_item_detail(loot_diff, stat_diff, infos, names_ko, sources_diff)
+                digest = json.dumps([build["build"], loot_diff, stat_diff], sort_keys=True)
+                page = next_page(items, state["page_counters"], build["label"])
+                items.append(make_item(title, description, now, digest, build["label"], page, detail, "hotfix"))
+                entry_title = title
+                log.info("New feed entry: %s", title)
         elif not fill_ins:
             log.info("No season loot or weapon stat changes")
         if any(sources_diff.values()):
@@ -935,7 +1004,8 @@ def main() -> int:
 
     plugin_list = ", ".join("`" + s["plugin"] + "`" for s in sources)
     write_job_summary([
-        f"### Fortnite v{build['version']}",
+        f"### Fortnite v{build['label']}"
+        + (f" (FN Api 게임 파일은 아직 v{build['version']})" if build["label"] != build["version"] else ""),
         f"- 전리품 테이블: {plugin_list}",
         f"- 추적 무기: {len(loot)}종, 스탯: {len(stats)}종, 핫픽스 줄: {len(ops)}",
         *([f"- FN Api가 아직 불러오는 중: 기록 없는 항목 {len(pending)}개는 나중에 채움 ({', '.join(pending)})"] if pending
@@ -950,7 +1020,7 @@ def main() -> int:
         {
             "schema_version": SCHEMA_VERSION,
             "build": build["build"],
-            "version": build["version"],
+            "version": build["label"],  # the version entries are filed under (Epic's live version)
             "hotfix_ops": len(ops),
             "cache": cache,
             "loot_source": sources,

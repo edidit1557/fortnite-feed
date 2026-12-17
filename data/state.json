@@ -21090,7 +21090,7 @@
  "hotfix_ops": 1354,
  "items": [
   {
-   "description": "포트나이트 v44.00 배틀로얄 게임플레이 변경 사항\n\n■ 무기 스탯 변경\n- 녹 탤리 산탄총 [고급]: 근거리 피해량 3.5 → 3.3, 중거리 피해량 3.5 → 2.64, 원거리 피해량 1.75 → 1.32, 근거리 건축물 피해량 2.6 → 2.4, 중거리 건축물 피해량 2.6 → 2.4, 원거리 건축물 피해량 2.6 → 2.4, 최대 사거리 건축물 피해량 2.6 → 2.4, 근거리 사거리 768 → 800 외\n- 녹 탤리 산탄총 [영웅]: 근거리 피해량 4 → 3.8, 중거리 피해량 4 → 3.04, 원거리 피해량 2 → 1.52, 근거리 건축물 피해량 2.8 → 2.6, 중거리 건축물 피해량 2.8 → 2.6, 원거리 건축물 피해량 2.8 → 2.6, 최대 사거리 건축물 피해량 2.8 → 2.6, 근거리 사거리 768 → 800 외\n- 녹 탤리 산탄총 [일반]: 근거리 피해량 3.3 → 3.2, 중거리 피해량 3.3 → 2.56, 원거리 피해량 1.65 → 1.28, 근거리 건축물 피해량 2.4 → 2.3, 중거리 건축물 피해량 2.4 → 2.3, 원거리 건축물 피해량 2.4 → 2.3, 최대 사거리 건축물 피해량 2.4 → 2.3, 근거리 사거리 768 → 800 외\n- 녹 탤리 산탄총 [전설]: 근거리 피해량 4.3 → 4, 중거리 피해량 4.3 → 3.2, 원거리 피해량 2.15 → 1.6, 근거리 건축물 피해량 3 → 2.8, 중거리 건축물 피해량 3 → 2.8, 원거리 건축물 피해량 3 → 2.8, 최대 사거리 건축물 피해량 3 → 2.8, 근거리 사거리 768 → 800 외\n- 녹 탤리 산탄총 [희귀]: 근거리 피해량 3.7 → 3.5, 중거리 피해량 3.7 → 2.8, 원거리 피해량 1.85 → 1.4, 근거리 건축물 피해량 2.7 → 2.5, 중거리 건축물 피해량 2.7 → 2.5, 원거리 건축물 피해량 2.7 → 2.5, 최대 사거리 건축물 피해량 2.7 → 2.5, 근거리 사거리 768 → 800 외\n- 벽 수호단 지정사수소총 [고급]: 근거리 피해량 53 → 52, 중거리 피해량 50.88 → 46.8, 원거리 피해량 48.76 → 44.2, 최대 사거리 피해량 46.64 → 41.6, ImpactDmgLong 87.4 → 80.75, ImpactDmgMaxRange 83.6 → 76, ImpactDmgMid 91.2 → 85.5\n- 벽 수호단 지정사수소총 [영웅]: 근거리 피해량 59 → 58, 중거리 피해량 56.64 → 52.2, 원거리 피해량 54.28 → 49.3, 최대 사거리 피해량 51.92 → 46.4, ImpactDmgLong 96.6 → 89.25, ImpactDmgMaxRange 92.4 → 84, ImpactDmgMid 100.8 → 94.5\n- 벽 수호단 지정사수소총 [전설]: 근거리 피해량 62 → 61, 중거리 피해량 59.52 → 54.9, 원거리 피해량 57.04 → 51.85, 최대 사거리 피해량 54.56 → 48.8, ImpactDmgLong 101.2 → 93.5, ImpactDmgMaxRange 96.8 → 88, ImpactDmgMid 105.6 → 99\n- 벽 수호단 지정사수소총 [희귀]: 근거리 피해량 56 → 55, 중거리 피해량 53.76 → 49.5, 원거리 피해량 51.52 → 46.75, 최대 사거리 피해량 49.28 → 44, ImpactDmgLong 92 → 85, ImpactDmgMaxRange 88 → 80, ImpactDmgMid 96 → 90\n- 스탬피드 기관단총 [고급]: 근거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11, 발사 속도 13 → 14\n- 스탬피드 기관단총 [영웅]: 근거리 건축물 피해량 12 → 13, 중거리 건축물 피해량 12 → 13, 원거리 건축물 피해량 12 → 13, 최대 사거리 건축물 피해량 12 → 13, 발사 속도 13 → 14\n- 스탬피드 기관단총 [일반]: 근거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11, 발사 속도 13 → 14\n- 스탬피드 기관단총 [전설]: 근거리 건축물 피해량 12 → 13, 중거리 건축물 피해량 12 → 13, 원거리 건축물 피해량 12 → 13, 최대 사거리 건축물 피해량 12 → 13, 발사 속도 13 → 14\n- 스탬피드 기관단총 [희귀]: 근거리 건축물 피해량 11 → 12, 중거리 건축물 피해량 11 → 12, 원거리 건축물 피해량 11 → 12, 최대 사거리 건축물 피해량 11 → 12, 발사 속도 13 → 14\n- 스트라이커 돌격소총 [고급]: 근거리 피해량 19 → 20, 중거리 피해량 17.1 → 18, 원거리 피해량 15.2 → 16, 최대 사거리 피해량 15.2 → 16\n- 스트라이커 돌격소총 [영웅]: 근거리 피해량 21 → 22, 중거리 피해량 18.9 → 19.8, 원거리 피해량 16.8 → 17.6, 최대 사거리 피해량 16.8 → 17.6\n- 스트라이커 돌격소총 [일반]: 근거리 피해량 18 → 19, 중거리 피해량 16.2 → 17.1, 원거리 피해량 14.4 → 15.2, 최대 사거리 피해량 14.4 → 15.2\n- 스트라이커 돌격소총 [전설]: 근거리 피해량 22 → 23, 중거리 피해량 19.8 → 20.7, 원거리 피해량 17.6 → 18.4, 최대 사거리 피해량 17.6 → 18.4\n- 스트라이커 돌격소총 [희귀]: 근거리 피해량 20 → 21, 중거리 피해량 18 → 18.9, 원거리 피해량 16 → 16.8, 최대 사거리 피해량 16 → 16.8\n- 인피니트 녹 탤리 산탄총 [이색]: 근거리 피해량 4.4 → 4.2, 중거리 피해량 4.4 → 3.36, 원거리 피해량 2.2 → 1.68, 근거리 건축물 피해량 3.1 → 2.9, 중거리 건축물 피해량 3.1 → 2.9, 원거리 건축물 피해량 3.1 → 2.9, 최대 사거리 건축물 피해량 3.1 → 2.9, 근거리 사거리 768 → 800 외\n- 외 9건\n\n출처: FN Api(https://fn-api.cc)가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 이전 상태와 비교해 자동으로 만든 비공식 피드입니다. Epic Games와 관련이 없으며 공식 패치 노트가 아닙니다.\n무기 이름은 게임에 들어 있는 공식 한국어 번역을 사용합니다.",
+   "description": "포트나이트 v44.10 배틀로얄 게임플레이 변경 사항\n\n■ 무기 스탯 변경\n- 녹 탤리 산탄총 [고급]: 근거리 피해량 3.5 → 3.3, 중거리 피해량 3.5 → 2.64, 원거리 피해량 1.75 → 1.32, 근거리 건축물 피해량 2.6 → 2.4, 중거리 건축물 피해량 2.6 → 2.4, 원거리 건축물 피해량 2.6 → 2.4, 최대 사거리 건축물 피해량 2.6 → 2.4, 근거리 사거리 768 → 800 외\n- 녹 탤리 산탄총 [영웅]: 근거리 피해량 4 → 3.8, 중거리 피해량 4 → 3.04, 원거리 피해량 2 → 1.52, 근거리 건축물 피해량 2.8 → 2.6, 중거리 건축물 피해량 2.8 → 2.6, 원거리 건축물 피해량 2.8 → 2.6, 최대 사거리 건축물 피해량 2.8 → 2.6, 근거리 사거리 768 → 800 외\n- 녹 탤리 산탄총 [일반]: 근거리 피해량 3.3 → 3.2, 중거리 피해량 3.3 → 2.56, 원거리 피해량 1.65 → 1.28, 근거리 건축물 피해량 2.4 → 2.3, 중거리 건축물 피해량 2.4 → 2.3, 원거리 건축물 피해량 2.4 → 2.3, 최대 사거리 건축물 피해량 2.4 → 2.3, 근거리 사거리 768 → 800 외\n- 녹 탤리 산탄총 [전설]: 근거리 피해량 4.3 → 4, 중거리 피해량 4.3 → 3.2, 원거리 피해량 2.15 → 1.6, 근거리 건축물 피해량 3 → 2.8, 중거리 건축물 피해량 3 → 2.8, 원거리 건축물 피해량 3 → 2.8, 최대 사거리 건축물 피해량 3 → 2.8, 근거리 사거리 768 → 800 외\n- 녹 탤리 산탄총 [희귀]: 근거리 피해량 3.7 → 3.5, 중거리 피해량 3.7 → 2.8, 원거리 피해량 1.85 → 1.4, 근거리 건축물 피해량 2.7 → 2.5, 중거리 건축물 피해량 2.7 → 2.5, 원거리 건축물 피해량 2.7 → 2.5, 최대 사거리 건축물 피해량 2.7 → 2.5, 근거리 사거리 768 → 800 외\n- 벽 수호단 지정사수소총 [고급]: 근거리 피해량 53 → 52, 중거리 피해량 50.88 → 46.8, 원거리 피해량 48.76 → 44.2, 최대 사거리 피해량 46.64 → 41.6, ImpactDmgLong 87.4 → 80.75, ImpactDmgMaxRange 83.6 → 76, ImpactDmgMid 91.2 → 85.5\n- 벽 수호단 지정사수소총 [영웅]: 근거리 피해량 59 → 58, 중거리 피해량 56.64 → 52.2, 원거리 피해량 54.28 → 49.3, 최대 사거리 피해량 51.92 → 46.4, ImpactDmgLong 96.6 → 89.25, ImpactDmgMaxRange 92.4 → 84, ImpactDmgMid 100.8 → 94.5\n- 벽 수호단 지정사수소총 [전설]: 근거리 피해량 62 → 61, 중거리 피해량 59.52 → 54.9, 원거리 피해량 57.04 → 51.85, 최대 사거리 피해량 54.56 → 48.8, ImpactDmgLong 101.2 → 93.5, ImpactDmgMaxRange 96.8 → 88, ImpactDmgMid 105.6 → 99\n- 벽 수호단 지정사수소총 [희귀]: 근거리 피해량 56 → 55, 중거리 피해량 53.76 → 49.5, 원거리 피해량 51.52 → 46.75, 최대 사거리 피해량 49.28 → 44, ImpactDmgLong 92 → 85, ImpactDmgMaxRange 88 → 80, ImpactDmgMid 96 → 90\n- 스탬피드 기관단총 [고급]: 근거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11, 발사 속도 13 → 14\n- 스탬피드 기관단총 [영웅]: 근거리 건축물 피해량 12 → 13, 중거리 건축물 피해량 12 → 13, 원거리 건축물 피해량 12 → 13, 최대 사거리 건축물 피해량 12 → 13, 발사 속도 13 → 14\n- 스탬피드 기관단총 [일반]: 근거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11, 발사 속도 13 → 14\n- 스탬피드 기관단총 [전설]: 근거리 건축물 피해량 12 → 13, 중거리 건축물 피해량 12 → 13, 원거리 건축물 피해량 12 → 13, 최대 사거리 건축물 피해량 12 → 13, 발사 속도 13 → 14\n- 스탬피드 기관단총 [희귀]: 근거리 건축물 피해량 11 → 12, 중거리 건축물 피해량 11 → 12, 원거리 건축물 피해량 11 → 12, 최대 사거리 건축물 피해량 11 → 12, 발사 속도 13 → 14\n- 스트라이커 돌격소총 [고급]: 근거리 피해량 19 → 20, 중거리 피해량 17.1 → 18, 원거리 피해량 15.2 → 16, 최대 사거리 피해량 15.2 → 16\n- 스트라이커 돌격소총 [영웅]: 근거리 피해량 21 → 22, 중거리 피해량 18.9 → 19.8, 원거리 피해량 16.8 → 17.6, 최대 사거리 피해량 16.8 → 17.6\n- 스트라이커 돌격소총 [일반]: 근거리 피해량 18 → 19, 중거리 피해량 16.2 → 17.1, 원거리 피해량 14.4 → 15.2, 최대 사거리 피해량 14.4 → 15.2\n- 스트라이커 돌격소총 [전설]: 근거리 피해량 22 → 23, 중거리 피해량 19.8 → 20.7, 원거리 피해량 17.6 → 18.4, 최대 사거리 피해량 17.6 → 18.4\n- 스트라이커 돌격소총 [희귀]: 근거리 피해량 20 → 21, 중거리 피해량 18 → 18.9, 원거리 피해량 16 → 16.8, 최대 사거리 피해량 16 → 16.8\n- 인피니트 녹 탤리 산탄총 [이색]: 근거리 피해량 4.4 → 4.2, 중거리 피해량 4.4 → 3.36, 원거리 피해량 2.2 → 1.68, 근거리 건축물 피해량 3.1 → 2.9, 중거리 건축물 피해량 3.1 → 2.9, 원거리 건축물 피해량 3.1 → 2.9, 최대 사거리 건축물 피해량 3.1 → 2.9, 근거리 사거리 768 → 800 외\n- 외 9건\n\n출처: FN Api(https://fn-api.cc)가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 이전 상태와 비교해 자동으로 만든 비공식 피드입니다. Epic Games와 관련이 없으며 공식 패치 노트가 아닙니다.\n무기 이름은 게임에 들어 있는 공식 한국어 번역을 사용합니다.",
    "detail": {
     "groups": [
      {
@@ -22589,12 +22589,12 @@
     "source": "auto"
    },
    "guid": "fnkr-f129577a7e7f4e8aacac",
-   "kind": "hotfix",
-   "link": "https://edidit1557.github.io/fortnite-feed/updates/v44.00/3/",
-   "page": 3,
+   "kind": "update",
+   "link": "https://edidit1557.github.io/fortnite-feed/updates/v44.10/1/",
+   "page": 1,
    "published": "2026-12-17T10:27:18Z",
-   "title": "포트나이트 v44.00 핫픽스 — 스탯 변경 10종",
-   "version": "44.00"
+   "title": "포트나이트 v44.10 업데이트 — 스탯 변경 10종",
+   "version": "44.10"
   },
   {
    "description": "포트나이트 v44.00 배틀로얄 게임플레이 변경 사항\n\n■ 무기 스탯 변경\n- 랜스헤드 권총 [고급]: 근거리 피해량 17 → 18, 중거리 피해량 15.3 → 16.2, 원거리 피해량 12.75 → 13.5, 최대 사거리 피해량 8.5 → 9, 근거리 건축물 피해량 13 → 14, 중거리 건축물 피해량 13 → 14, 원거리 건축물 피해량 13 → 14, 최대 사거리 건축물 피해량 13 → 14\n- 랜스헤드 권총 [영웅]: 근거리 피해량 19 → 20, 중거리 피해량 17.1 → 18, 원거리 피해량 14.25 → 15, 최대 사거리 피해량 9.5 → 10, 근거리 건축물 피해량 15 → 16, 중거리 건축물 피해량 15 → 16, 원거리 건축물 피해량 15 → 16, 최대 사거리 건축물 피해량 15 → 16\n- 랜스헤드 권총 [일반]: 근거리 피해량 16 → 17, 중거리 피해량 14.4 → 15.3, 원거리 피해량 12 → 12.75, 최대 사거리 피해량 8 → 8.5, 근거리 건축물 피해량 13 → 14, 중거리 건축물 피해량 13 → 14, 원거리 건축물 피해량 13 → 14, 최대 사거리 건축물 피해량 13 → 14\n- 랜스헤드 권총 [전설]: 근거리 피해량 20 → 21, 중거리 피해량 18 → 18.9, 원거리 피해량 15 → 15.75, 최대 사거리 피해량 10 → 10.5, 근거리 건축물 피해량 15 → 17, 중거리 건축물 피해량 15 → 17, 원거리 건축물 피해량 15 → 17, 최대 사거리 건축물 피해량 15 → 17\n- 랜스헤드 권총 [희귀]: 근거리 피해량 18 → 19, 중거리 피해량 16.2 → 17.1, 원거리 피해량 13.5 → 14.25, 최대 사거리 피해량 9 → 9.5, 근거리 건축물 피해량 14 → 15, 중거리 건축물 피해량 14 → 15, 원거리 건축물 피해량 14 → 15, 최대 사거리 건축물 피해량 14 → 15\n- 벽 수호단 지정사수소총 [고급]: 근거리 피해량 55 → 53, 중거리 피해량 52.25 → 50.88, 원거리 피해량 49.5 → 48.76, 최대 사거리 피해량 46.75 → 46.64\n- 벽 수호단 지정사수소총 [영웅]: 근거리 피해량 61 → 59, 중거리 피해량 57.95 → 56.64, 원거리 피해량 54.9 → 54.28, 최대 사거리 피해량 51.85 → 51.92\n- 벽 수호단 지정사수소총 [전설]: 근거리 피해량 64 → 62, 중거리 피해량 60.8 → 59.52, 원거리 피해량 57.6 → 57.04, 최대 사거리 피해량 54.4 → 54.56\n- 벽 수호단 지정사수소총 [희귀]: 근거리 피해량 58 → 56, 중거리 피해량 55.1 → 53.76, 원거리 피해량 52.2 → 51.52, 최대 사거리 피해량 49.3 → 49.28\n- 보호막 파괴 돌격소총 [고급]: 근거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11\n- 보호막 파괴 돌격소총 [영웅]: 근거리 건축물 피해량 11 → 13, 중거리 건축물 피해량 11 → 13, 원거리 건축물 피해량 11 → 13, 최대 사거리 건축물 피해량 11 → 13\n- 보호막 파괴 돌격소총 [일반]: 근거리 건축물 피해량 9 → 10, 중거리 건축물 피해량 9 → 10, 원거리 건축물 피해량 9 → 10, 최대 사거리 건축물 피해량 9 → 10\n- 보호막 파괴 돌격소총 [전설]: 근거리 건축물 피해량 11 → 13, 중거리 건축물 피해량 11 → 13, 원거리 건축물 피해량 11 → 13, 최대 사거리 건축물 피해량 11 → 13\n- 보호막 파괴 돌격소총 [희귀]: 근거리 건축물 피해량 10 → 12, 중거리 건축물 피해량 10 → 12, 원거리 건축물 피해량 10 → 12, 최대 사거리 건축물 피해량 10 → 12\n- 스탬피드 기관단총 [영웅]: 근거리 피해량 14 → 15, 중거리 피해량 9.8 → 10.5, 원거리 피해량 7.7 → 8.25, 최대 사거리 피해량 7 → 7.5, 근거리 건축물 피해량 11 → 12, 중거리 건축물 피해량 11 → 12, 원거리 건축물 피해량 11 → 12, 최대 사거리 건축물 피해량 11 → 12\n- 스탬피드 기관단총 [일반]: 근거리 피해량 12 → 13, 중거리 피해량 8.4 → 9.1, 원거리 피해량 6.6 → 7.15, 최대 사거리 피해량 6 → 6.5, 근거리 건축물 피해량 9 → 10, 중거리 건축물 피해량 9 → 10, 원거리 건축물 피해량 9 → 10, 최대 사거리 건축물 피해량 9 → 10\n- 스탬피드 기관단총 [전설]: 근거리 건축물 피해량 11 → 12, 중거리 건축물 피해량 11 → 12, 원거리 건축물 피해량 11 → 12, 최대 사거리 건축물 피해량 11 → 12\n- 스탬피드 기관단총 [희귀]: 근거리 피해량 13 → 14, 중거리 피해량 9.1 → 9.8, 원거리 피해량 7.15 → 7.7, 최대 사거리 피해량 6.5 → 7, 근거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11\n- 인피니트 랜스헤드 권총 [이색]: 근거리 건축물 피해량 450 → 280, 중거리 건축물 피해량 250 → 140, 원거리 건축물 피해량 75 → 70, 최대 사거리 건축물 피해량 50 → 70\n- 인피니트 마지막 숨결 권총: 근거리 피해량 14 → 13, 중거리 피해량 14 → 13, 원거리 피해량 13 → 12, 최대 사거리 피해량 12 → 11, 헤드샷 배율 1.85 → 1.75, 취약 부위 배율 1.85 → 1.75\n- 외 9건\n\n출처: FN Api(https://fn-api.cc)가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 이전 상태와 비교해 자동으로 만든 비공식 피드입니다. Epic Games와 관련이 없으며 공식 패치 노트가 아닙니다.\n무기 이름은 게임에 들어 있는 공식 한국어 번역을 사용합니다.",
@@ -30268,7 +30268,8 @@
  ],
  "page_counters": {
   "43.11": 1,
-  "44.00": 3
+  "44.00": 3,
+  "44.10": 1
  },
  "schema_version": 4,
  "site_news": {
@@ -32822,119 +32823,8 @@
   }
  },
  "update_entry": {
-  "build": "++Fortnite+Release-44.00-CL-61084164",
-  "guid": "fnkr-c6f01ae8f12629c37a09",
+  "guid": "fnkr-f129577a7e7f4e8aacac",
   "infos": {
-   "WID_Assault_Flintlock_Athena_R": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_r/icon.png",
-    "name": "Bundlebuss Repeater Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Assault_Delilah_Fast_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Assault_Flintlock_Athena_SR": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_sr/icon.png",
-    "name": "Bundlebuss Repeater Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Assault_Delilah_Fast_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Assault_Flintlock_Athena_UC": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_uc/icon.png",
-    "name": "Bundlebuss Repeater Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Assault_Delilah_Fast_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Assault_Flintlock_Athena_UR": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_ur/icon.png",
-    "name": "Amplified Bundlebuss Repeater Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_UR",
-    "rarity": "Mythic",
-    "stat_row": "Assault_Delilah_Fast_Athena_UR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Assault_Flintlock_Athena_VR": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_flintlock_athena_vr/icon.png",
-    "name": "Bundlebuss Repeater Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Rifle/WID_Assault_Flintlock_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Assault_Delilah_Fast_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Assault_Heavy_Recoil_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_c/icon.png",
-    "name": "Hammer Assault Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_C",
-    "rarity": "Common",
-    "stat_row": "Assault_Heavy_Recoil_Athena_C_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Assault_Heavy_Recoil_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_r/icon.png",
-    "name": "Hammer Assault Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Assault_Heavy_Recoil_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Assault_Heavy_Recoil_Athena_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_sr/icon.png",
-    "name": "Hammer Assault Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Assault_Heavy_Recoil_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Assault_Heavy_Recoil_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_uc/icon.png",
-    "name": "Hammer Assault Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Assault_Heavy_Recoil_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Assault_Heavy_Recoil_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_assault_heavy_recoil_athena_vr/icon.png",
-    "name": "Hammer Assault Rifle",
-    "path": "FortniteGame/Plugins/GameFeatures/DaisyWeaponGameplay/Content/Items/Weapons/Assault/WID_Assault_Heavy_Recoil_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Assault_Heavy_Recoil_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
    "WID_Assault_TurtlePecan_Crownholder_Athena_C": {
     "build": "++Fortnite+Release-44.00-CL-61084164",
     "category": "Assault",
@@ -33067,105 +32957,6 @@
     "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
     "weapon": true
    },
-   "WID_BloomingPledgeFerry_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "BloomingPledge",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_bloomingpledgeferry_r/icon.png",
-    "name": "Gambit's Deck",
-    "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeFerry/Content/Gameplay/WID_BloomingPledgeFerry_R",
-    "rarity": "Rare",
-    "stat_row": "BloomingPledge_Ferry_R",
-    "stat_table": "/BloomingPledgeFerry/DataTables/BloomingPledgeFerryRangeWeapons",
-    "weapon": true
-   },
-   "WID_BloomingPledgeFerry_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "BloomingPledge",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_bloomingpledgeferry_sr/icon.png",
-    "name": "Gambit's Deck",
-    "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeFerry/Content/Gameplay/WID_BloomingPledgeFerry_SR",
-    "rarity": "Legendary",
-    "stat_row": "BloomingPledge_Ferry_SR",
-    "stat_table": "/BloomingPledgeFerry/DataTables/BloomingPledgeFerryRangeWeapons",
-    "weapon": true
-   },
-   "WID_BloomingPledgeFerry_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "BloomingPledge",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_bloomingpledgeferry_uc/icon.png",
-    "name": "Gambit's Deck",
-    "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeFerry/Content/Gameplay/WID_BloomingPledgeFerry_UC",
-    "rarity": "Uncommon",
-    "stat_row": "BloomingPledge_Ferry_UC",
-    "stat_table": "/BloomingPledgeFerry/DataTables/BloomingPledgeFerryRangeWeapons",
-    "weapon": true
-   },
-   "WID_BloomingPledgeFerry_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "BloomingPledge",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_bloomingpledgeferry_vr/icon.png",
-    "name": "Gambit's Deck",
-    "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeFerry/Content/Gameplay/WID_BloomingPledgeFerry_VR",
-    "rarity": "Epic",
-    "stat_row": "BloomingPledge_Ferry_VR",
-    "stat_table": "/BloomingPledgeFerry/DataTables/BloomingPledgeFerryRangeWeapons",
-    "weapon": true
-   },
-   "WID_BloomingPledgeFerry_X": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "BloomingPledge",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_bloomingpledgeferry_x/icon.png",
-    "name": "Infinite Gambit's Deck",
-    "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeFerry/Content/Gameplay/WID_BloomingPledgeFerry_X",
-    "rarity": "Exotic",
-    "stat_row": "BloomingPledge_Ferry_X",
-    "stat_table": "/BloomingPledgeFerry/DataTables/BloomingPledgeFerryRangeWeapons",
-    "weapon": true
-   },
-   "WID_Blooming_Pledge_Rumor_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": null,
-    "icon": "https://cdn.fn-api.cc/weapons/wid_blooming_pledge_rumor_r/icon.png",
-    "name": "Stormbreaker",
-    "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeRumor/Content/Gameplay/WID_Blooming_Pledge_Rumor_R",
-    "rarity": "Rare",
-    "stat_row": "BloomingPledge_Rumor_R",
-    "stat_table": "/BloomingPledgeSharedGameplay/DataTables/BloomingPledgeMeleeWeapons",
-    "weapon": true
-   },
-   "WID_Blooming_Pledge_Rumor_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": null,
-    "icon": "https://cdn.fn-api.cc/weapons/wid_blooming_pledge_rumor_sr/icon.png",
-    "name": "Stormbreaker",
-    "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeRumor/Content/Gameplay/WID_Blooming_Pledge_Rumor_SR",
-    "rarity": "Legendary",
-    "stat_row": "BloomingPledge_Rumor_SR",
-    "stat_table": "/BloomingPledgeSharedGameplay/DataTables/BloomingPledgeMeleeWeapons",
-    "weapon": true
-   },
-   "WID_Blooming_Pledge_Rumor_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": null,
-    "icon": "https://cdn.fn-api.cc/weapons/wid_blooming_pledge_rumor_uc/icon.png",
-    "name": "Stormbreaker",
-    "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeRumor/Content/Gameplay/WID_Blooming_Pledge_Rumor_UC",
-    "rarity": "Uncommon",
-    "stat_row": "BloomingPledge_Rumor_UC",
-    "stat_table": "/BloomingPledgeSharedGameplay/DataTables/BloomingPledgeMeleeWeapons",
-    "weapon": true
-   },
-   "WID_Blooming_Pledge_Rumor_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": null,
-    "icon": "https://cdn.fn-api.cc/weapons/wid_blooming_pledge_rumor_vr/icon.png",
-    "name": "Stormbreaker",
-    "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeRumor/Content/Gameplay/WID_Blooming_Pledge_Rumor_VR",
-    "rarity": "Epic",
-    "stat_row": "BloomingPledge_Rumor_VR",
-    "stat_table": "/BloomingPledgeSharedGameplay/DataTables/BloomingPledgeMeleeWeapons",
-    "weapon": true
-   },
    "WID_DMR_TurtlePecan_Thermal_Athena_R": {
     "build": "++Fortnite+Release-44.00-CL-61084164",
     "category": "DMR",
@@ -33219,479 +33010,6 @@
     "rarity": "Exotic",
     "stat_row": "DMR_TurtlePecan_WallWarden_X_UR_Ore_T03",
     "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_R": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_r/icon.png",
-    "name": "Usopp's Slingshot",
-    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "DMR_Delilah_Slingshot_HarmlessThrift_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_SR": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_sr/icon.png",
-    "name": "Usopp's Slingshot",
-    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "DMR_Delilah_Slingshot_HarmlessThrift_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_UC": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_uc/icon.png",
-    "name": "Usopp's Slingshot",
-    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "DMR_Delilah_Slingshot_HarmlessThrift_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_UR": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_ur/icon.png",
-    "name": "Usopp's Galaxy Slingshot",
-    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_UR",
-    "rarity": "Mythic",
-    "stat_row": "DMR_Delilah_Slingshot_HarmlessThrift_Athena_UR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_VR": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_delilah_slingshot_harmlessthrift_athena_vr/icon.png",
-    "name": "Usopp's Slingshot",
-    "path": "FortniteGame/Plugins/GameFeatures/HarmlessThriftWeaponGameplay/Content/Gameplay/HarmlessThrift_Slingshot/WID_Delilah_Slingshot_HarmlessThrift_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "DMR_Delilah_Slingshot_HarmlessThrift_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_GraftedCrunchy_Alt": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": null,
-    "icon": "https://cdn.fn-api.cc/weapons/wid_graftedcrunchy_alt/icon.png",
-    "name": "Zoro's Three Sword Style",
-    "path": "FortniteGame/Plugins/GameFeatures/SecretBasement/Content/Yoga/WID_GraftedCrunchy_Alt",
-    "rarity": null,
-    "stat_row": "GraftedCrunchy",
-    "stat_table": "/SecretBasement/Yoga/DataTables/GraftedCrunchy_RangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_CorePistol_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_c/icon.png",
-    "name": "Sidearm Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_C",
-    "rarity": "Common",
-    "stat_row": "Pistol_Standard_Sidearm_Athena_C_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_CorePistol_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_r/icon.png",
-    "name": "Sidearm Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Pistol_Standard_Sidearm_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_CorePistol_Athena_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_sr/icon.png",
-    "name": "Sidearm Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Pistol_Standard_Sidearm_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_CorePistol_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_uc/icon.png",
-    "name": "Sidearm Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Pistol_Standard_Sidearm_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_CorePistol_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_corepistol_athena_vr/icon.png",
-    "name": "Sidearm Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/CorePistol/WID_Pistol_CorePistol_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Pistol_Standard_Sidearm_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Flintlock_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_c/icon.png",
-    "name": "Flint-Knock Pistol",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Flintlock_Athena_C",
-    "rarity": "Common",
-    "stat_row": "Pistol_Flintlock_Athena_C_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Flintlock_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_r/icon.png",
-    "name": "Flint-Knock Pistol",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Flintlock_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Pistol_Flintlock_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Flintlock_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_uc/icon.png",
-    "name": "Flint-Knock Pistol",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Flintlock_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Pistol_Flintlock_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Flintlock_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_flintlock_athena_vr/icon.png",
-    "name": "Flint-Knock Pistol",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Flintlock_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Pistol_Flintlock_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Machine_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_c/icon.png",
-    "name": "Machine SMG",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_C",
-    "rarity": "Common",
-    "stat_row": "Pistol_Machine_Athena_C_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Machine_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_r/icon.png",
-    "name": "Machine SMG",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Pistol_Machine_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Machine_Athena_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_sr/icon.png",
-    "name": "Machine SMG",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Pistol_Machine_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Machine_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_uc/icon.png",
-    "name": "Machine SMG",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Pistol_Machine_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Machine_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_machine_athena_vr/icon.png",
-    "name": "Machine SMG",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Machine_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Pistol_Machine_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Scavenger_Athena_R_Ore_T03": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_r_ore_t03/icon.png",
-    "name": "Tactical Submachine Gun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_R_Ore_T03",
-    "rarity": "Rare",
-    "stat_row": "Pistol_Scavenger_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Scavenger_Athena_SR_Ore_T03": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_sr_ore_t03/icon.png",
-    "name": "Tactical Submachine Gun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_SR_Ore_T03",
-    "rarity": "Legendary",
-    "stat_row": "Pistol_Scavenger_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Scavenger_Athena_UC_Ore_T03": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_uc_ore_t03/icon.png",
-    "name": "Tactical Submachine Gun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_UC_Ore_T03",
-    "rarity": "Uncommon",
-    "stat_row": "Pistol_Scavenger_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Scavenger_Athena_UR_Ore_T03": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_ur_ore_t03/icon.png",
-    "name": "Throttled Tactical Submachine Gun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_UR_Ore_T03",
-    "rarity": "Mythic",
-    "stat_row": "Pistol_Scavenger_Athena_UR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Pistol_Scavenger_Athena_VR_Ore_T03": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_pistol_scavenger_athena_vr_ore_t03/icon.png",
-    "name": "Tactical Submachine Gun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Pistol_Scavenger_Athena_VR_Ore_T03",
-    "rarity": "Epic",
-    "stat_row": "Pistol_Scavenger_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_SMG_FirePetal_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_smg_firepetal_athena_c/icon.png",
-    "name": "Veiled Precision SMG",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_SMG/WID_SMG_FirePetal_Athena_C",
-    "rarity": "Common",
-    "stat_row": "SMG_FirePetal_Core_Athena_C_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_SMG_FirePetal_Athena_IX": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_smg_firepetal_athena_ix/icon.png",
-    "name": "Infinite Veiled Precision SMG",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanExoticGameplay/Content/Gameplay/SMG/FirePetalIX/WID_SMG_FirePetal_Athena_IX",
-    "rarity": null,
-    "stat_row": "SMG_FirePetal_Core_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_SMG_FirePetal_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_smg_firepetal_athena_r/icon.png",
-    "name": "Veiled Precision SMG",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_SMG/WID_SMG_FirePetal_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "SMG_FirePetal_Core_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_SMG_FirePetal_Athena_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_smg_firepetal_athena_sr/icon.png",
-    "name": "Veiled Precision SMG",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_SMG/WID_SMG_FirePetal_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "SMG_FirePetal_Core_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_SMG_FirePetal_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_smg_firepetal_athena_uc/icon.png",
-    "name": "Veiled Precision SMG",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_SMG/WID_SMG_FirePetal_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "SMG_FirePetal_Core_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_SMG_FirePetal_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_smg_firepetal_athena_vr/icon.png",
-    "name": "Veiled Precision SMG",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_SMG/WID_SMG_FirePetal_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "SMG_FirePetal_Core_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_SMG_SnoringDweller_Athena_X": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "SMG",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_smg_snoringdweller_athena_x/icon.png",
-    "name": "Lil Uzi Vert’s Lil' SMG",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/SnoringDweller_SMG/WID_SMG_SnoringDweller_Athena_X",
-    "rarity": "Exotic",
-    "stat_row": "SMG_Delilah_SnoringDweller_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Auto_Paprika_HS_Athena_UR_Boss": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_auto_paprika_hs_athena_ur_boss/icon.png",
-    "name": "Oscar's Frenzy Auto Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/PaprikaCoreWeapons/Content/Items/Weapons/PaprikaShotgun_DPS/Hitscan/WID_Shotgun_Auto_Paprika_HS_Athena_UR_Boss",
-    "rarity": "Mythic",
-    "stat_row": "Shotgun_Paprika_Auto_Athena_UR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Break_Flintlock_Athena_R": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_r/icon.png",
-    "name": "Gilded Dragoon Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Shotgun_Delilah_SingleFire_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Break_Flintlock_Athena_SR": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_sr/icon.png",
-    "name": "Gilded Dragoon Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Shotgun_Delilah_SingleFire_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Break_Flintlock_Athena_UC": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_uc/icon.png",
-    "name": "Gilded Dragoon Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Shotgun_Delilah_SingleFire_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Break_Flintlock_Athena_UR": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_ur/icon.png",
-    "name": "Headhunter Gilded Dragoon Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_UR",
-    "rarity": "Mythic",
-    "stat_row": "Shotgun_Delilah_SingleFire_Athena_UR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Break_Flintlock_Athena_VR": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_break_flintlock_athena_vr/icon.png",
-    "name": "Gilded Dragoon Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/Shotgun/WID_Shotgun_Break_Flintlock_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Shotgun_Delilah_SingleFire_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_CoreDPS_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_c/icon.png",
-    "name": "Auto Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/DPSShotgun/WID_Shotgun_CoreDPS_Athena_C",
-    "rarity": "Common",
-    "stat_row": "Shotgun_Automatic_Core_Athena_C_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_CoreDPS_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_r/icon.png",
-    "name": "Auto Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/DPSShotgun/WID_Shotgun_CoreDPS_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Shotgun_Automatic_Core_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_CoreDPS_Athena_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_sr/icon.png",
-    "name": "Auto Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/DPSShotgun/WID_Shotgun_CoreDPS_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Shotgun_Automatic_Core_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_CoreDPS_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_uc/icon.png",
-    "name": "Auto Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/DPSShotgun/WID_Shotgun_CoreDPS_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Shotgun_Automatic_Core_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_CoreDPS_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_coredps_athena_vr/icon.png",
-    "name": "Auto Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FlipperGameplay/Content/Items/Weapons/DPSShotgun/WID_Shotgun_CoreDPS_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Shotgun_Automatic_Core_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
     "weapon": true
    },
    "WID_Shotgun_LoopSiphon_Athena_C": {
@@ -33760,314 +33078,6 @@
     "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
     "weapon": true
    },
-   "WID_Shotgun_Pump_FirePetal_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_c/icon.png",
-    "name": "Sentinel Pump Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_C",
-    "rarity": "Common",
-    "stat_row": "Shotgun_FirePetal_Pump_Athena_C_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Pump_FirePetal_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_r/icon.png",
-    "name": "Sentinel Pump Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Shotgun_FirePetal_Pump_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Pump_FirePetal_Athena_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_sr/icon.png",
-    "name": "Sentinel Pump Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Shotgun_FirePetal_Pump_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Pump_FirePetal_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_uc/icon.png",
-    "name": "Sentinel Pump Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Shotgun_FirePetal_Pump_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Pump_FirePetal_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_pump_firepetal_athena_vr/icon.png",
-    "name": "Sentinel Pump Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/FirePetalWeaponGameplay/Content/Gameplay/FirePetal_PumpShotgun/WID_Shotgun_Pump_FirePetal_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Shotgun_FirePetal_Pump_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Swing_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_c/icon.png",
-    "name": "Lever Action Shotgun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_C",
-    "rarity": "Common",
-    "stat_row": "Shotgun_Swing_Athena_C_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Swing_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_r/icon.png",
-    "name": "Lever Action Shotgun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Shotgun_Swing_Athena_R_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Swing_Athena_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_sr/icon.png",
-    "name": "Lever Action Shotgun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Shotgun_Swing_Athena_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Swing_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_uc/icon.png",
-    "name": "Lever Action Shotgun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Shotgun_Swing_Athena_UC_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_Swing_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_swing_athena_vr/icon.png",
-    "name": "Lever Action Shotgun",
-    "path": "FortniteGame/Content/Athena/Items/Weapons/WID_Shotgun_Swing_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Shotgun_Swing_Athena_VR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
-   },
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_turtlepecan_thunderpump_athena_c/icon.png",
-    "name": "Thunder Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/ThunderPump/WID_Shotgun_TurtlePecan_ThunderPump_Athena_C",
-    "rarity": "Common",
-    "stat_row": "Shotgun_TurtlePecan_ThunderPump_Athena_C_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_turtlepecan_thunderpump_athena_r/icon.png",
-    "name": "Thunder Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/ThunderPump/WID_Shotgun_TurtlePecan_ThunderPump_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Shotgun_TurtlePecan_ThunderPump_Athena_R_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_turtlepecan_thunderpump_athena_sr/icon.png",
-    "name": "Thunder Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/ThunderPump/WID_Shotgun_TurtlePecan_ThunderPump_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Shotgun_TurtlePecan_ThunderPump_Athena_SR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_turtlepecan_thunderpump_athena_uc/icon.png",
-    "name": "Thunder Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/ThunderPump/WID_Shotgun_TurtlePecan_ThunderPump_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Shotgun_TurtlePecan_ThunderPump_Athena_UC_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_turtlepecan_thunderpump_athena_vr/icon.png",
-    "name": "Thunder Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/ThunderPump/WID_Shotgun_TurtlePecan_ThunderPump_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Shotgun_TurtlePecan_ThunderPump_Athena_VR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_X": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_turtlepecan_thunderpump_athena_x/icon.png",
-    "name": "Infinite Thunder Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanExoticGameplay/Content/Gameplay/Shotguns/WID_Shotgun_TurtlePecan_ThunderPump_Athena_X",
-    "rarity": "Exotic",
-    "stat_row": "Shotgun_TurtlePecan_ThunderPump_Athena_X_UR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_Fang_Pistol_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_c/icon.png",
-    "name": "Lancehead Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FangPistol/WID_TurtlePecan_Fang_Pistol_C",
-    "rarity": "Common",
-    "stat_row": "Pistol_FillerGrunt_Fang_Athena_C_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_Fang_Pistol_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_r/icon.png",
-    "name": "Lancehead Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FangPistol/WID_TurtlePecan_Fang_Pistol_R",
-    "rarity": "Rare",
-    "stat_row": "Pistol_FillerGrunt_Fang_Athena_R_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_Fang_Pistol_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_sr/icon.png",
-    "name": "Lancehead Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FangPistol/WID_TurtlePecan_Fang_Pistol_SR",
-    "rarity": "Legendary",
-    "stat_row": "Pistol_FillerGrunt_Fang_Athena_SR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_Fang_Pistol_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_uc/icon.png",
-    "name": "Lancehead Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FangPistol/WID_TurtlePecan_Fang_Pistol_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Pistol_FillerGrunt_Fang_Athena_UC_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_Fang_Pistol_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_vr/icon.png",
-    "name": "Lancehead Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FangPistol/WID_TurtlePecan_Fang_Pistol_VR",
-    "rarity": "Epic",
-    "stat_row": "Pistol_FillerGrunt_Fang_Athena_VR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_Fang_Pistol_X": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_x/icon.png",
-    "name": "Infinite Lancehead Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanExoticGameplay/Content/Gameplay/Pistol/WID_TurtlePecan_Fang_Pistol_X",
-    "rarity": "Exotic",
-    "stat_row": "Pistol_FillerGrunt_Fang_Athena_X_UR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_FastAR_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_c/icon.png",
-    "name": "Shield Breaker AR",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FastAR/WID_TurtlePecan_FastAR_C",
-    "rarity": "Common",
-    "stat_row": "Assault_TurtlePecan_FirstStrike_C_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_FastAR_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_r/icon.png",
-    "name": "Shield Breaker AR",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FastAR/WID_TurtlePecan_FastAR_R",
-    "rarity": "Rare",
-    "stat_row": "Assault_TurtlePecan_FirstStrike_R_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_FastAR_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_sr/icon.png",
-    "name": "Shield Breaker AR",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FastAR/WID_TurtlePecan_FastAR_SR",
-    "rarity": "Legendary",
-    "stat_row": "Assault_TurtlePecan_FirstStrike_SR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_FastAR_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_uc/icon.png",
-    "name": "Shield Breaker AR",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FastAR/WID_TurtlePecan_FastAR_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Assault_TurtlePecan_FirstStrike_UC_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_FastAR_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_vr/icon.png",
-    "name": "Shield Breaker AR",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/FastAR/WID_TurtlePecan_FastAR_VR",
-    "rarity": "Epic",
-    "stat_row": "Assault_TurtlePecan_FirstStrike_VR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_FastAR_X_EMP": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Assault",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_x_emp/icon.png",
-    "name": "Infinite Shield Breaker AR",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanExoticGameplay/Content/Gameplay/AR/WID_TurtlePecan_FastAR_X_EMP",
-    "rarity": "Exotic",
-    "stat_row": "Assault_TurtlePecan_FirstStrike_X_UR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
    "WID_TurtlePecan_HammerDownSMG_Athena_C": {
     "build": "++Fortnite+Release-44.00-CL-61084164",
     "category": "SMG",
@@ -34133,301 +33143,14 @@
     "stat_row": "SMG_TurtlePecan_HammerDown_SR_Ore_T03",
     "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
     "weapon": true
-   },
-   "WID_TurtlePecan_LastGaspPistol_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_lastgasppistol_c/icon.png",
-    "name": "Last Gasp Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_LastGaspPistol/WID_TurtlePecan_LastGaspPistol_C",
-    "rarity": "Common",
-    "stat_row": "Pistol_TurtlePecan_LastGasp_C_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_LastGaspPistol_EX": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_lastgasppistol_ex/icon.png",
-    "name": "Infinite Last Gasp Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanExoticGameplay/Content/Gameplay/Pistol/WID_TurtlePecan_LastGaspPistol_EX",
-    "rarity": null,
-    "stat_row": "Pistol_TurtlePecan_LastGasp_X_UR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_LastGaspPistol_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_lastgasppistol_r/icon.png",
-    "name": "Last Gasp Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_LastGaspPistol/WID_TurtlePecan_LastGaspPistol_R",
-    "rarity": "Rare",
-    "stat_row": "Pistol_TurtlePecan_LastGasp_R_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_LastGaspPistol_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_lastgasppistol_sr/icon.png",
-    "name": "Last Gasp Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_LastGaspPistol/WID_TurtlePecan_LastGaspPistol_SR",
-    "rarity": "Legendary",
-    "stat_row": "Pistol_TurtlePecan_LastGasp_SR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_LastGaspPistol_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_lastgasppistol_uc/icon.png",
-    "name": "Last Gasp Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_LastGaspPistol/WID_TurtlePecan_LastGaspPistol_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Pistol_TurtlePecan_LastGasp_UC_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_LastGaspPistol_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Pistol",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_lastgasppistol_vr/icon.png",
-    "name": "Last Gasp Pistol",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_LastGaspPistol/WID_TurtlePecan_LastGaspPistol_VR",
-    "rarity": "Epic",
-    "stat_row": "Pistol_TurtlePecan_LastGasp_VR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_C": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_ricochetslugshotgun_athena_c/icon.png",
-    "name": "Shatterpoint Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_RicochetSlugShotgun/WID_TurtlePecan_RicochetSlugShotgun_Athena_C",
-    "rarity": "Common",
-    "stat_row": "Shotgun_TurtlePecan_RicochetSlug_C_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_R": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_ricochetslugshotgun_athena_r/icon.png",
-    "name": "Shatterpoint Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_RicochetSlugShotgun/WID_TurtlePecan_RicochetSlugShotgun_Athena_R",
-    "rarity": "Rare",
-    "stat_row": "Shotgun_TurtlePecan_RicochetSlug_R_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_SR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_ricochetslugshotgun_athena_sr/icon.png",
-    "name": "Shatterpoint Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_RicochetSlugShotgun/WID_TurtlePecan_RicochetSlugShotgun_Athena_SR",
-    "rarity": "Legendary",
-    "stat_row": "Shotgun_TurtlePecan_RicochetSlug_SR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_UC": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_ricochetslugshotgun_athena_uc/icon.png",
-    "name": "Shatterpoint Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_RicochetSlugShotgun/WID_TurtlePecan_RicochetSlugShotgun_Athena_UC",
-    "rarity": "Uncommon",
-    "stat_row": "Shotgun_TurtlePecan_RicochetSlug_UC_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_VR": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_ricochetslugshotgun_athena_vr/icon.png",
-    "name": "Shatterpoint Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanWeaponGameplay/Content/Gameplay/TurtlePecan_RicochetSlugShotgun/WID_TurtlePecan_RicochetSlugShotgun_Athena_VR",
-    "rarity": "Epic",
-    "stat_row": "Shotgun_TurtlePecan_RicochetSlug_VR_Ore_T03",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons_B",
-    "weapon": true
-   },
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_X": {
-    "build": "++Fortnite+Release-44.00-CL-61084164",
-    "category": "Shotgun",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_ricochetslugshotgun_athena_x/icon.png",
-    "name": "Infinite Shatterpoint Shotgun",
-    "path": "FortniteGame/Plugins/GameFeatures/TurtlePecanExoticGameplay/Content/Gameplay/Shotguns/WID_TurtlePecan_RicochetSlugShotgun_Athena_X",
-    "rarity": "Exotic",
-    "stat_row": "RicochetSlugShotgun_X",
-    "stat_table": "/TurtlePecanWeaponGameplay/DataTables/TurtlePecanRangedWeapons",
-    "weapon": true
-   },
-   "WID_WharfShaft_Launcher_Athena_X": {
-    "build": "++Fortnite+Release-43.11-CL-60803671",
-    "category": "Heavy",
-    "icon": "https://cdn.fn-api.cc/weapons/wid_wharfshaft_launcher_athena_x/icon.png",
-    "name": "A$AP Rocky's Shock Rocket",
-    "path": "FortniteGame/Plugins/GameFeatures/DelilahFlavorWeaponsGameplay/Content/Gameplay/WharfShaft_Launcher/WID_WharfShaft_Launcher_Athena_X",
-    "rarity": "Exotic",
-    "stat_row": "Launcher_Delilah_WharfShaft_X_SR_Ore_T03",
-    "stat_table": "/Game/Athena/Items/Weapons/AthenaRangedWeapons",
-    "weapon": true
    }
   },
   "loot": {
-   "added": [
-    "WID_Assault_TurtlePecan_Crownholder_Athena_C",
-    "WID_Assault_TurtlePecan_Crownholder_Athena_R",
-    "WID_Assault_TurtlePecan_Crownholder_Athena_SR",
-    "WID_Assault_TurtlePecan_Crownholder_Athena_UC",
-    "WID_Assault_TurtlePecan_Crownholder_Athena_VR",
-    "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark",
-    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_C",
-    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_R",
-    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_SR",
-    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_UC",
-    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_VR",
-    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X",
-    "WID_BloomingPledgeFerry_R",
-    "WID_BloomingPledgeFerry_SR",
-    "WID_BloomingPledgeFerry_UC",
-    "WID_BloomingPledgeFerry_VR",
-    "WID_BloomingPledgeFerry_X",
-    "WID_Blooming_Pledge_Rumor_R",
-    "WID_Blooming_Pledge_Rumor_SR",
-    "WID_Blooming_Pledge_Rumor_UC",
-    "WID_Blooming_Pledge_Rumor_VR",
-    "WID_DMR_TurtlePecan_Thermal_Athena_R",
-    "WID_DMR_TurtlePecan_Thermal_Athena_SR",
-    "WID_DMR_TurtlePecan_Thermal_Athena_UC",
-    "WID_DMR_TurtlePecan_Thermal_Athena_VR",
-    "WID_DMR_TurtlePecan_Thermal_Athena_X",
-    "WID_SMG_FirePetal_Athena_C",
-    "WID_SMG_FirePetal_Athena_IX",
-    "WID_SMG_FirePetal_Athena_R",
-    "WID_SMG_FirePetal_Athena_SR",
-    "WID_SMG_FirePetal_Athena_UC",
-    "WID_SMG_FirePetal_Athena_VR",
-    "WID_Shotgun_LoopSiphon_Athena_C",
-    "WID_Shotgun_LoopSiphon_Athena_R",
-    "WID_Shotgun_LoopSiphon_Athena_SR",
-    "WID_Shotgun_LoopSiphon_Athena_UC",
-    "WID_Shotgun_LoopSiphon_Athena_VR",
-    "WID_Shotgun_LoopSiphon_Athena_X",
-    "WID_Shotgun_TurtlePecan_ThunderPump_Athena_C",
-    "WID_Shotgun_TurtlePecan_ThunderPump_Athena_R",
-    "WID_Shotgun_TurtlePecan_ThunderPump_Athena_SR",
-    "WID_Shotgun_TurtlePecan_ThunderPump_Athena_UC",
-    "WID_Shotgun_TurtlePecan_ThunderPump_Athena_VR",
-    "WID_Shotgun_TurtlePecan_ThunderPump_Athena_X",
-    "WID_TurtlePecan_Fang_Pistol_C",
-    "WID_TurtlePecan_Fang_Pistol_R",
-    "WID_TurtlePecan_Fang_Pistol_SR",
-    "WID_TurtlePecan_Fang_Pistol_UC",
-    "WID_TurtlePecan_Fang_Pistol_VR",
-    "WID_TurtlePecan_Fang_Pistol_X",
-    "WID_TurtlePecan_FastAR_C",
-    "WID_TurtlePecan_FastAR_R",
-    "WID_TurtlePecan_FastAR_SR",
-    "WID_TurtlePecan_FastAR_UC",
-    "WID_TurtlePecan_FastAR_VR",
-    "WID_TurtlePecan_FastAR_X_EMP",
-    "WID_TurtlePecan_HammerDownSMG_Athena_C",
-    "WID_TurtlePecan_HammerDownSMG_Athena_R",
-    "WID_TurtlePecan_HammerDownSMG_Athena_SR",
-    "WID_TurtlePecan_HammerDownSMG_Athena_UC",
-    "WID_TurtlePecan_HammerDownSMG_Athena_VR",
-    "WID_TurtlePecan_HammerDownSMG_Athena_X",
-    "WID_TurtlePecan_LastGaspPistol_C",
-    "WID_TurtlePecan_LastGaspPistol_EX",
-    "WID_TurtlePecan_LastGaspPistol_R",
-    "WID_TurtlePecan_LastGaspPistol_SR",
-    "WID_TurtlePecan_LastGaspPistol_UC",
-    "WID_TurtlePecan_LastGaspPistol_VR",
-    "WID_TurtlePecan_RicochetSlugShotgun_Athena_C",
-    "WID_TurtlePecan_RicochetSlugShotgun_Athena_R",
-    "WID_TurtlePecan_RicochetSlugShotgun_Athena_SR",
-    "WID_TurtlePecan_RicochetSlugShotgun_Athena_UC",
-    "WID_TurtlePecan_RicochetSlugShotgun_Athena_VR",
-    "WID_TurtlePecan_RicochetSlugShotgun_Athena_X"
-   ],
-   "removed": [
-    "WID_Assault_Flintlock_Athena_R",
-    "WID_Assault_Flintlock_Athena_SR",
-    "WID_Assault_Flintlock_Athena_UC",
-    "WID_Assault_Flintlock_Athena_UR",
-    "WID_Assault_Flintlock_Athena_VR",
-    "WID_Assault_Heavy_Recoil_Athena_C",
-    "WID_Assault_Heavy_Recoil_Athena_R",
-    "WID_Assault_Heavy_Recoil_Athena_SR",
-    "WID_Assault_Heavy_Recoil_Athena_UC",
-    "WID_Assault_Heavy_Recoil_Athena_VR",
-    "WID_Delilah_Slingshot_HarmlessThrift_Athena_R",
-    "WID_Delilah_Slingshot_HarmlessThrift_Athena_SR",
-    "WID_Delilah_Slingshot_HarmlessThrift_Athena_UC",
-    "WID_Delilah_Slingshot_HarmlessThrift_Athena_UR",
-    "WID_Delilah_Slingshot_HarmlessThrift_Athena_VR",
-    "WID_GraftedCrunchy_Alt",
-    "WID_Pistol_CorePistol_Athena_C",
-    "WID_Pistol_CorePistol_Athena_R",
-    "WID_Pistol_CorePistol_Athena_SR",
-    "WID_Pistol_CorePistol_Athena_UC",
-    "WID_Pistol_CorePistol_Athena_VR",
-    "WID_Pistol_Flintlock_Athena_C",
-    "WID_Pistol_Flintlock_Athena_R",
-    "WID_Pistol_Flintlock_Athena_UC",
-    "WID_Pistol_Flintlock_Athena_VR",
-    "WID_Pistol_Machine_Athena_C",
-    "WID_Pistol_Machine_Athena_R",
-    "WID_Pistol_Machine_Athena_SR",
-    "WID_Pistol_Machine_Athena_UC",
-    "WID_Pistol_Machine_Athena_VR",
-    "WID_Pistol_Scavenger_Athena_R_Ore_T03",
-    "WID_Pistol_Scavenger_Athena_SR_Ore_T03",
-    "WID_Pistol_Scavenger_Athena_UC_Ore_T03",
-    "WID_Pistol_Scavenger_Athena_UR_Ore_T03",
-    "WID_Pistol_Scavenger_Athena_VR_Ore_T03",
-    "WID_SMG_SnoringDweller_Athena_X",
-    "WID_Shotgun_Auto_Paprika_HS_Athena_UR_Boss",
-    "WID_Shotgun_Break_Flintlock_Athena_R",
-    "WID_Shotgun_Break_Flintlock_Athena_SR",
-    "WID_Shotgun_Break_Flintlock_Athena_UC",
-    "WID_Shotgun_Break_Flintlock_Athena_UR",
-    "WID_Shotgun_Break_Flintlock_Athena_VR",
-    "WID_Shotgun_CoreDPS_Athena_C",
-    "WID_Shotgun_CoreDPS_Athena_R",
-    "WID_Shotgun_CoreDPS_Athena_SR",
-    "WID_Shotgun_CoreDPS_Athena_UC",
-    "WID_Shotgun_CoreDPS_Athena_VR",
-    "WID_Shotgun_Pump_FirePetal_Athena_C",
-    "WID_Shotgun_Pump_FirePetal_Athena_R",
-    "WID_Shotgun_Pump_FirePetal_Athena_SR",
-    "WID_Shotgun_Pump_FirePetal_Athena_UC",
-    "WID_Shotgun_Pump_FirePetal_Athena_VR",
-    "WID_Shotgun_Swing_Athena_C",
-    "WID_Shotgun_Swing_Athena_R",
-    "WID_Shotgun_Swing_Athena_SR",
-    "WID_Shotgun_Swing_Athena_UC",
-    "WID_Shotgun_Swing_Athena_VR",
-    "WID_WharfShaft_Launcher_Athena_X"
-   ],
+   "added": [],
+   "removed": [],
    "weight": []
   },
   "names": {
-   "WID_Assault_Flintlock_Athena_R": "번들버스 리피터 소총",
-   "WID_Assault_Flintlock_Athena_SR": "번들버스 리피터 소총",
-   "WID_Assault_Flintlock_Athena_UC": "번들버스 리피터 소총",
-   "WID_Assault_Flintlock_Athena_UR": "증폭 번들버스 리피터 소총",
-   "WID_Assault_Flintlock_Athena_VR": "번들버스 리피터 소총",
-   "WID_Assault_Heavy_Recoil_Athena_C": "해머 돌격소총",
-   "WID_Assault_Heavy_Recoil_Athena_R": "해머 돌격소총",
-   "WID_Assault_Heavy_Recoil_Athena_SR": "해머 돌격소총",
-   "WID_Assault_Heavy_Recoil_Athena_UC": "해머 돌격소총",
-   "WID_Assault_Heavy_Recoil_Athena_VR": "해머 돌격소총",
    "WID_Assault_TurtlePecan_Crownholder_Athena_C": "크라운 홀더 돌격소총",
    "WID_Assault_TurtlePecan_Crownholder_Athena_R": "크라운 홀더 돌격소총",
    "WID_Assault_TurtlePecan_Crownholder_Athena_SR": "크라운 홀더 돌격소총",
@@ -34440,132 +33163,1257 @@
    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_UC": "스트라이커 돌격소총",
    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_VR": "스트라이커 돌격소총",
    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X": "인피니트 스트라이커 돌격소총",
-   "WID_BloomingPledgeFerry_R": "갬빗의 덱",
-   "WID_BloomingPledgeFerry_SR": "갬빗의 덱",
-   "WID_BloomingPledgeFerry_UC": "갬빗의 덱",
-   "WID_BloomingPledgeFerry_VR": "갬빗의 덱",
-   "WID_BloomingPledgeFerry_X": "인피니트 갬빗의 덱",
-   "WID_Blooming_Pledge_Rumor_R": "스톰브레이커",
-   "WID_Blooming_Pledge_Rumor_SR": "스톰브레이커",
-   "WID_Blooming_Pledge_Rumor_UC": "스톰브레이커",
-   "WID_Blooming_Pledge_Rumor_VR": "스톰브레이커",
    "WID_DMR_TurtlePecan_Thermal_Athena_R": "벽 수호단 지정사수소총",
    "WID_DMR_TurtlePecan_Thermal_Athena_SR": "벽 수호단 지정사수소총",
    "WID_DMR_TurtlePecan_Thermal_Athena_UC": "벽 수호단 지정사수소총",
    "WID_DMR_TurtlePecan_Thermal_Athena_VR": "벽 수호단 지정사수소총",
    "WID_DMR_TurtlePecan_Thermal_Athena_X": "인피니트 벽 수호자 지정사수소총",
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_R": "우솝의 새총",
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_SR": "우솝의 새총",
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_UC": "우솝의 새총",
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_UR": "우솝의 갤럭시 새총",
-   "WID_Delilah_Slingshot_HarmlessThrift_Athena_VR": "우솝의 새총",
-   "WID_GraftedCrunchy_Alt": "조로의 삼도류",
-   "WID_Pistol_CorePistol_Athena_C": "휴대용 권총",
-   "WID_Pistol_CorePistol_Athena_R": "휴대용 권총",
-   "WID_Pistol_CorePistol_Athena_SR": "휴대용 권총",
-   "WID_Pistol_CorePistol_Athena_UC": "휴대용 권총",
-   "WID_Pistol_CorePistol_Athena_VR": "휴대용 권총",
-   "WID_Pistol_Flintlock_Athena_C": "화승 권총",
-   "WID_Pistol_Flintlock_Athena_R": "화승 권총",
-   "WID_Pistol_Flintlock_Athena_UC": "화승 권총",
-   "WID_Pistol_Flintlock_Athena_VR": "화승 권총",
-   "WID_Pistol_Machine_Athena_C": "기관권총",
-   "WID_Pistol_Machine_Athena_R": "기관권총",
-   "WID_Pistol_Machine_Athena_SR": "기관권총",
-   "WID_Pistol_Machine_Athena_UC": "기관권총",
-   "WID_Pistol_Machine_Athena_VR": "기관권총",
-   "WID_Pistol_Scavenger_Athena_R_Ore_T03": "전술 기관단총",
-   "WID_Pistol_Scavenger_Athena_SR_Ore_T03": "전술 기관단총",
-   "WID_Pistol_Scavenger_Athena_UC_Ore_T03": "전술 기관단총",
-   "WID_Pistol_Scavenger_Athena_UR_Ore_T03": "스로틀 전술 기관단총",
-   "WID_Pistol_Scavenger_Athena_VR_Ore_T03": "전술 기관단총",
-   "WID_SMG_FirePetal_Athena_C": "베일의 정밀 기관단총",
-   "WID_SMG_FirePetal_Athena_IX": "인피니트 베일의 정밀 기관단총",
-   "WID_SMG_FirePetal_Athena_R": "베일의 정밀 기관단총",
-   "WID_SMG_FirePetal_Athena_SR": "베일의 정밀 기관단총",
-   "WID_SMG_FirePetal_Athena_UC": "베일의 정밀 기관단총",
-   "WID_SMG_FirePetal_Athena_VR": "베일의 정밀 기관단총",
-   "WID_SMG_SnoringDweller_Athena_X": null,
-   "WID_Shotgun_Auto_Paprika_HS_Athena_UR_Boss": "오스카의 프렌지 자동 산탄총",
-   "WID_Shotgun_Break_Flintlock_Athena_R": "도금 드라군 산탄총",
-   "WID_Shotgun_Break_Flintlock_Athena_SR": "도금 드라군 산탄총",
-   "WID_Shotgun_Break_Flintlock_Athena_UC": "도금 드라군 산탄총",
-   "WID_Shotgun_Break_Flintlock_Athena_UR": "헤드헌터 도금 드라군 산탄총",
-   "WID_Shotgun_Break_Flintlock_Athena_VR": "도금 드라군 산탄총",
-   "WID_Shotgun_CoreDPS_Athena_C": "자동 산탄총",
-   "WID_Shotgun_CoreDPS_Athena_R": "자동 산탄총",
-   "WID_Shotgun_CoreDPS_Athena_SR": "자동 산탄총",
-   "WID_Shotgun_CoreDPS_Athena_UC": "자동 산탄총",
-   "WID_Shotgun_CoreDPS_Athena_VR": "자동 산탄총",
    "WID_Shotgun_LoopSiphon_Athena_C": "녹 탤리 산탄총",
    "WID_Shotgun_LoopSiphon_Athena_R": "녹 탤리 산탄총",
    "WID_Shotgun_LoopSiphon_Athena_SR": "녹 탤리 산탄총",
    "WID_Shotgun_LoopSiphon_Athena_UC": "녹 탤리 산탄총",
    "WID_Shotgun_LoopSiphon_Athena_VR": "녹 탤리 산탄총",
    "WID_Shotgun_LoopSiphon_Athena_X": "인피니트 녹 탤리 산탄총",
-   "WID_Shotgun_Pump_FirePetal_Athena_C": "센티널 펌프 액션 산탄총",
-   "WID_Shotgun_Pump_FirePetal_Athena_R": "센티널 펌프 액션 산탄총",
-   "WID_Shotgun_Pump_FirePetal_Athena_SR": "센티널 펌프 액션 산탄총",
-   "WID_Shotgun_Pump_FirePetal_Athena_UC": "센티널 펌프 액션 산탄총",
-   "WID_Shotgun_Pump_FirePetal_Athena_VR": "센티널 펌프 액션 산탄총",
-   "WID_Shotgun_Swing_Athena_C": "레버 액션 산탄총",
-   "WID_Shotgun_Swing_Athena_R": "레버 액션 산탄총",
-   "WID_Shotgun_Swing_Athena_SR": "레버 액션 산탄총",
-   "WID_Shotgun_Swing_Athena_UC": "레버 액션 산탄총",
-   "WID_Shotgun_Swing_Athena_VR": "레버 액션 산탄총",
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_C": "천둥 산탄총",
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_R": "천둥 산탄총",
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_SR": "천둥 산탄총",
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_UC": "천둥 산탄총",
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_VR": "천둥 산탄총",
-   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_X": "인피니트 천둥 산탄총",
-   "WID_TurtlePecan_Fang_Pistol_C": "랜스헤드 권총",
-   "WID_TurtlePecan_Fang_Pistol_R": "랜스헤드 권총",
-   "WID_TurtlePecan_Fang_Pistol_SR": "랜스헤드 권총",
-   "WID_TurtlePecan_Fang_Pistol_UC": "랜스헤드 권총",
-   "WID_TurtlePecan_Fang_Pistol_VR": "랜스헤드 권총",
-   "WID_TurtlePecan_Fang_Pistol_X": "인피니트 랜스헤드 권총",
-   "WID_TurtlePecan_FastAR_C": "보호막 파괴 돌격소총",
-   "WID_TurtlePecan_FastAR_R": "보호막 파괴 돌격소총",
-   "WID_TurtlePecan_FastAR_SR": "보호막 파괴 돌격소총",
-   "WID_TurtlePecan_FastAR_UC": "보호막 파괴 돌격소총",
-   "WID_TurtlePecan_FastAR_VR": "보호막 파괴 돌격소총",
-   "WID_TurtlePecan_FastAR_X_EMP": "인피니트 보호막 파괴 돌격소총",
    "WID_TurtlePecan_HammerDownSMG_Athena_C": "스탬피드 기관단총",
    "WID_TurtlePecan_HammerDownSMG_Athena_R": "스탬피드 기관단총",
    "WID_TurtlePecan_HammerDownSMG_Athena_SR": "스탬피드 기관단총",
    "WID_TurtlePecan_HammerDownSMG_Athena_UC": "스탬피드 기관단총",
    "WID_TurtlePecan_HammerDownSMG_Athena_VR": "스탬피드 기관단총",
-   "WID_TurtlePecan_HammerDownSMG_Athena_X": "인피니트 스탬피드 기관단총",
-   "WID_TurtlePecan_LastGaspPistol_C": "마지막 숨결 권총",
-   "WID_TurtlePecan_LastGaspPistol_EX": "인피니트 마지막 숨결 권총",
-   "WID_TurtlePecan_LastGaspPistol_R": "마지막 숨결 권총",
-   "WID_TurtlePecan_LastGaspPistol_SR": "마지막 숨결 권총",
-   "WID_TurtlePecan_LastGaspPistol_UC": "마지막 숨결 권총",
-   "WID_TurtlePecan_LastGaspPistol_VR": "마지막 숨결 권총",
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_C": "섀터포인트 산탄총",
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_R": "섀터포인트 산탄총",
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_SR": "섀터포인트 산탄총",
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_UC": "섀터포인트 산탄총",
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_VR": "섀터포인트 산탄총",
-   "WID_TurtlePecan_RicochetSlugShotgun_Athena_X": "인피니트 섀터포인트 산탄총",
-   "WID_WharfShaft_Launcher_Athena_X": "에이셉 라키의 충격 로켓"
+   "WID_TurtlePecan_HammerDownSMG_Athena_X": "인피니트 스탬피드 기관단총"
   },
   "sources": {
-   "added": [
-    "BrightCalm",
-    "SpriteLibrary_Ch8S1",
-    "TurtlePecanLoot"
-   ],
-   "removed": [
-    "DelilahLoot",
-    "DelilahTreasureHuntGameplay",
-    "SpriteLibrary_Ch7MS"
-   ]
+   "added": [],
+   "removed": []
   },
-  "stats": []
+  "stats": [
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_C",
+    "DmgMid",
+    28.799999,
+    27.200001
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_C",
+    "DmgLong",
+    25.6,
+    24.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_C",
+    "DmgMaxRange",
+    24.0,
+    20.799999
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_C",
+    "ImpactDmgLong",
+    36.0,
+    33.75
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_C",
+    "ImpactDmgMaxRange",
+    33.75,
+    29.25
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_C",
+    "ImpactDmgMid",
+    40.5,
+    38.25
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_C",
+    "SweepRadius",
+    0.5,
+    0.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_R",
+    "DmgPB",
+    36.0,
+    35.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_R",
+    "DmgMid",
+    32.400002,
+    29.75
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_R",
+    "DmgLong",
+    28.799999,
+    26.25
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_R",
+    "DmgMaxRange",
+    27.0,
+    22.75
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_R",
+    "ImpactDmgLong",
+    40.0,
+    37.5
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_R",
+    "ImpactDmgMaxRange",
+    37.5,
+    32.5
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_R",
+    "ImpactDmgMid",
+    45.0,
+    42.5
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_R",
+    "SweepRadius",
+    0.5,
+    0.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_SR",
+    "DmgPB",
+    40.0,
+    39.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_SR",
+    "DmgMid",
+    36.0,
+    33.150002
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_SR",
+    "DmgLong",
+    32.0,
+    29.25
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_SR",
+    "DmgMaxRange",
+    30.0,
+    25.35
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_SR",
+    "ImpactDmgLong",
+    44.0,
+    41.25
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_SR",
+    "ImpactDmgMaxRange",
+    41.25,
+    35.75
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_SR",
+    "ImpactDmgMid",
+    49.5,
+    46.75
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_SR",
+    "SweepRadius",
+    0.5,
+    0.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_UC",
+    "DmgPB",
+    34.0,
+    33.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_UC",
+    "DmgMid",
+    30.6,
+    28.049999
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_UC",
+    "DmgLong",
+    27.200001,
+    24.75
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_UC",
+    "DmgMaxRange",
+    25.5,
+    21.450001
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_UC",
+    "ImpactDmgLong",
+    38.400002,
+    36.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_UC",
+    "ImpactDmgMaxRange",
+    36.0,
+    31.200001
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_UC",
+    "ImpactDmgMid",
+    43.200001,
+    40.799999
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_UC",
+    "SweepRadius",
+    0.5,
+    0.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_VR",
+    "DmgPB",
+    38.0,
+    37.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_VR",
+    "DmgMid",
+    34.200001,
+    31.450001
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_VR",
+    "DmgLong",
+    30.4,
+    27.75
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_VR",
+    "DmgMaxRange",
+    28.5,
+    24.049999
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_VR",
+    "ImpactDmgLong",
+    42.400002,
+    39.75
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_VR",
+    "ImpactDmgMaxRange",
+    39.75,
+    34.450001
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_VR",
+    "ImpactDmgMid",
+    47.700001,
+    45.049999
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_VR",
+    "SweepRadius",
+    0.5,
+    0.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark",
+    "DmgMid",
+    39.599998,
+    37.400002
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark",
+    "DmgLong",
+    35.200001,
+    33.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark",
+    "DmgMaxRange",
+    33.0,
+    28.6
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark",
+    "ImpactDmgLong",
+    46.400002,
+    43.5
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark",
+    "ImpactDmgMaxRange",
+    43.5,
+    37.700001
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark",
+    "ImpactDmgMid",
+    52.200001,
+    49.299999
+   ],
+   [
+    "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark",
+    "SweepRadius",
+    0.5,
+    0.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_C",
+    "DmgPB",
+    18.0,
+    19.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_C",
+    "DmgMid",
+    16.2,
+    17.1
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_C",
+    "DmgLong",
+    14.4,
+    15.2
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_C",
+    "DmgMaxRange",
+    14.4,
+    15.2
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_R",
+    "DmgPB",
+    20.0,
+    21.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_R",
+    "DmgMid",
+    18.0,
+    18.9
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_R",
+    "DmgLong",
+    16.0,
+    16.799999
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_R",
+    "DmgMaxRange",
+    16.0,
+    16.799999
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_SR",
+    "DmgPB",
+    22.0,
+    23.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_SR",
+    "DmgMid",
+    19.8,
+    20.700001
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_SR",
+    "DmgLong",
+    17.6,
+    18.4
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_SR",
+    "DmgMaxRange",
+    17.6,
+    18.4
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_UC",
+    "DmgPB",
+    19.0,
+    20.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_UC",
+    "DmgMid",
+    17.1,
+    18.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_UC",
+    "DmgLong",
+    15.2,
+    16.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_UC",
+    "DmgMaxRange",
+    15.2,
+    16.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_VR",
+    "DmgPB",
+    21.0,
+    22.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_VR",
+    "DmgMid",
+    18.9,
+    19.799999
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_VR",
+    "DmgLong",
+    16.8,
+    17.6
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_VR",
+    "DmgMaxRange",
+    16.8,
+    17.6
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X",
+    "DmgPB",
+    23.0,
+    25.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X",
+    "DmgMid",
+    20.7,
+    22.5
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X",
+    "DmgLong",
+    18.4,
+    20.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X",
+    "DmgMaxRange",
+    18.4,
+    20.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X",
+    "EnvDmgPB",
+    22.0,
+    23.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X",
+    "EnvDmgMid",
+    22.0,
+    23.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X",
+    "EnvDmgLong",
+    22.0,
+    23.0
+   ],
+   [
+    "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X",
+    "EnvDmgMaxRange",
+    22.0,
+    23.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_R",
+    "DmgPB",
+    56.0,
+    55.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_R",
+    "DmgMid",
+    53.759998,
+    49.5
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_R",
+    "DmgLong",
+    51.52,
+    46.75
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_R",
+    "DmgMaxRange",
+    49.279999,
+    44.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_R",
+    "ImpactDmgLong",
+    92.0,
+    85.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_R",
+    "ImpactDmgMaxRange",
+    88.0,
+    80.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_R",
+    "ImpactDmgMid",
+    96.0,
+    90.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_SR",
+    "DmgPB",
+    62.0,
+    61.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_SR",
+    "DmgMid",
+    59.52,
+    54.900002
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_SR",
+    "DmgLong",
+    57.040001,
+    51.849998
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_SR",
+    "DmgMaxRange",
+    54.560001,
+    48.799999
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_SR",
+    "ImpactDmgLong",
+    101.199997,
+    93.5
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_SR",
+    "ImpactDmgMaxRange",
+    96.800003,
+    88.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_SR",
+    "ImpactDmgMid",
+    105.599998,
+    99.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_UC",
+    "DmgPB",
+    53.0,
+    52.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_UC",
+    "DmgMid",
+    50.880001,
+    46.799999
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_UC",
+    "DmgLong",
+    48.759998,
+    44.200001
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_UC",
+    "DmgMaxRange",
+    46.639999,
+    41.599998
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_UC",
+    "ImpactDmgLong",
+    87.400002,
+    80.75
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_UC",
+    "ImpactDmgMaxRange",
+    83.599998,
+    76.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_UC",
+    "ImpactDmgMid",
+    91.199997,
+    85.5
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_VR",
+    "DmgPB",
+    59.0,
+    58.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_VR",
+    "DmgMid",
+    56.639999,
+    52.200001
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_VR",
+    "DmgLong",
+    54.279999,
+    49.299999
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_VR",
+    "DmgMaxRange",
+    51.919998,
+    46.400002
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_VR",
+    "ImpactDmgLong",
+    96.599998,
+    89.25
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_VR",
+    "ImpactDmgMaxRange",
+    92.400002,
+    84.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_VR",
+    "ImpactDmgMid",
+    100.800003,
+    94.5
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_X",
+    "DmgMid",
+    61.439999,
+    57.599998
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_X",
+    "DmgLong",
+    58.880001,
+    54.400002
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_X",
+    "DmgMaxRange",
+    56.32,
+    51.200001
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_X",
+    "ImpactDmgLong",
+    105.800003,
+    97.75
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_X",
+    "ImpactDmgMaxRange",
+    101.199997,
+    92.0
+   ],
+   [
+    "WID_DMR_TurtlePecan_Thermal_Athena_X",
+    "ImpactDmgMid",
+    110.400002,
+    103.5
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "DmgPB",
+    3.3,
+    3.2
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "DmgMid",
+    3.3,
+    2.56
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "DmgLong",
+    1.65,
+    1.28
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "EnvDmgPB",
+    2.4,
+    2.3
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "EnvDmgMid",
+    2.4,
+    2.3
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "EnvDmgLong",
+    2.4,
+    2.3
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "EnvDmgMaxRange",
+    2.4,
+    2.3
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "RngPB",
+    768.0,
+    800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "RngMid",
+    1792.0,
+    1800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "RngLong",
+    3072.0,
+    3200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_C",
+    "RngMax",
+    4096.0,
+    4200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "DmgPB",
+    3.7,
+    3.5
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "DmgMid",
+    3.7,
+    2.8
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "DmgLong",
+    1.85,
+    1.4
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "EnvDmgPB",
+    2.7,
+    2.5
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "EnvDmgMid",
+    2.7,
+    2.5
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "EnvDmgLong",
+    2.7,
+    2.5
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "EnvDmgMaxRange",
+    2.7,
+    2.5
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "RngPB",
+    768.0,
+    800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "RngMid",
+    1792.0,
+    1800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "RngLong",
+    3072.0,
+    3200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_R",
+    "RngMax",
+    4096.0,
+    4200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "DmgPB",
+    4.3,
+    4.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "DmgMid",
+    4.3,
+    3.2
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "DmgLong",
+    2.15,
+    1.6
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "EnvDmgPB",
+    3.0,
+    2.8
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "EnvDmgMid",
+    3.0,
+    2.8
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "EnvDmgLong",
+    3.0,
+    2.8
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "EnvDmgMaxRange",
+    3.0,
+    2.8
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "RngPB",
+    768.0,
+    800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "RngMid",
+    1792.0,
+    1800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "RngLong",
+    3072.0,
+    3200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_SR",
+    "RngMax",
+    4096.0,
+    4200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "DmgPB",
+    3.5,
+    3.3
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "DmgMid",
+    3.5,
+    2.64
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "DmgLong",
+    1.75,
+    1.32
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "EnvDmgPB",
+    2.6,
+    2.4
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "EnvDmgMid",
+    2.6,
+    2.4
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "EnvDmgLong",
+    2.6,
+    2.4
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "EnvDmgMaxRange",
+    2.6,
+    2.4
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "RngPB",
+    768.0,
+    800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "RngMid",
+    1792.0,
+    1800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "RngLong",
+    3072.0,
+    3200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_UC",
+    "RngMax",
+    4096.0,
+    4200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "DmgPB",
+    4.0,
+    3.8
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "DmgMid",
+    4.0,
+    3.04
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "DmgLong",
+    2.0,
+    1.52
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "EnvDmgPB",
+    2.8,
+    2.6
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "EnvDmgMid",
+    2.8,
+    2.6
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "EnvDmgLong",
+    2.8,
+    2.6
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "EnvDmgMaxRange",
+    2.8,
+    2.6
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "RngPB",
+    768.0,
+    800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "RngMid",
+    1792.0,
+    1800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "RngLong",
+    3072.0,
+    3200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_VR",
+    "RngMax",
+    4096.0,
+    4200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "DmgPB",
+    4.4,
+    4.2
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "DmgMid",
+    4.4,
+    3.36
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "DmgLong",
+    2.2,
+    1.68
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "EnvDmgPB",
+    3.1,
+    2.9
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "EnvDmgMid",
+    3.1,
+    2.9
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "EnvDmgLong",
+    3.1,
+    2.9
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "EnvDmgMaxRange",
+    3.1,
+    2.9
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "RngPB",
+    768.0,
+    800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "RngMid",
+    1792.0,
+    1800.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "RngLong",
+    3072.0,
+    3200.0
+   ],
+   [
+    "WID_Shotgun_LoopSiphon_Athena_X",
+    "RngMax",
+    4096.0,
+    4200.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_C",
+    "EnvDmgPB",
+    10.0,
+    11.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_C",
+    "EnvDmgMid",
+    10.0,
+    11.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_C",
+    "EnvDmgLong",
+    10.0,
+    11.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_C",
+    "EnvDmgMaxRange",
+    10.0,
+    11.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_C",
+    "FiringRate",
+    13.0,
+    14.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_R",
+    "EnvDmgPB",
+    11.0,
+    12.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_R",
+    "EnvDmgMid",
+    11.0,
+    12.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_R",
+    "EnvDmgLong",
+    11.0,
+    12.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_R",
+    "EnvDmgMaxRange",
+    11.0,
+    12.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_R",
+    "FiringRate",
+    13.0,
+    14.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_SR",
+    "EnvDmgPB",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_SR",
+    "EnvDmgMid",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_SR",
+    "EnvDmgLong",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_SR",
+    "EnvDmgMaxRange",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_SR",
+    "FiringRate",
+    13.0,
+    14.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_UC",
+    "EnvDmgPB",
+    10.0,
+    11.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_UC",
+    "EnvDmgMid",
+    10.0,
+    11.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_UC",
+    "EnvDmgLong",
+    10.0,
+    11.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_UC",
+    "EnvDmgMaxRange",
+    10.0,
+    11.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_UC",
+    "FiringRate",
+    13.0,
+    14.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_VR",
+    "EnvDmgPB",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_VR",
+    "EnvDmgMid",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_VR",
+    "EnvDmgLong",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_VR",
+    "EnvDmgMaxRange",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_VR",
+    "FiringRate",
+    13.0,
+    14.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_X",
+    "EnvDmgPB",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_X",
+    "EnvDmgMid",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_X",
+    "EnvDmgLong",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_X",
+    "EnvDmgMaxRange",
+    12.0,
+    13.0
+   ],
+   [
+    "WID_TurtlePecan_HammerDownSMG_Athena_X",
+    "FiringRate",
+    13.0,
+    14.0
+   ]
+  ],
+  "version": "44.10"
  },
- "version": "44.00",
+ "version": "44.10",
  "weapons": {
   "WID_Assault_TurtlePecan_Crownholder_Athena_C": {
    "build": "++Fortnite+Release-44.00-CL-61084164",

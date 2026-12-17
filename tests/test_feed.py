@@ -131,7 +131,7 @@ class PartialDatasetTests(unittest.TestCase):
                          "once FN Api is complete, a missing record is final")
 
     def test_fill_ins_join_the_builds_update_entry(self):
-        build = {"build": "B44", "version": "44.00", "partial": False}
+        build = {"build": "B44", "version": "44.00", "label": "44.00", "partial": False}
         infos = {
             "WID_A": {"name": "A", "icon": "a.png", "rarity": "Rare", "weapon": True},
             "WID_B": {"name": "B", "icon": "b.png", "rarity": "Epic", "weapon": True},
@@ -142,9 +142,10 @@ class PartialDatasetTests(unittest.TestCase):
         item = bf.make_item(title, description, "2026-12-06T00:00:00Z", "k", "44.00", 1,
                             bf.build_item_detail(loot_diff, [], infos, names), "update")
         state = {"page_counters": {"44.00": 1},
-                 "update_entry": bf.update_record("B44", item["guid"], loot_diff, [], None, infos, names)}
+                 "update_entry": bf.update_record("44.00", item["guid"], loot_diff, [], None, infos, names)}
         items = [item]
-        bf.fill_in_update(state, items, build, ["WID_B"], infos, names, "2026-12-06T01:00:00Z")
+        fill = {"added": ["WID_B"], "removed": [], "weight": []}
+        bf.merge_into_update(state, items, build, fill, [], None, infos, names, "2026-12-06T01:00:00Z")
         self.assertEqual(len(items), 1, "no separate hotfix entry")
         self.assertIn("전리품 추가 2종", items[0]["title"])
         self.assertEqual(items[0]["guid"], item["guid"])
@@ -153,9 +154,67 @@ class PartialDatasetTests(unittest.TestCase):
 
         other = {"page_counters": {}}
         fresh: list = []
-        bf.fill_in_update(other, fresh, build, ["WID_B"], infos, names, "2026-12-06T01:00:00Z")
+        bf.merge_into_update(other, fresh, build, fill, [], None, infos, names, "2026-12-06T01:00:00Z")
         self.assertEqual((fresh[0]["kind"], fresh[0]["page"]), ("update", 1), "no update entry yet: one is written")
         self.assertEqual(other["update_entry"]["guid"], fresh[0]["guid"])
+
+
+class LiveVersionTests(unittest.TestCase):
+    """Entries are filed under Epic's live version when FN Api's game files lag a release."""
+
+    def test_entry_version_prefers_the_newer_live_version(self):
+        self.assertEqual(bf.entry_version("44.00", "44.10", "44.00"), "44.10")
+        self.assertEqual(bf.entry_version("44.10", "44.10", "44.10"), "44.10")
+        self.assertEqual(bf.entry_version("44.00", None, "44.00"), "44.00", "Epic unreachable: FN Api's version")
+        self.assertEqual(bf.entry_version("44.00", "44.00", "44.10"), "44.10", "never goes back to an older version")
+        self.assertEqual(bf.entry_version("44.10", "44.9", "44.9"), "44.10", "compared as numbers")
+
+    def test_live_version_reads_epics_endpoint_and_tolerates_failure(self):
+        class Resp:
+            def __init__(self, body): self.body = body
+            def raise_for_status(self): pass
+            def json(self): return self.body
+
+        class Session:
+            def __init__(self, body): self.body = body
+            def get(self, url, **kw):
+                if self.body is None:
+                    raise OSError("offline")
+                return Resp(self.body)
+
+        self.assertEqual(bf.live_version(Session({"version": "44.10", "cln": "61708448"})), "44.10")
+        self.assertIsNone(bf.live_version(Session(None)))
+        self.assertIsNone(bf.live_version(Session({"version": "unknown"})))
+
+    def test_later_parts_fold_into_the_versions_update(self):
+        infos = {i: {"name": i, "icon": None, "rarity": "Rare", "weapon": True} for i in ("W1", "W2", "W3")}
+        names = {i: i for i in infos}
+        build = {"build": "B44.00", "version": "44.00", "label": "44.10", "partial": False}
+        state = {"page_counters": {"44.00": 3}}
+        items: list = []
+        # Epic released 44.10 while FN Api still serves 44.00 files: the hotfix-borne balance change
+        first = bf.merge_into_update(state, items, build, {"added": [], "removed": [], "weight": []},
+                                     [("W1", "DmgPB", 30.0, 28.0)], None, infos, names, "2026-12-17T10:00:00Z")
+        self.assertEqual((items[0]["version"], items[0]["page"], items[0]["kind"]), ("44.10", 1, "update"))
+        self.assertTrue(first.startswith("포트나이트 v44.10 업데이트"))
+        # FN Api catches up with the 44.10 files: more changes, the same entry
+        build["build"] = "B44.10"
+        bf.merge_into_update(state, items, build, {"added": ["W2"], "removed": [], "weight": [("W3", 1.0, 2.0)]},
+                             [("W1", "DmgPB", 28.0, 27.0)], None, infos, names, "2026-12-17T20:00:00Z")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["published"], "2026-12-17T10:00:00Z")
+        record = state["update_entry"]
+        self.assertEqual(record["stats"], [["W1", "DmgPB", 30.0, 27.0]], "first before, last after")
+        self.assertEqual(record["loot"], {"added": ["W2"], "removed": [], "weight": [["W3", 1.0, 2.0]]})
+        self.assertIn("전리품 추가 1종", items[0]["title"])
+
+    def test_merge_cancels_and_drops_no_ops(self):
+        record = {"loot": {"added": ["A"], "removed": ["R"], "weight": [["W", 1.0, 2.0]]},
+                  "stats": [["S", "DmgPB", 10.0, 12.0]], "sources": {"added": [], "removed": []}}
+        bf.merge_diffs(record, {"added": ["R"], "removed": ["A"], "weight": [("W", 2.0, 1.0)]},
+                       [("S", "DmgPB", 12.0, 10.0)], None)
+        self.assertEqual(record["loot"], {"added": [], "removed": [], "weight": []})
+        self.assertEqual(record["stats"], [])
 
 
 class SeasonLootTests(unittest.TestCase):
