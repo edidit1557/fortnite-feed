@@ -514,6 +514,36 @@
     "ko": "광란 레베카의 총",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
   },
+  "WID_IcicleCrossbow_C": {
+    "en": "Hailstorm",
+    "ko": "우박 폭풍",
+    "checked": "++Fortnite+Release-44.10-CL-61568780"
+  },
+  "WID_IcicleCrossbow_IX": {
+    "en": "Infinite Hailstorm",
+    "ko": "인피니트 우박 폭풍",
+    "checked": "++Fortnite+Release-44.10-CL-61568780"
+  },
+  "WID_IcicleCrossbow_R": {
+    "en": "Hailstorm",
+    "ko": "우박 폭풍",
+    "checked": "++Fortnite+Release-44.10-CL-61568780"
+  },
+  "WID_IcicleCrossbow_SR": {
+    "en": "Hailstorm",
+    "ko": "우박 폭풍",
+    "checked": "++Fortnite+Release-44.10-CL-61568780"
+  },
+  "WID_IcicleCrossbow_UC": {
+    "en": "Hailstorm",
+    "ko": "우박 폭풍",
+    "checked": "++Fortnite+Release-44.10-CL-61568780"
+  },
+  "WID_IcicleCrossbow_VR": {
+    "en": "Hailstorm",
+    "ko": "우박 폭풍",
+    "checked": "++Fortnite+Release-44.10-CL-61568780"
+  },
   "WID_Launcher_Pumpkin_Athena_X": {
     "en": "Easy Ride Pumpkin Launcher",
     "ko": "로켓 비행 호박 발사기",
@@ -903,6 +933,11 @@
     "en": "Smoke Cloud",
     "ko": "연기구름 ",
     "checked": "++Fortnite+Release-43.11-CL-60803671"
+  },
+  "WID_TreelightChains": {
+    "en": "Chomping Treelights",
+    "ko": "트리라이트 포식자",
+    "checked": "++Fortnite+Release-44.10-CL-61568780"
   },
   "WID_TurtlePecan_Fang_Pistol_C": {
     "en": "Lancehead Pistol",
