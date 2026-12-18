@@ -8518,198 +8518,6 @@
      "ToggleScopedViewTransitionTime": 0.0,
      "VertRecoilDownChance": 0.0
     },
-    "BloomingPledge_Ferry_UC": {
-     "ADSTransitionInTime": 0.2,
-     "ADSTransitionOutTime": 0.2,
-     "AIAdditionalSpreadForTargetMovingLaterally": 5.0,
-     "AIDelayBeforeFiringMax": 0.25,
-     "AIDelayBeforeFiringMin": 0.0,
-     "AIDurationSpreadMultiplier": 5.0,
-     "AIFireDurationMax": 0.0,
-     "AIFireDurationMin": 0.0,
-     "AIMaxSpreadDuration": 10.0,
-     "AIMinSpreadDuration": 2.0,
-     "AimAssistAutoAimSize": 0.0,
-     "AimAssistPullStrengthMultiplier": 1.0,
-     "AimAssistSlowStrengthMultiplier": 1.0,
-     "AmmoCostPerFire": 1,
-     "AthenaAimAssistRange": 25000.0,
-     "AthenaCrouchingSpreadMultiplier": 1.0,
-     "AthenaJumpingFallingSpreadMultiplier": 1.0,
-     "AthenaRecoilAngleMax": 25.0,
-     "AthenaRecoilAngleMin": -25.0,
-     "AthenaRecoilDownsightsMultiplier": 0.5,
-     "AthenaRecoilHipFireMultiplier": 0.0,
-     "AthenaRecoilInterpSpeed": 10.0,
-     "AthenaRecoilMagnitudeMax": 4.5,
-     "AthenaRecoilMagnitudeMin": 4.5,
-     "AthenaRecoilMagnitudeScale": 1.0,
-     "AthenaRecoilRecoveryInterpSpeed": 4.0,
-     "AthenaRecoilRollMagnitudeMax": 0.0,
-     "AthenaRecoilRollMagnitudeMin": 0.0,
-     "AthenaSlidingSpreadMultiplier": 1.0,
-     "AthenaSprintingSpreadMultiplier": 1.0,
-     "AutoReloadDelayOverride": -1.0,
-     "AutofireAcquisitionDelay": 0.15,
-     "AutofireAcquisitionRechargeTime": 1.0,
-     "AutofireCooldown": 0.0,
-     "AutofireDBNOAcquisitionDelay": 0.02,
-     "AutofireMinChargingTime": 0.0,
-     "AutofireMinRange": 0.0,
-     "AutofireRange": 4000.0,
-     "AutofireReleaseTime": 0.0,
-     "AutofireZoomTargetMinSizePercent": 100.0,
-     "BaseLevel": 1,
-     "BulletsPerBulletFireFX": 1,
-     "BulletsPerCartridge": 1,
-     "BulletsPerTracer": 1,
-     "BurstFiringRate": 5.0,
-     "CartridgePerFire": 1,
-     "ChargeDownTime": 0.0,
-     "ClipScale": 0.0,
-     "ClipSize": 13,
-     "ConstantCooldownRecoverySpeed": 1.0,
-     "ConstantCooldownSpeed": 5.0,
-     "CoolX1": 0.5,
-     "CoolX2": 1.0,
-     "CoolX3": 1.5,
-     "CoolXScale": 0.0,
-     "CoolY1": 1.0,
-     "CoolY2": 1.5,
-     "CoolY3": 2.5,
-     "CoolYScale": 0.0,
-     "DamageZone_Critical": 1.5,
-     "DamageZone_Invulnerability": 0.0,
-     "DamageZone_Light": 1.0,
-     "DamageZone_Normal": 1.0,
-     "DamageZone_Vulnerability": 1.0,
-     "DiceCritChance": 0.0,
-     "DiceCritDamageMultiplier": 0.0,
-     "DmgLong": 0.0,
-     "DmgMaxRange": 0.0,
-     "DmgMid": 0.0,
-     "DmgPB": 0.0,
-     "DmgScale": 0.0,
-     "DurabilityCooldownScale": 0.0,
-     "DurabilityPerUse": 0.0,
-     "DurabilityScale": 0.0,
-     "EQSDensity": 128.0,
-     "EarlyRefireRate": 0.0,
-     "EarlyRefireSpreadDownsightsMinimumMultiplier": 1.0,
-     "EarlyRefireSpreadMinimumMultiplier": 1.0,
-     "EarlyRefireSpreadPenalty": 0.0,
-     "EnvDmgLong": 0.0,
-     "EnvDmgMaxRange": 0.0,
-     "EnvDmgMid": 0.0,
-     "EnvDmgPB": 0.0,
-     "EnvDmgScale": 0.0,
-     "EquipAnimRate": 1.0,
-     "FiringRate": 2.0,
-     "FiringRateDownsightsMultiplier": 1.0,
-     "FortHomingTimeUntilMaxTurnSpeed": 0.0,
-     "FortHomingTurnSpeedMax": 0.0,
-     "FortHomingTurnSpeedMin": 0.0,
-     "FullChargeDurabilityPerUse": 0.0,
-     "FullChargeOverheatHeatingValue": 0.0,
-     "FullyOverheatedCoolingValue": 0.0,
-     "HeatX1": 0.5,
-     "HeatX2": 1.0,
-     "HeatX3": 1.5,
-     "HeatXScale": 0.0,
-     "HeatY1": 0.0,
-     "HeatY2": 0.0,
-     "HeatY3": 0.0,
-     "HeatYScale": 0.0,
-     "HeatingCooldownDelay": 0.0,
-     "HitImpulseZBias": 0.0,
-     "ImpactDmgLong": 0.0,
-     "ImpactDmgMaxRange": 0.0,
-     "ImpactDmgMid": 0.0,
-     "ImpactDmgPB": 0.0,
-     "ImpactDmgScale": 0.0,
-     "InitialClips": 1,
-     "JumpingFallingSpreadDownsights": 0.66,
-     "KnockbackMagnitude": 1100.0,
-     "KnockbackZAngle": 45.0,
-     "LongRangeHitImpulseMagnitude": 0.0,
-     "LongRangeKnockbackMagnitude": 1100.0,
-     "ManualVentingMinOverheatValueRequirement": 0.0,
-     "MaxActualRange": 27632.0,
-     "MaxAmmoCostPerFire": 1,
-     "MaxApproachRange": 6144.0,
-     "MaxChargeDamageMultiplier": 1.0,
-     "MaxChargeTime": 0.0,
-     "MaxChargeTimeUntilDischarge": 0.0,
-     "MaxDamagePerCartridge": -1.0,
-     "MaxPreferredRange": 27504.0,
-     "MaxPreferredRangeEQS": 27392.0,
-     "MaxSpareAmmo": 102,
-     "MaxSpeedForSpreadMultiplier": 100.0,
-     "MaxUnderReticleDistance": 8192.0,
-     "MidRangeHitImpulseMagnitude": 0.0,
-     "MidRangeKnockbackMagnitude": 1100.0,
-     "MinActualRange": 96.0,
-     "MinApproachRange": 0.0,
-     "MinChargeDamageMultiplier": 1.0,
-     "MinChargeTime": 0.0,
-     "MinHitsPerCartridge": 3,
-     "MinPreferredRange": 4544.0,
-     "MinPreferredRangeEQS": 4736.0,
-     "MinSpeedForSpreadMultiplier": 90.0,
-     "NumIndividualBulletsToReload": 1,
-     "OffsetRecoilFactor": 0.0,
-     "OffsetRecoilLimitOverride": -1.0,
-     "OverheatHeatingValue": 0.0,
-     "OverheatedCooldownDelay": 0.0,
-     "OverheatingCoolingValue": 0.0,
-     "OverheatingMaxValue": 0.0,
-     "OverrideBaseSpread": -1.0,
-     "OverrideSpreadDownsights": 1.0,
-     "PerfectAimCooldown": 14.0,
-     "PitchLimitForPerBulletRecoil": -1.0,
-     "ProjectileVelocity": -1.0,
-     "QuickBarSlotCooldownDuration": 0.0,
-     "ROFScale": 0.0,
-     "RangeToAutomaticallyAddEnemyPawnGoals": 0.0,
-     "RecoilBounceFactor": 0.0,
-     "RecoilBounceOffsetFactor": 0.0,
-     "RecoilDelay": -1.0,
-     "RecoilDownsightsMultiplier": 0.5,
-     "RecoilErrorAddedPerShot": 0.1,
-     "RecoilHoriz": 0.0,
-     "RecoilHorizScale": 1.0,
-     "RecoilHorizScaleGamepad": 1.0,
-     "RecoilInterpSpeed": 20.0,
-     "RecoilMovingMultiplier": 1.0,
-     "RecoilOffsetConsideredMaxFraction": 1.0,
-     "RecoilRecoveryDelay": 0.0,
-     "RecoilRecoveryEaseInTime": 0.0,
-     "RecoilRecoveryFraction": 1.0,
-     "RecoilRecoveryInterpSpeed": 4.0,
-     "RecoilStandingStillMultiplier": 1.0,
-     "RecoilVert": 0.0,
-     "RecoilVertScale": 1.0,
-     "RecoilVertScaleGamepad": 0.5,
-     "ReloadScale": 0.0,
-     "ReloadTime": 6.0,
-     "RngLong": 1.0,
-     "RngMax": 27500.0,
-     "RngMid": 1.0,
-     "RngPB": 1.0,
-     "ShortRangeHitImpulseMagnitude": 0.0,
-     "Spread": 1.5,
-     "SpreadDownsights": 1.0,
-     "SpreadDownsightsAdditionalCooldownTime": 0.0,
-     "SpreadExponent": 1.0,
-     "SpreadMultiplierCap": 0.0,
-     "StandingStillSpreadMultiplier": 1.0,
-     "StowAnimRate": 0.0,
-     "StunScale": 0.0,
-     "StunTime": 0.0,
-     "SweepRadius": 10.0,
-     "ToggleScopedViewTransitionTime": 0.0,
-     "VertRecoilDownChance": 0.0
-    },
     "BloomingPledge_Ferry_VR": {
      "ADSTransitionInTime": 0.2,
      "ADSTransitionOutTime": 0.2,
@@ -22897,8 +22705,392 @@
   "build": "++Fortnite+Release-44.10-CL-61568780",
   "pending": []
  },
- "hotfix_ops": 1360,
+ "hotfix_ops": 1391,
  "items": [
+  {
+   "description": "포트나이트 v44.10 배틀로얄 게임플레이 변경 사항\n\n■ 전리품에서 제외된 무기\n- 갬빗의 덱 (고급)\n\n■ 드롭 가중치 조정\n- 갬빗의 덱 (희귀): 드롭 가중치 2.8 → 1.8\n- 녹 탤리 산탄총 (영웅): 드롭 가중치 57.6585 → 58.6585\n- 랜스헤드 권총 (영웅): 드롭 가중치 1.75 → 2.75\n- 마지막 숨결 권총 (영웅): 드롭 가중치 58.6084 → 59.6084\n- 벽 수호단 지정사수소총 (영웅): 드롭 가중치 59.1084 → 60.1084\n- 보호막 파괴 돌격소총 (영웅): 드롭 가중치 57.6585 → 58.6585\n- 섀터포인트 산탄총 (영웅): 드롭 가중치 58.6084 → 59.6084\n- 스탬피드 기관단총 (영웅): 드롭 가중치 57.6585 → 58.6585\n- 스톰브레이커 (고급): 드롭 가중치 2 → 1\n- 스톰브레이커 (희귀): 드롭 가중치 3.8 → 2.8\n- 스트라이커 돌격소총 (영웅): 드롭 가중치 57.4085 → 58.4085\n- 인피니트 녹 탤리 산탄총 (이색): 드롭 가중치 20 → 19\n- 인피니트 랜스헤드 권총 (이색): 드롭 가중치 2 → 1\n- 인피니트 마지막 숨결 권총: 드롭 가중치 2 → 1\n- 인피니트 벽 수호자 지정사수소총 (이색): 드롭 가중치 20 → 19\n- 인피니트 보호막 파괴 돌격소총 (이색): 드롭 가중치 20 → 19\n- 인피니트 섀터포인트 산탄총 (이색): 드롭 가중치 20 → 19\n- 인피니트 스탬피드 기관단총 (이색): 드롭 가중치 20 → 19\n- 인피니트 스트라이커 돌격소총 (이색): 드롭 가중치 2 → 1\n- 인피니트 천둥 산탄총 (이색): 드롭 가중치 2 → 1\n- 외 3건\n\n출처: FN Api(https://fn-api.cc)가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 이전 상태와 비교해 자동으로 만든 비공식 피드입니다. Epic Games와 관련이 없으며 공식 패치 노트가 아닙니다.\n무기 이름은 게임에 들어 있는 공식 한국어 번역을 사용합니다.",
+   "detail": {
+    "groups": [
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "effect": "down",
+          "text": "배틀로얄 전리품에서 제외"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_bloomingpledgeferry_uc/icon.png",
+        "name": "갬빗의 덱",
+        "rarities": [
+         "Uncommon"
+        ]
+       }
+      ],
+      "kind": "loot",
+      "title": "전리품에서 제외된 무기"
+     },
+     {
+      "cards": [
+       {
+        "changes": [
+         {
+          "after": "1.8",
+          "before": "2.8",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_bloomingpledgeferry_r/icon.png",
+        "name": "갬빗의 덱",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "58.6585",
+          "before": "57.6585",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_loopsiphon_athena_vr/icon.png",
+        "name": "녹 탤리 산탄총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2.75",
+          "before": "1.75",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_vr/icon.png",
+        "name": "랜스헤드 권총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "59.6084",
+          "before": "58.6084",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_lastgasppistol_vr/icon.png",
+        "name": "마지막 숨결 권총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "60.1084",
+          "before": "59.1084",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_dmr_turtlepecan_thermal_athena_vr/icon.png",
+        "name": "벽 수호단 지정사수소총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "58.6585",
+          "before": "57.6585",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_vr/icon.png",
+        "name": "보호막 파괴 돌격소총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "59.6084",
+          "before": "58.6084",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_ricochetslugshotgun_athena_vr/icon.png",
+        "name": "섀터포인트 산탄총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "58.6585",
+          "before": "57.6585",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_hammerdownsmg_athena_vr/icon.png",
+        "name": "스탬피드 기관단총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1",
+          "before": "2",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_blooming_pledge_rumor_uc/icon.png",
+        "name": "스톰브레이커",
+        "rarities": [
+         "Uncommon"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "2.8",
+          "before": "3.8",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_blooming_pledge_rumor_r/icon.png",
+        "name": "스톰브레이커",
+        "rarities": [
+         "Rare"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "58.4085",
+          "before": "57.4085",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_feralcorgi_striker_dps_athena_vr/icon.png",
+        "name": "스트라이커 돌격소총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "19",
+          "before": "20",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_loopsiphon_athena_x/icon.png",
+        "name": "인피니트 녹 탤리 산탄총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1",
+          "before": "2",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fang_pistol_x/icon.png",
+        "name": "인피니트 랜스헤드 권총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1",
+          "before": "2",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_lastgasppistol_ex/icon.png",
+        "name": "인피니트 마지막 숨결 권총",
+        "rarities": []
+       },
+       {
+        "changes": [
+         {
+          "after": "19",
+          "before": "20",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_dmr_turtlepecan_thermal_athena_x/icon.png",
+        "name": "인피니트 벽 수호자 지정사수소총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "19",
+          "before": "20",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_fastar_x_emp/icon.png",
+        "name": "인피니트 보호막 파괴 돌격소총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "19",
+          "before": "20",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_ricochetslugshotgun_athena_x/icon.png",
+        "name": "인피니트 섀터포인트 산탄총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "19",
+          "before": "20",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_turtlepecan_hammerdownsmg_athena_x/icon.png",
+        "name": "인피니트 스탬피드 기관단총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1",
+          "before": "2",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_feralcorgi_striker_dps_athena_x/icon.png",
+        "name": "인피니트 스트라이커 돌격소총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "1",
+          "before": "2",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_turtlepecan_thunderpump_athena_x/icon.png",
+        "name": "인피니트 천둥 산탄총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "19",
+          "before": "20",
+          "effect": "down",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_crownholder_athena_x_mark/icon.png",
+        "name": "인피니트 크라운 홀더 돌격소총",
+        "rarities": [
+         "Exotic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "3",
+          "before": "2",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_shotgun_turtlepecan_thunderpump_athena_vr/icon.png",
+        "name": "천둥 산탄총",
+        "rarities": [
+         "Epic"
+        ]
+       },
+       {
+        "changes": [
+         {
+          "after": "59.6084",
+          "before": "58.6084",
+          "effect": "up",
+          "label": "드롭 가중치"
+         }
+        ],
+        "icon": "https://cdn.fn-api.cc/weapons/wid_assault_turtlepecan_crownholder_athena_vr/icon.png",
+        "name": "크라운 홀더 돌격소총",
+        "rarities": [
+         "Epic"
+        ]
+       }
+      ],
+      "kind": "weight",
+      "title": "드롭 가중치 조정"
+     }
+    ],
+    "notes": [],
+    "source": "auto"
+   },
+   "guid": "fnkr-a729101397d90db28eb7",
+   "kind": "hotfix",
+   "link": "https://edidit1557.github.io/fortnite-feed/updates/v44.10/2/",
+   "page": 2,
+   "published": "2026-12-18T22:21:17Z",
+   "title": "포트나이트 v44.10 핫픽스 — 전리품 제외 1종, 드롭 가중치 조정 22종",
+   "version": "44.10"
+  },
   {
    "description": "포트나이트 v44.10 배틀로얄 게임플레이 변경 사항\n\n■ 전리품에 추가된 무기\n- 우박 폭풍 (일반·고급·희귀·영웅·전설)\n- 인피니트 우박 폭풍\n- 트리라이트 포식자\n\n■ 드롭 가중치 조정\n- 녹 탤리 산탄총 (전설): 드롭 가중치 6.2785 → 5.7507\n- 녹 탤리 산탄총 (희귀): 드롭 가중치 46 → 41.5\n- 녹 탤리 산탄총 (영웅): 드롭 가중치 62.6306 → 57.6585\n- 마지막 숨결 권총 (희귀): 드롭 가중치 46 → 41.5\n- 마지막 숨결 권총 (영웅): 드롭 가중치 63.5806 → 58.6084\n- 마지막 숨결 권총 (전설): 드롭 가중치 92.3285 → 91.8007\n- 베일의 정밀 기관단총 (희귀): 드롭 가중치 45.33 → 40.83\n- 베일의 정밀 기관단총 (영웅): 드롭 가중치 61.9606 → 56.9885\n- 베일의 정밀 기관단총 (전설): 드롭 가중치 91.6085 → 91.0807\n- 벽 수호단 지정사수소총 (희귀): 드롭 가중치 46.4 → 41.9\n- 벽 수호단 지정사수소총 (영웅): 드롭 가중치 64.0806 → 59.1084\n- 벽 수호단 지정사수소총 (전설): 드롭 가중치 92.8285 → 92.3007\n- 보호막 파괴 돌격소총 (희귀): 드롭 가중치 47 → 42.5\n- 보호막 파괴 돌격소총 (영웅): 드롭 가중치 62.6306 → 57.6585\n- 보호막 파괴 돌격소총 (전설): 드롭 가중치 92.2785 → 91.7506\n- 섀터포인트 산탄총 (희귀): 드롭 가중치 46 → 41.5\n- 섀터포인트 산탄총 (영웅): 드롭 가중치 63.5806 → 58.6084\n- 섀터포인트 산탄총 (전설): 드롭 가중치 92.3285 → 91.8007\n- 스탬피드 기관단총 (희귀): 드롭 가중치 46 → 41.5\n- 스탬피드 기관단총 (영웅): 드롭 가중치 63.5806 → 57.6585\n- 외 7건\n\n■ 무기 스탯 변경\n- 녹 탤리 산탄총 [고급]: 원거리 피해량 1.75 → 1.32, 중거리 피해량 3.5 → 2.64, 근거리 피해량 3.5 → 3.3, 원거리 건축물 피해량 2.6 → 2.4, 최대 사거리 건축물 피해량 2.6 → 2.4, 중거리 건축물 피해량 2.6 → 2.4, 근거리 건축물 피해량 2.6 → 2.4, 원거리 사거리 3072 → 3200 외\n- 녹 탤리 산탄총 [영웅]: 원거리 피해량 2 → 1.52, 중거리 피해량 4 → 3.04, 근거리 피해량 4 → 3.8, 원거리 건축물 피해량 2.8 → 2.6, 최대 사거리 건축물 피해량 2.8 → 2.6, 중거리 건축물 피해량 2.8 → 2.6, 근거리 건축물 피해량 2.8 → 2.6, 원거리 사거리 3072 → 3200 외\n- 녹 탤리 산탄총 [일반]: 원거리 피해량 1.65 → 1.28, 중거리 피해량 3.3 → 2.56, 근거리 피해량 3.3 → 3.2, 원거리 건축물 피해량 2.4 → 2.3, 최대 사거리 건축물 피해량 2.4 → 2.3, 중거리 건축물 피해량 2.4 → 2.3, 근거리 건축물 피해량 2.4 → 2.3, 원거리 사거리 3072 → 3200 외\n- 녹 탤리 산탄총 [전설]: 원거리 피해량 2.15 → 1.6, 중거리 피해량 4.3 → 3.2, 근거리 피해량 4.3 → 4, 원거리 건축물 피해량 3 → 2.8, 최대 사거리 건축물 피해량 3 → 2.8, 중거리 건축물 피해량 3 → 2.8, 근거리 건축물 피해량 3 → 2.8, 원거리 사거리 3072 → 3200 외\n- 녹 탤리 산탄총 [희귀]: 원거리 피해량 1.85 → 1.4, 중거리 피해량 3.7 → 2.8, 근거리 피해량 3.7 → 3.5, 원거리 건축물 피해량 2.7 → 2.5, 최대 사거리 건축물 피해량 2.7 → 2.5, 중거리 건축물 피해량 2.7 → 2.5, 근거리 건축물 피해량 2.7 → 2.5, 원거리 사거리 3072 → 3200 외\n- 벽 수호단 지정사수소총 [고급]: 원거리 피해량 48.76 → 44.2, 최대 사거리 피해량 46.64 → 41.6, 중거리 피해량 50.88 → 46.8, 근거리 피해량 53 → 52, ImpactDmgLong 87.4 → 80.75, ImpactDmgMaxRange 83.6 → 76, ImpactDmgMid 91.2 → 85.5\n- 벽 수호단 지정사수소총 [영웅]: 원거리 피해량 54.28 → 49.3, 최대 사거리 피해량 51.92 → 46.4, 중거리 피해량 56.64 → 52.2, 근거리 피해량 59 → 58, ImpactDmgLong 96.6 → 89.25, ImpactDmgMaxRange 92.4 → 84, ImpactDmgMid 100.8 → 94.5\n- 벽 수호단 지정사수소총 [전설]: 원거리 피해량 57.04 → 51.85, 최대 사거리 피해량 54.56 → 48.8, 중거리 피해량 59.52 → 54.9, 근거리 피해량 62 → 61, ImpactDmgLong 101.2 → 93.5, ImpactDmgMaxRange 96.8 → 88, ImpactDmgMid 105.6 → 99\n- 벽 수호단 지정사수소총 [희귀]: 원거리 피해량 51.52 → 46.75, 최대 사거리 피해량 49.28 → 44, 중거리 피해량 53.76 → 49.5, 근거리 피해량 56 → 55, ImpactDmgLong 92 → 85, ImpactDmgMaxRange 88 → 80, ImpactDmgMid 96 → 90\n- 스탬피드 기관단총 [고급]: 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 근거리 건축물 피해량 10 → 11, 발사 속도 13 → 14\n- 스탬피드 기관단총 [영웅]: 원거리 건축물 피해량 12 → 13, 최대 사거리 건축물 피해량 12 → 13, 중거리 건축물 피해량 12 → 13, 근거리 건축물 피해량 12 → 13, 발사 속도 13 → 14\n- 스탬피드 기관단총 [일반]: 원거리 건축물 피해량 10 → 11, 최대 사거리 건축물 피해량 10 → 11, 중거리 건축물 피해량 10 → 11, 근거리 건축물 피해량 10 → 11, 발사 속도 13 → 14\n- 스탬피드 기관단총 [전설]: 원거리 건축물 피해량 12 → 13, 최대 사거리 건축물 피해량 12 → 13, 중거리 건축물 피해량 12 → 13, 근거리 건축물 피해량 12 → 13, 발사 속도 13 → 14\n- 스탬피드 기관단총 [희귀]: 원거리 건축물 피해량 11 → 12, 최대 사거리 건축물 피해량 11 → 12, 중거리 건축물 피해량 11 → 12, 근거리 건축물 피해량 11 → 12, 발사 속도 13 → 14\n- 스트라이커 돌격소총 [고급]: 원거리 피해량 15.2 → 16, 최대 사거리 피해량 15.2 → 16, 중거리 피해량 17.1 → 18, 근거리 피해량 19 → 20\n- 스트라이커 돌격소총 [영웅]: 원거리 피해량 16.8 → 17.6, 최대 사거리 피해량 16.8 → 17.6, 중거리 피해량 18.9 → 19.8, 근거리 피해량 21 → 22\n- 스트라이커 돌격소총 [일반]: 원거리 피해량 14.4 → 15.2, 최대 사거리 피해량 14.4 → 15.2, 중거리 피해량 16.2 → 17.1, 근거리 피해량 18 → 19\n- 스트라이커 돌격소총 [전설]: 원거리 피해량 17.6 → 18.4, 최대 사거리 피해량 17.6 → 18.4, 중거리 피해량 19.8 → 20.7, 근거리 피해량 22 → 23\n- 스트라이커 돌격소총 [희귀]: 원거리 피해량 16 → 16.8, 최대 사거리 피해량 16 → 16.8, 중거리 피해량 18 → 18.9, 근거리 피해량 20 → 21\n- 인피니트 녹 탤리 산탄총 [이색]: 원거리 피해량 2.2 → 1.68, 중거리 피해량 4.4 → 3.36, 근거리 피해량 4.4 → 4.2, 원거리 건축물 피해량 3.1 → 2.9, 최대 사거리 건축물 피해량 3.1 → 2.9, 중거리 건축물 피해량 3.1 → 2.9, 근거리 건축물 피해량 3.1 → 2.9, 원거리 사거리 3072 → 3200 외\n- 외 9건\n\n출처: FN Api(https://fn-api.cc)가 공개하는 포트나이트 게임 파일과 Epic 핫픽스 설정을 이전 상태와 비교해 자동으로 만든 비공식 피드입니다. Epic Games와 관련이 없으며 공식 패치 노트가 아닙니다.\n무기 이름은 게임에 들어 있는 공식 한국어 번역을 사용합니다.",
    "detail": {
@@ -32435,28 +32627,27 @@
   "WID_Assault_TurtlePecan_Crownholder_Athena_R": 41.5,
   "WID_Assault_TurtlePecan_Crownholder_Athena_SR": 91.80065,
   "WID_Assault_TurtlePecan_Crownholder_Athena_UC": 2.0,
-  "WID_Assault_TurtlePecan_Crownholder_Athena_VR": 58.60845,
-  "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark": 20.0,
+  "WID_Assault_TurtlePecan_Crownholder_Athena_VR": 59.60845,
+  "WID_Assault_TurtlePecan_Crownholder_Athena_X_mark": 19.0,
   "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_C": 0.9,
   "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_R": 41.25,
   "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_SR": 91.50065,
   "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_UC": 1.9,
-  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_VR": 57.40845,
-  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X": 2.0,
-  "WID_BloomingPledgeFerry_R": 2.8,
+  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_VR": 58.40845,
+  "WID_Assault_TurtlePecan_FeralCorgi_Striker_DPS_Athena_X": 1.0,
+  "WID_BloomingPledgeFerry_R": 1.8,
   "WID_BloomingPledgeFerry_SR": 1.21,
-  "WID_BloomingPledgeFerry_UC": 1.0,
   "WID_BloomingPledgeFerry_VR": 2.5,
   "WID_BloomingPledgeFerry_X": 1.0,
-  "WID_Blooming_Pledge_Rumor_R": 3.8,
+  "WID_Blooming_Pledge_Rumor_R": 2.8,
   "WID_Blooming_Pledge_Rumor_SR": 1.31,
-  "WID_Blooming_Pledge_Rumor_UC": 2.0,
+  "WID_Blooming_Pledge_Rumor_UC": 1.0,
   "WID_Blooming_Pledge_Rumor_VR": 3.5,
   "WID_DMR_TurtlePecan_Thermal_Athena_R": 41.9,
   "WID_DMR_TurtlePecan_Thermal_Athena_SR": 92.30065,
   "WID_DMR_TurtlePecan_Thermal_Athena_UC": 1.4,
-  "WID_DMR_TurtlePecan_Thermal_Athena_VR": 59.10845,
-  "WID_DMR_TurtlePecan_Thermal_Athena_X": 20.0,
+  "WID_DMR_TurtlePecan_Thermal_Athena_VR": 60.10845,
+  "WID_DMR_TurtlePecan_Thermal_Athena_X": 19.0,
   "WID_IcicleCrossbow_C": 0.75,
   "WID_IcicleCrossbow_IX": 1.0,
   "WID_IcicleCrossbow_R": 1.75,
@@ -32473,45 +32664,45 @@
   "WID_Shotgun_LoopSiphon_Athena_R": 41.5,
   "WID_Shotgun_LoopSiphon_Athena_SR": 5.75065,
   "WID_Shotgun_LoopSiphon_Athena_UC": 2.0,
-  "WID_Shotgun_LoopSiphon_Athena_VR": 57.65845,
-  "WID_Shotgun_LoopSiphon_Athena_X": 20.0,
+  "WID_Shotgun_LoopSiphon_Athena_VR": 58.65845,
+  "WID_Shotgun_LoopSiphon_Athena_X": 19.0,
   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_C": 1.0,
   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_R": 2.0,
   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_SR": 1.0,
   "WID_Shotgun_TurtlePecan_ThunderPump_Athena_UC": 4.0,
-  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_VR": 2.0,
-  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_X": 2.0,
+  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_VR": 3.0,
+  "WID_Shotgun_TurtlePecan_ThunderPump_Athena_X": 1.0,
   "WID_TreelightChains": 3.5,
   "WID_TurtlePecan_Fang_Pistol_C": 3.5,
   "WID_TurtlePecan_Fang_Pistol_R": 0.75,
   "WID_TurtlePecan_Fang_Pistol_SR": 0.75,
   "WID_TurtlePecan_Fang_Pistol_UC": 2.75,
-  "WID_TurtlePecan_Fang_Pistol_VR": 1.75,
-  "WID_TurtlePecan_Fang_Pistol_X": 2.0,
+  "WID_TurtlePecan_Fang_Pistol_VR": 2.75,
+  "WID_TurtlePecan_Fang_Pistol_X": 1.0,
   "WID_TurtlePecan_FastAR_C": 1.0,
   "WID_TurtlePecan_FastAR_R": 42.5,
   "WID_TurtlePecan_FastAR_SR": 91.75065,
   "WID_TurtlePecan_FastAR_UC": 4.0,
-  "WID_TurtlePecan_FastAR_VR": 57.65845,
-  "WID_TurtlePecan_FastAR_X_EMP": 20.0,
+  "WID_TurtlePecan_FastAR_VR": 58.65845,
+  "WID_TurtlePecan_FastAR_X_EMP": 19.0,
   "WID_TurtlePecan_HammerDownSMG_Athena_C": 1.0,
   "WID_TurtlePecan_HammerDownSMG_Athena_R": 41.5,
   "WID_TurtlePecan_HammerDownSMG_Athena_SR": 91.75065,
   "WID_TurtlePecan_HammerDownSMG_Athena_UC": 2.0,
-  "WID_TurtlePecan_HammerDownSMG_Athena_VR": 57.65845,
-  "WID_TurtlePecan_HammerDownSMG_Athena_X": 20.0,
+  "WID_TurtlePecan_HammerDownSMG_Athena_VR": 58.65845,
+  "WID_TurtlePecan_HammerDownSMG_Athena_X": 19.0,
   "WID_TurtlePecan_LastGaspPistol_C": 1.0,
-  "WID_TurtlePecan_LastGaspPistol_EX": 2.0,
+  "WID_TurtlePecan_LastGaspPistol_EX": 1.0,
   "WID_TurtlePecan_LastGaspPistol_R": 41.5,
   "WID_TurtlePecan_LastGaspPistol_SR": 91.80065,
   "WID_TurtlePecan_LastGaspPistol_UC": 3.0,
-  "WID_TurtlePecan_LastGaspPistol_VR": 58.60845,
+  "WID_TurtlePecan_LastGaspPistol_VR": 59.60845,
   "WID_TurtlePecan_RicochetSlugShotgun_Athena_C": 1.0,
   "WID_TurtlePecan_RicochetSlugShotgun_Athena_R": 41.5,
   "WID_TurtlePecan_RicochetSlugShotgun_Athena_SR": 91.80065,
   "WID_TurtlePecan_RicochetSlugShotgun_Athena_UC": 2.0,
-  "WID_TurtlePecan_RicochetSlugShotgun_Athena_VR": 58.60845,
-  "WID_TurtlePecan_RicochetSlugShotgun_Athena_X": 20.0
+  "WID_TurtlePecan_RicochetSlugShotgun_Athena_VR": 59.60845,
+  "WID_TurtlePecan_RicochetSlugShotgun_Athena_X": 19.0
  },
  "loot_source": [
   {
@@ -32542,7 +32733,7 @@
  "page_counters": {
   "43.11": 1,
   "44.00": 3,
-  "44.10": 1
+  "44.10": 2
  },
  "schema_version": 4,
  "site_news": {
@@ -33231,35 +33422,6 @@
    "SpreadDownsights": 1.0
   },
   "WID_BloomingPledgeFerry_SR": {
-   "AmmoCostPerFire": 1.0,
-   "BulletsPerCartridge": 1.0,
-   "BurstFiringRate": 5.0,
-   "ClipSize": 13.0,
-   "DamageZone_Critical": 1.5,
-   "DamageZone_Vulnerability": 1.0,
-   "DmgLong": 0.0,
-   "DmgMaxRange": 0.0,
-   "DmgMid": 0.0,
-   "DmgPB": 0.0,
-   "EnvDmgLong": 0.0,
-   "EnvDmgMaxRange": 0.0,
-   "EnvDmgMid": 0.0,
-   "EnvDmgPB": 0.0,
-   "EquipAnimRate": 1.0,
-   "FiringRate": 2.0,
-   "MaxChargeTime": 0.0,
-   "MinChargeTime": 0.0,
-   "RecoilHoriz": 0.0,
-   "RecoilVert": 0.0,
-   "ReloadTime": 6.0,
-   "RngLong": 1.0,
-   "RngMax": 27500.0,
-   "RngMid": 1.0,
-   "RngPB": 1.0,
-   "Spread": 1.5,
-   "SpreadDownsights": 1.0
-  },
-  "WID_BloomingPledgeFerry_UC": {
    "AmmoCostPerFire": 1.0,
    "BulletsPerCartridge": 1.0,
    "BurstFiringRate": 5.0,
