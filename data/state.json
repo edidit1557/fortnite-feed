@@ -37744,17 +37744,6 @@
    "stat_table": "/BloomingPledgeFerry/DataTables/BloomingPledgeFerryRangeWeapons",
    "weapon": true
   },
-  "WID_BloomingPledgeFerry_UC": {
-   "build": "++Fortnite+Release-44.10-CL-61568780",
-   "category": "BloomingPledge",
-   "icon": "https://cdn.fn-api.cc/weapons/wid_bloomingpledgeferry_uc/icon.png",
-   "name": "Gambit's Deck",
-   "path": "FortniteGame/Plugins/GameFeatures/BloomingPledgeFerry/Content/Gameplay/WID_BloomingPledgeFerry_UC",
-   "rarity": "Uncommon",
-   "stat_row": "BloomingPledge_Ferry_UC",
-   "stat_table": "/BloomingPledgeFerry/DataTables/BloomingPledgeFerryRangeWeapons",
-   "weapon": true
-  },
   "WID_BloomingPledgeFerry_VR": {
    "build": "++Fortnite+Release-44.10-CL-61568780",
    "category": "BloomingPledge",
